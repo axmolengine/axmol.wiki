@@ -39,6 +39,8 @@ engine-v5-core.dll:
   17. Optimize CCFileUtils
   18. ANGLE support.
   19. Use curl for HttpClient all platforms
+  20. AES encrypt system
+  21. Remove xxtea
   XX1. Cache ProgramState or use object_pool
   XX2. Remove socket.io
   XX2. Remove websockets
