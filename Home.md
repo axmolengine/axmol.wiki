@@ -21,6 +21,7 @@ _USREXDLL
 _EXPORT_DLL_
 
 _USRSTUDIODLL
+_USRSTUDIOPDLL
 
 Refactor core & extensions libs
 
