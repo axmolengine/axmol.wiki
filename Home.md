@@ -8,6 +8,7 @@ Goals summary:
 1. C++17
 2. forcus on native game dev only
 3. Remove unnecessary sources
+4. build engine as static or dynamic library support.
 
 preprocessor: 
 del: 
