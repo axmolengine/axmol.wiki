@@ -26,7 +26,7 @@ engine-v5-core.dll:
   3. Remove offthread file operation
   4. Remove getSutiableOpen
   5. Optimize CCDownloader, curl for all platforms
-  7. Refactor engine-v5-deps, all compile as vs2019 14.22
+  7. Refactor engine-v5-deps, all compile as vs2019 MSVC 19.22.27905.0
   8. minizip-1.2.0 [done]
   9. ccMessageBox [done]
   10. BMP support with stb_image
