@@ -4,6 +4,11 @@ Another fork of cocos2d-x
 ```txt
 engine-v5 is another cocos2d-x fork.
 
+Goals summary:
+1. C++17
+2. forcus on native game dev only
+3. Remove unnecessary sources
+
 preprocessor: 
 del: 
 CC_STATIC
@@ -17,7 +22,6 @@ _EXPORT_DLL_
 _USRSTUDIODLL
 
 Refactor core & extensions libs
-C++17
 
 engine-v5-core.dll:
   renderer, audio, node tree
@@ -43,8 +47,7 @@ engine-v5-core.dll:
   21. Remove xxtea (done)
   22. Remove rapidxml dep(done)
   XX1. Cache ProgramState or use object_pool
-  XX2. Remove socket.io
-  XX2. Remove websockets
+  XX2. Remove socket.io websockets, use yasio for socket connection solution
   XX4. Fully streaming play for all media file: .mp4, .mp3, .ogg, .wav
   XX5. Streaming load for .ttf with freetype2
   XX6. Remove CCB(already removed in v4)
@@ -59,12 +62,11 @@ engine-v5.xs.dll: x-studio
 
 engine-v5-lua.lib:
   Lua53 compat
-  Remvoe luasocket
-  Use yasio as external lua/native tcp/udp/kcp support
-  XX1: Use sol2 for binding framework instead tolua++
+  Remvoe luasocket, use yasio for socket connection solution
 
 !!! Custom APK support, don't compress .mp4, .mp3, .ogg, .wav, .ttf
 
-!!!! future of future, use bgfx for multi renderer backend support.
-
+!!!! future of future:
+   Use sol2 for binding framework instead tolua++
+   Use bgfx for multi renderer backend support
 ```
