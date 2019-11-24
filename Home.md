@@ -40,7 +40,8 @@ engine-v5-core.dll:
   18. ANGLE support.
   19. Use curl for HttpClient all platforms
   20. AES encrypt system
-  21. Remove xxtea
+  21. Remove xxtea (done)
+  22. Remove rapidxml dep(done)
   XX1. Cache ProgramState or use object_pool
   XX2. Remove socket.io
   XX2. Remove websockets
