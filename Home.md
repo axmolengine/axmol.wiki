@@ -49,11 +49,12 @@ engine-v5-core.dll:
   XX6. Remove CCB(already removed in v4)
   XX7. Purely offthread load texture, use shared gl context
 
-engine-v5-ui.dll: The original v3-ui framework may remove in the future
-engine-v5-ext.dll: old GUI ui(could be remove), physics-nodes, pu3d
-engine-v5-ccs20.dll: x-studio
-engine-v5-ccs21.dll: x-studio
-engine-v5-xs.dll: x-studio
+engine-v5.ui.dll: The original v3-ui framework may remove in the future
+engine-v5.ext.lib: old GUI ui(could be remove), physics-nodes, pu3d
+engine-v5.dragonbones.lib
+engine-v5.ccs20.dll: x-studio
+engine-v5.ccs21.dll: x-studio
+engine-v5.xs.dll: x-studio
 
 engine-v5-lua.lib:
   Lua53 compat
