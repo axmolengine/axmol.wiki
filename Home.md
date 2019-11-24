@@ -1,9 +1,6 @@
-Welcome to the engine-v5 wiki!
-Another fork of cocos2d-x
+Welcome to the engine-v5 wiki, another advanced(超前的) fork of cocos2d-x
 
 ```txt
-engine-v5 is another cocos2d-x fork.
-
 Goals summary:
 1. C++17
 2. forcus on native game dev only
