@@ -1,8 +1,8 @@
 ## Git操作手册
 ### clone篇
 通常是通过命令git clone来down仓库，但是由于国内访问github都比较慢，因此我们这里有个“离线下载”的思路，c4games组织下engine-v5和engine-v5-3rd我们已经在https://gitee.com/simdsoft 组织下创建了镜像（相当于我们的离线下载服务器），然后我们初次clone的时候就可以直接从gitee下载源码（国内100M宽带，clone速度都非常快），详细命令如下:  
-clone主仓库: ```git clone https://github.com/simdsoft/engine-v5```  
-clone三方库: ```git clone https://github.com/simdsoft/engine-v5-3rd```  
+clone主仓库: ```git clone https://gitee.com/simdsoft/engine-v5```  
+clone三方库: ```git clone https://gitee.com/simdsoft/engine-v5-3rd```  
 clone完成后，可通过如下方式修改为你实际fork的url地址:  
 * 直接编辑.git/config文件，修改[remote "origin"]的url和pushurl后保存即可
 * 通过命令修改: ```git remote set-url --push origin https://github.com/<your git acount>/engine-v5```
