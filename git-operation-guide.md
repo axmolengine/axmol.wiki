@@ -5,7 +5,9 @@ clone主仓库: ```git clone https://gitee.com/simdsoft/engine-v5```
 clone三方库: ```git clone https://gitee.com/simdsoft/engine-v5-3rd```  
 clone完成后，可通过如下方式修改为你实际fork的url地址:  
 * 直接编辑.git/config文件，修改[remote "origin"]的url和pushurl后保存即可
-* 通过命令修改: ```git remote set-url --push origin https://github.com/<your git acount>/engine-v5```
+* 通过命令修改: ```git remote set-url --push origin https://github.com/<your git acount>/engine-v5```  
+  
+**另外如果3方库engine-v5-3rd也通过gitee下载下来了，那么直接拷贝所有文件到```engine-v5/external```目录下即可, 就不必再执行download-deps.py脚本了**
 
 ### PR篇
 提交PR有两种方式
