@@ -21,11 +21,11 @@ git remote set-url --push origin https://github.com/<your git acount>/engine-v5
 ### Review篇
 通常，可以再github网页上review代码，但如果想先合并PR在本地验证review，则可通过如下命令先merge远程pr到本地来跑代码验证:  
 ```sh
-git fetch origin pull/215/head:pr215
-git checkout pr215
+git fetch origin pull/219/head:pr219
+git checkout pr219
 ```
 或者直接合并远程PR到本地当前分支
 ```
-git pull origin pull/58/head
+git pull origin pull/219/head
 ```
-其中215是PR的id, pr215是本地分支名称
+其中219是PR的id, pr219是本地分支名称
