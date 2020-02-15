@@ -24,4 +24,8 @@ git remote set-url --push origin https://github.com/<your git acount>/engine-v5
 git fetch origin pull/215/head:pr215
 git checkout pr215
 ```
+或者直接合并远程PR到本地当前分支
+```
+git pull origin pull/58/head
+```
 其中215是PR的id, pr215是本地分支名称
