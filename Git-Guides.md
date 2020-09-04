@@ -22,6 +22,8 @@ git remote set-url --push origin https://github.com/<your git acount>/engine-x
   git remote add halx99 https://github.com/halx99/engine-x
   # 切到主仓库master分支
   git checkout master
+  # 同步一下原始仓库的master分支到本地master
+  git pull origin master
   # 从master拉一个分支
   git branch patch-1
   # 切到patch1
