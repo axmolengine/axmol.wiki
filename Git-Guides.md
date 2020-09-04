@@ -11,7 +11,7 @@ git remote set-url origin https://github.com/<your git acount>/engine-x
 git remote set-url --push origin https://github.com/<your git acount>/engine-x
 ```  
   
-**另外如果3方库engine-v5-3rd也通过gitee下载下来了，那么直接拷贝所有文件到```engine-x/external```目录下即可, 就不必再执行download-deps.py脚本了**
+**另外如果3方库engine-x-3rd也通过gitee下载下来了，那么直接拷贝所有文件到```engine-x/external```目录下即可, 就不必再执行download-deps.py脚本了**
 
 ### PR篇
 提交PR有两种方式
