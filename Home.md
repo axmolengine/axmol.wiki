@@ -7,3 +7,7 @@
 https://gitee.com/c4games/engine-x  
 https://gitee.com/c4games/engine-x-3rd
 
+
+## New project (python version must be 2.1x)
+* Cpp Project: ```cocos new -p cppgame.c4games.com -d D:\projects\ -l cpp --portrait CppGame```
+* Lua Project: ```cocos new -p luagame.c4games.com -d D:\projects\ -l lua --portrait LuaGame```
