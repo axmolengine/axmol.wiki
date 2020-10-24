@@ -1,11 +1,11 @@
-# Welcome to the cocos-re wiki, another fork of cocos2d-x-4.0
+# Welcome to the engine-x wiki, another fork of cocos2d-x-4.0
 
 ## Purpose:
 **Make cocos2d-x better**
 
 ## gitee repo:  
-https://gitee.com/c4games/cocos-re  
-https://gitee.com/c4games/cocos-re-3rd
+https://gitee.com/c4games/engine-x  
+https://gitee.com/c4games/engine-x-3rd
 
 
 ## New project (python2 or python3 works)
