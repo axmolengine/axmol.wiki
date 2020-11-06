@@ -31,7 +31,7 @@ git remote set-url --push origin https://github.com/<your git acount>/engine-x
   git push halx99 patch-1
   # 之后去github网页主仓库提PR即可
 ```
-**注: 在PR合并之前PR源分支的任何修改都会同步表现在PR评论区，也就是PR合并时包含PR开始到合并的每一条提交记录**
+**注: 在PR合并之前，PR源分支的任何修改都会同步表现在PR评论区，也就是PR合并时包含PR开始到合并的每一条提交记录**
 
 ### Review篇
 通常，可以再github网页上review代码，但如果想先合并PR在本地验证review，则可通过如下命令先merge远程pr到本地来跑代码验证:  
