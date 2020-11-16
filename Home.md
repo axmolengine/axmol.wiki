@@ -5,7 +5,7 @@
 
 ## gitee repo:  
 https://gitee.com/c4games/engine-x  
-https://gitee.com/c4games/engine-x-3rd
+https://gitee.com/c4games/engine-x-3rd (latest master, not require)
 
 
 ## New project (python2 or python3 works)
