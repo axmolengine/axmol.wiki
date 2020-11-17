@@ -4,7 +4,7 @@
 **Make cocos2d-x better**
 
 ## gitee repo:  
-https://gitee.com/c4games/engine-x  
+https://gitee.com/c4games/engine-x  (because gitee repo sync failed with too large, please upstream github always)
 https://gitee.com/c4games/engine-x-3rd (latest master, not require)
 
 
