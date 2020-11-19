@@ -5,8 +5,6 @@
 
 ## gitee repo:  
 https://gitee.com/c4games/engine-x  (because gitee repo sync failed with too large, please upstream github always)
-https://gitee.com/c4games/engine-x-3rd (latest master, not require)
-
 
 ## New project (python2 or python3 works)
 * Cpp Project: ```cocos new -p cppgame.c4games.com -d D:\dev\projects\ -l cpp --portrait CppGame```
