@@ -1,11 +1,9 @@
-# Welcome to the adxe wiki, another fork of cocos2d-x-4.0
+# Welcome to the axmol wiki, a fork of cocos2d-x-4.0
 
-## Purpose:
-**Make cocos2d-x better**
+What does the engine name `axmol` means or comes from?
 
-## New project (python2 or python3 works)
-* Cpp Project: ```cocos new -p cppgame.c4games.com -d D:\dev\projects\ -l cpp --portrait CppGame```
-* Lua Project: ```cocos new -p luagame.c4games.com -d D:\dev\projects\ -l lua --portrait LuaGame```
+- a: one
+- x: unknown or comes from cocos2d-x
+- mol: molecule
 
-## apk min size release(only contains armv7a arch)
-- CppGame-release.apk(3.34MB)
+pronounce of axmol should be: /æksmoʊl/
