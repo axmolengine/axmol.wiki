@@ -4,7 +4,7 @@
     - `a`: one
     - `x`: unknown or comes from cocos2d-x
     - `mol`: molecule
-- The axmol pronounce: /æksmoʊl/
+- The axmol pronounce: `/æksmoʊl/`
 - The axmol slug
     - Axmol is a fork of cocos2d-x-4.0
     - Axmol is an engine with a various low level capabilities , like molecules in our real world.
