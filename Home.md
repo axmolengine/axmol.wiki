@@ -8,4 +8,4 @@
 - The axmol slug
     - Axmol is a fork of cocos2d-x-4.0
     - Axmol is an engine with a various low level capabilities , like molecules in our real world.
-    - Axmol is a Multi-platform Engine for Desktop, XBOX (UWP) and Mobile games. (A fork of Cocos2d-x-4.0)
+    - Axmol is a Multi-platform Engine for Desktop, XBOX (UWP) and Mobile games.
