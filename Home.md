@@ -42,7 +42,8 @@ Some games made with Axmol Engine:
 
  * It’s free.
  * Open source, independent of any organization.
- * It’s a tested and stable solution that has been evolving since 2011
+ * It’s a tested and stable solution that has been evolving since 2011.
+ * Well maintained, with an active community of contributors.
  * Abundant documentation and tutorials available online, as much of the existing Cocos2d-x documentation is applicable to Axmol Engine with minimal modifications.
  * High performance, featuring OpenGL 2.0 and Metal support.
 
