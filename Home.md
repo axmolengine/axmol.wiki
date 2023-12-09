@@ -11,7 +11,6 @@ Supported platforms:
 
 Languages:
  * C++
- * Javascript
  * Lua
 
 Download it:
@@ -31,7 +30,7 @@ Some games made with Axmol Engine:
 
 # Who is Axmol Engine for
 
- * For any game creator in need of a multiplatform engine.
+ * For any game creator in need of a multi-platform engine.
  * For those who want to program mainly in C++.
  * For those who prefer a code-only engine, without without a graphical user interface.
  * For those requiring a lightweight, stable, and proven solution compatible with older hardware.
@@ -67,7 +66,7 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
  * New MediaPlayer via videotexture streaming render
  * Tons of new extensions
 
-[Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md )
+[Read the full improvements list here](/axmol/blob/dev/CHANGELOG.md )
 
 # FAQ
 
@@ -82,7 +81,7 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
     - Axmol is an engine with a various low level capabilities , like molecules in our real world.
     - Axmol is a Multi-platform Engine for Desktop, XBOX (UWP) and Mobile games.
 
-## Supported Physics engines and Texture Atlas
+## Supports Physics Engines and Custom Texture Atlas Implementations
 * [Check here](https://github.com/axmolengine/axmol/blob/dev/APPENDIX.md)
 
 ## How to contribute
