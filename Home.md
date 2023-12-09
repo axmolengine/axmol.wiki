@@ -66,7 +66,7 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
  * New MediaPlayer via videotexture streaming render
  * Tons of new extensions
 
-[Read the full improvements list here](/axmol/blob/dev/CHANGELOG.md )
+[Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md )
 
 # FAQ
 
