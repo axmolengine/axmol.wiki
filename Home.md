@@ -24,6 +24,11 @@ Important links:
  * [GitHub](https://github.com/axmolengine/axmol)
  * [Licence](https://github.com/axmolengine/axmol/blob/dev/LICENSE)
 
+Some games made with Axmol Engine:
+ * [OpenGD](https://github.com/Open-GD/OpenGD) (Open Source Geometry Dash)
+ * [Vigilante](https://github.com/aesophor/vigilante) (Pixel-art vampire metroidvania)
+ * [Other projects made with Axmol](https://github.com/topics/axmol)
+
 # Who is Axmol Engine for
 
  * For any game creator in need of a multiplatform engine.
@@ -65,7 +70,7 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
 
 # FAQ
 
-### What does the engine name `Axmol` stands for?
+## What does the engine name `Axmol` stands for?
 - The Axmol word structure:
     - `a`: one
     - `x`: unknown or comes from cocos2d-x
@@ -76,10 +81,10 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
     - Axmol is an engine with a various low level capabilities , like molecules in our real world.
     - Axmol is a Multi-platform Engine for Desktop, XBOX (UWP) and Mobile games.
 
-### Supported Physics engines and Texture Atlas
-[Check here](https://github.com/axmolengine/axmol/blob/dev/APPENDIX.md)
+## Supported Physics engines and Texture Atlas
+* [Check here](https://github.com/axmolengine/axmol/blob/dev/APPENDIX.md)
 
-### How to contribute
+## How to contribute
 
 * Suggestion, bug fixes, and improvements are highly appreciated.
 * [Instructions for contributing](https://github.com/axmolengine/axmol/blob/d8d3137515a73e5c2395cae04d6b5ef6b1cc6777/CONTRIBUTING.md)
