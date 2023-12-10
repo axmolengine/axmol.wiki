@@ -32,7 +32,7 @@ Some games made with Axmol Engine:
 
  * For any game creator in need of a multi-platform engine.
  * For those who want to program mainly in C++.
- * For those who prefer a code-only engine, without without a graphical user interface.
+ * For those who prefer a code-only engine, without a graphical user interface.
  * For those requiring a lightweight, stable, and proven solution compatible with older hardware.
  * For developers who need to update their Cocos2d-x projects.
  * For developers who want to port their Sprite Kit projects to Android.
