@@ -10,7 +10,7 @@
 
 # Games, apps and other products
 
-* [Axmol Examples](https://github.com/aismann/axmol_examples): examples of applications made with axmol 
+* [Axmol Examples](https://github.com/aismann/axmol_examples): examples of applications made with Axmol 
 * [Vigilante](https://github.com/aesophor/vigilante) 
 * [Open Geometry Dash (OpenGD) ](https://github.com/Open-GD/OpenGD)
 * [Grow Square](https://paulocoutinho.pages.dev/apps) 
