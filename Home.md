@@ -26,7 +26,7 @@ Important links:
 Some games made with Axmol Engine:
  * [OpenGD](https://github.com/Open-GD/OpenGD) (Open Source Geometry Dash)
  * [Vigilante](https://github.com/aesophor/vigilante) (Pixel-art vampire metroidvania)
- * [Other projects made with Axmol](https://github.com/topics/axmol)
+ * [Other interesting projects related with Axmol](https://github.com/axmolengine/axmol/discussions/694)
 
 # Who is Axmol Engine for
 
