@@ -77,9 +77,9 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
     - `mol`: molecule
 - The Axmol pronunciation: `/æksmoʊl/`
 - The Axmol slug:
-    - Axmol is a fork of cocos2d-x-4.0
-    - Axmol is an engine with a various low level capabilities , like molecules in our real world.
-    - Axmol is a Multi-platform Engine for Desktop, XBOX (UWP) and Mobile games.
+    - Axmol is a fork of Cocos2d-x v4.0
+    - Axmol is an engine with various low level capabilities, like molecules in our real world.
+    - Axmol is a multi-platform engine for desktop, Xbox (UWP) and mobile games.
 
 ## Supported Physics Engines and Custom Texture Atlas Implementations
 * [Check here](https://github.com/axmolengine/axmol/blob/dev/APPENDIX.md)
