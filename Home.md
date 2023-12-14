@@ -15,6 +15,7 @@ Languages:
 
 Download it:
  * [Latest Release](https://github.com/axmolengine/axmol/releases)
+ * [Gitee Mirror](https://gitee.com/axmolengine/axmol)
  * [How to install](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md)
 
 Important links:
