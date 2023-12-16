@@ -154,7 +154,7 @@ In summary:
 
 - Use the static `create` methods to create new instances of classes inheriting from `Ref`. In your own sub-classes of Axmol `Ref` objects (Node, Sprite etc), ensure that you implement these `create` methods too.  The create method should (almost always) have a call to `autorelease()` on that new object.
 - All sub-classes of Node will automatically call `retain()` and `release()` on child nodes (added via `addChild()` etc.). We do not need to explicitly retain or release these objects.
-- If we need to hold a reference to an Axmol object for some particular reason (reference to previous example with a field named `_mySprite`), then we must call `retain()` when we store the reference, and `release()` when we no longer require it. Example:
+- If we need to hold a reference to a `Ref` object for some particular reason, then we must call `retain()` when we store the reference, and `release()` when we no longer require it. For example:
 
 ```
 class MyNode : public ax::Node
