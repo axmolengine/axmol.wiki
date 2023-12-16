@@ -22,7 +22,7 @@ Ref::Ref()
 }
 ```
 
-If an object is explicitly freed via `delete`, then memory associated with it will be freed, but if areas of the code hold references to this object, then this will result in undefined behaviour (crashes etc.).  The reason is that there is no way to notify the holders of those references that the reference to that object is now invalid.  So, how do we avoid this situation? 
+If an object is explicitly freed via `delete`, then memory associated with it will be freed, but if areas of the code hold references to this object, then this will result in undefined behaviour (crashes etc.).  The reason is that there is no way to notify the holders of those references that the memory associated with that object is no longer valid.  So, how do we avoid this situation? 
 
 The solution is to use the `Ref::retain()`/`Ref::release()` methods.
 
