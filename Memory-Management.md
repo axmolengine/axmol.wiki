@@ -170,8 +170,8 @@ private:
 
 Implementation of `MyNode`:
 ```cpp
-// In current main loop cycle init() is called:
-bool MyNode::init() {
+bool MyNode::init() // In current main loop cycle init() is called:
+{
     //...
     _mySprite = Sprite::create(); // _referenceCount = 1, added to auto-release pool
     _mySprite->retain(); // _referenceCount = 2 (in auto-release pool)
@@ -179,8 +179,7 @@ bool MyNode::init() {
     //...
 }
 
-// Destructor
-MyNode::~MyNode()
+MyNode::~MyNode() // Destructor
 {
    if (_mySprite != nullptr)
        _mySprite->release(); // _referenceCount = _referenceCount - 1
