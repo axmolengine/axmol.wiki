@@ -12,7 +12,7 @@ When cocos2d-iphone was ported over to C++ and became Cocos2d-x, the same memory
 
 The majority of classes in Axmol inherit from `ax::Ref`, which handles the reference counting for the instances created from those classes. Reference counting is a way to track how many explicit links there are to a specific resource, which in this case is an object of a class based on `ax::Ref` (such as Node, Sprite etc. etc.).
 
-If you create an object with the `new` operator, then that object will instantly have a reference count of 1. You can see this in the constructor of `Ref` (located in `Ref.cpp`):
+If you create an object with the `new` operator, then that object will instantly have a reference count of 1. You can see this in the constructor of `Ref` (see `Ref.cpp`):
 ```
 Ref::Ref()
     : _referenceCount(1)  // when the Ref is created, the reference count of it is 1
@@ -27,7 +27,7 @@ If an object is explicitly freed via `delete`, then memory associated with it wi
 The solution is to use the `Ref::retain()`/`Ref::release()` methods.
 
 Calling `retain()` on an object will *increase* its reference count by 1.
-Calling `release()` on an object will *decreate* its reference count by 1. If at any point the reference count becomes 0, the object automatically frees itself, via the `delete` operator.  Refer to the code in `void Ref::release()` (`Ref.cpp`):
+Calling `release()` on an object will *decrease* its reference count by 1. If at any point the reference count becomes 0, the object automatically frees itself, via the `delete` operator.  Refer to the code in `void Ref::release()` (see `Ref.cpp`):
 
 ```
 void Ref::release()
