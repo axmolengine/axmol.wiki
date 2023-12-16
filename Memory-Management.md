@@ -6,7 +6,7 @@ Axmol is based on Cocos2d-x, and Cocos2d-x is based on Cocos2d-iphone, which was
 
 The (old) memory management policy of Objective-C can be read about [here](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/MemoryMgmt/Articles/mmRules.html#//apple_ref/doc/uid/20000994-BAJHFBGH)
 
-When cocos2d-iphone was ported over to C++ and became Cocos2d-x, the same memory management model was used.  Given Axmol is based on Cocso2d-x v4, it's also inherited that same memory management model.
+When cocos2d-iphone was ported over to C++ and became Cocos2d-x, the same memory management model was used.  Given Axmol is based on Cocso2d-x v4, it has also inherited that same memory management model.
 
 ## The basics (retain and release)
 
