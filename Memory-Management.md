@@ -193,8 +193,8 @@ On the next main loop cycle, the auto-release pool is processed, so 1 is deducte
 
 To reduce the amount of code used to retain, release and set a variable to null, there are a few macros to use:
 
-`AX_SAFE_RELEASE(object)` = If object is not null, then this calls `object->release()`
-`AX_SAFE_RELEASE_NULL(object)` = If object is not null, then this calls `object->release()` and `object = nullptr`
-`AX_SAFE_RETAIN(object)` = If object is not null, then this calls `object->retain()`
+- `AX_SAFE_RELEASE(object)` = If object is not null, then this calls `object->release()`
+- `AX_SAFE_RELEASE_NULL(object)` = If object is not null, then this calls `object->release()` and `object = nullptr`
+- `AX_SAFE_RETAIN(object)` = If object is not null, then this calls `object->retain()`
 
 More macros can be found in `PlatformMacros.h`.
