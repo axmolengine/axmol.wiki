@@ -281,7 +281,7 @@ As you can see from the above example, this addresses both situations of danglin
 
 If you're thinking, "Why isn't this used throughout the Axmol engine code?", well, as mentioned earlier, there are overheads to using the `ax::RefPtr`, the specifics of which may be a topic for another article.  What is important is getting the most performance out of Axmol, so writing code to call `retain()` and `release()` for memory management of objects is the most appropriate thing to do in order to achieve that goal.
 
-## Custom Axmol Containers
+## Custom Axmol containers with built-in reference management 
 
 There are several containers implemented in Axmol which serve to hold Axmol objects (sub-classes of `Ref`).  These containers will automatically call `retain()` and `release()` on object insertion and removal respectively.
 
