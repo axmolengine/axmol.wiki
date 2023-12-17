@@ -193,7 +193,90 @@ On the next main loop cycle, the auto-release pool is processed, so 1 is deducte
 To reduce the amount of code used to retain, release and set a variable to null, there are a few macros to use:
 
 - `AX_SAFE_RELEASE(object)` = If object is not null, then this calls `object->release()`
-- `AX_SAFE_RELEASE_NULL(object)` = If object is not null, then this calls `object->release()` and `object = nullptr`
+- `AX_SAFE_RELEASE_NULL(object)` = If object is not null, then this calls `object->release()` and sets `object = nullptr`
 - `AX_SAFE_RETAIN(object)` = If object is not null, then this calls `object->retain()`
 
 More macros can be found in `PlatformMacros.h`.
+
+## Detecting memory leaks and dangling references
+
+Diagnostic functionality exists that you can enable during development to help with detecting memory leaks and dangling references of `Ref` objects. This comes in the form of the `AX_REF_LEAK_DETECTION` preprocessor define (see `Ref.h`):
+
+``` cpp
+#define AX_REF_LEAK_DETECTION 0
+```
+
+When `AX_REF_LEAK_DETECTION` is set to 1, all Axmol object references will be tracked, which gives us the ability to check for a few different issues.
+
+### Catching memory leaks
+
+The reference count is tracked, so at any point, you may call the static method `Ref::printLeaks()` to print out a list of all objects remaining in the tracking list.  An object would only be in the list if its reference count is greater than 0, meaning it has not yet been freed.  The `Ref::printLeaks()` method can be called at any time, but that wouldn't be really useful.  Where you want to call this is as close to the last object to be destroyed when closing the application.  For example, from `AppDelegate::~AppDelegate()`:
+
+```cpp
+AppDelegate::~AppDelegate() 
+{
+#if AX_REF_LEAK_DETECTION
+    ax::Ref::printLeaks();
+#endif
+}
+```
+
+On application exit, you will get a list of objects that have not yet been freed.  Generally, this would mean that `release()` was never called on those objects.  The higher the reference count shown for an object, the more areas of code holding a reference to it.
+
+### Dangling references
+
+When memory is being freed for a `Ref` object, the reference count is checked to ensure it is equal to 0, since nothing should be holding onto a reference to this object (for example, a pointer to it). 
+
+If the reference count is not equal to zero, then something is still be holding a reference to this object. What this means is that when the memory is freed, any reference to that object will now no longer be pointing to valid content, and any attempt to use that reference will result in undefined behaviour (such as a crash of the app).
+
+This situation is usually caused by either accidentally using the `delete` operator on a `Ref` object, or calling `release()` without a prior matching `retain()`.
+
+NOTE: It required, `AX_REF_LEAK_DETECTION` may be enabled in a release build, but only do this if and only if you absolutely need to, and disable it when you no longer need it.
+
+## RefPtr: Yet more convenience
+
+More convenience at a (subjectively) low price, since there is some overhead.
+
+The easiest mistake to make is forgetting to add a `release()` call for every `retain()` used, or vice versa (although rarer).
+
+You can avoid this situation in your own code if you use the `ax::RefPtr`, which is a relatively smart pointer, implemented in such a way to be similar to the `std::shared_ptr`.  What this does is handle the `retain()` and `release()` for you automatically.  
+
+For example:
+
+```cpp
+Sprite*_mySprite = nullptr;
+
+_mySprite = Sprite::create();
+_mySprite->retain();
+// do some stuff with this sprite
+// then later...
+_mySprite->release(); // Finally releases the reference, and if it happens to equal 0, it is freed from memory
+_mySprite = nullptr;
+```
+
+or with macros:
+```cpp
+Sprite*_mySprite = nullptr;
+
+_mySprite = Sprite::create();
+AX_SAFE_RETAIN(_mySprite);
+someParentNode->addChild(_mySprite);
+// do some stuff with this sprite
+// then later...
+AX_SAFE_RELEASE_NULL(_mySprite); // Finally releases the reference, and if it happens to equal 0, it is freed from memory
+```
+
+With `RefPtr`, the above code is changed to the following:
+```cpp
+ax::RefPtr<Sprite>_mySprite;
+
+_mySprite = Sprite::create(); // RefPtr automatically calls `retain()`
+someParentNode->addChild(_mySprite); // Use it as you normally would
+// do some stuff with this sprite
+// then later...
+_mySprite = nullptr; // RefPtr automatically calls `release()` and becomes a nullptr to no longer point at any memory
+```
+
+As you can see from the above example, this addresses both situations of dangling references and memory leaks.  
+
+If you're thinking, "Why isn't this used throughout the Axmol engine code?", well, as mentioned earlier, there are overheads to using the `ax::RefPtr`, the specifics of which may be a topic for another article.  What is important is getting the most performance out of Axmol, so writing code to call `retain()` and `release()` for memory management of objects is the most appropriate thing to do in order to achieve that goal.
