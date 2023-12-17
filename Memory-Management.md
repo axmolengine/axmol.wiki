@@ -74,11 +74,11 @@ In this case, a `retain`/`release` combination is *not* required, since the numb
 If at any point you no longer require the explicit reference to `_mySprite`, then simply release it, and set that member variable to `nullptr` to indicate it is no longer valid.
 
 ```cpp
-_mySprite->releasee(); _referenceCount becomes 1 
+_mySprite->release(); _referenceCount becomes 1 
 _mySprite = nullptr;
 ```
 
-At this point the sprite still exists, and has not been freed, because the refernece count is 1.  That referene is still being held within the scene child node list.  When that scene itself is freed (also by a `release`) and its reference count becomes 0, so the destructor is called, then the scene calls `release` on all child nodes belonging to it.  Any child objects that are released and now have a reference count of 0, such as our eaxmple sprite, will automatically be deleted from memory.  So far so good... or not quite!
+At this point the sprite still exists, and has not been freed, because the reference count is 1.  That reference is still being held within the scene child node list.  When that scene itself is freed (also by a `release`) and its reference count becomes 0, so the destructor is called, then the scene calls `release` on all child nodes belonging to it.  Any child objects that are released and now have a reference count of 0, such as our example sprite, will automatically be deleted from memory.  So far so good... or not quite!
 
 Let's say we do this:
 ```cpp
@@ -138,7 +138,7 @@ sprite->retain(); // _referenceCount = 3
 sprite->autorelease(); // will delete 1 reference at the end of the main loop
 ```
 
-So, when it gets to the end of the main loop, this happens (pseudocode):
+So, when it gets to the end of the main loop, this happens (pseudo-code):
 ```
 foreach (item in list)
 {
