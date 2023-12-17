@@ -280,3 +280,61 @@ _mySprite = nullptr; // RefPtr automatically calls `release()` and becomes a nul
 As you can see from the above example, this addresses both situations of dangling references and memory leaks.  
 
 If you're thinking, "Why isn't this used throughout the Axmol engine code?", well, as mentioned earlier, there are overheads to using the `ax::RefPtr`, the specifics of which may be a topic for another article.  What is important is getting the most performance out of Axmol, so writing code to call `retain()` and `release()` for memory management of objects is the most appropriate thing to do in order to achieve that goal.
+
+## Custom Axmol Containers
+
+There are several containers implemented in Axmol which serve to hold Axmol objects (sub-classes of `Ref`).  These containers will automatically call `retain()` and `release()` on object insertion and removal respectively.
+
+They are:
+
+- `ax::Vector<Ref*>` (see `Vector.h`): Holds a lit of items, similar to `std::vector`
+- `ax::Map<Key, Ref*>` (see `Map.h`): Holds key/value pairs, similar to `std::unordered_map`.  The Axmol object must be stored in the value field, not the key field.
+
+If you need to store a list of objects, for example, a bunch of sprites, in order to quickly access them later without having to search the child nodes of their parent object, then you may want to store them in a container.  Let's say that you want to use a key/value store, so a map of items.  If you attempted to use `std::vector`, and to ensure there are no dangling references, you would write code similar to this:
+
+```cpp
+std::vector<Sprite*> _sprites;
+
+Sprite* sprite1 = Sprite::create();
+addChild(sprite1);
+_sprites.push_back(sprite1);
+sprite1->retain();
+
+Sprite* sprite2 = Sprite::create();
+addChild(sprite2);
+_sprites.push_back(sprite2);
+sprite2->retain();
+```
+
+When you no longer need the sprites in the container, then you would do something like this:
+
+```cpp
+for (auto&& sprite : _sprites)
+{
+    sprite->release();
+}
+
+_sprites.clear(); // You have released all the sprites, so clear the container
+```
+
+Now, if you forget to call `retain()` or `release()`, you will end up with problems, as described previously.
+
+To avoid these issues, and write less code, you can instead use the custom Axmol containers. For the example above, we will use `ax::Vector`:
+
+```cpp
+ax::Vector<Sprite*> _sprites;
+
+Sprite* sprite1 = Sprite::create();
+addChild(sprite1);
+_sprites.pushBack(sprite1); // Note that we no longer need to call retain(), since it's done for us within this container
+
+Sprite* sprite2 = Sprite::create();
+addChild(sprite2);
+_sprites.pushBack(sprite2);
+```
+
+When you no longer need the list of sprites, then you do this:
+
+```cpp
+_sprites.clear(); // This automatically calls release() on all the items in the list, then empties the list.
+```
