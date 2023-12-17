@@ -231,7 +231,7 @@ If the reference count is not equal to zero, then something is still be holding 
 
 This situation is usually caused by either accidentally using the `delete` operator on a `Ref` object, or calling `release()` without a prior matching `retain()`.
 
-NOTE: It required, `AX_REF_LEAK_DETECTION` may be enabled in a release build, but only do this if and only if you absolutely need to, and disable it when you no longer need it.
+NOTE: If required, `AX_REF_LEAK_DETECTION` may be enabled in a release build, but only do this if and only if you absolutely need to, and disable it when you no longer need it.
 
 ## RefPtr: Yet more convenience
 
