@@ -16,7 +16,7 @@
     - [cocos2d-x-tutorial-for-beginners](https://www.kodeco.com/1848-cocos2d-x-tutorial-for-beginners)
     - [http://wizardfu.com/book/cocos2d-x](http://wizardfu.com/book/cocos2d-x/)
     - Check the Web for more tutorials!
-- Last but not least: The Axmol 'cpp_tests' project: 
+- Last but not least: The Axmol 'cpp_tests' project
     - Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
 # Axmol in the press
