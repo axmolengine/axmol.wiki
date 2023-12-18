@@ -1,6 +1,6 @@
 # Apps using Axmol can be found on web and on some showcase channels like below
 
-* [Discord showcase](https://discord.gg/DMgH6kPk)
+* [Discord showcase](https://discord.gg/HCUEPhJw)
 * [Axmol GitHub Topics](https://github.com/topics/axmol)
 
 
