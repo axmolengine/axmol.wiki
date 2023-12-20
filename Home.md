@@ -49,7 +49,7 @@ Projects:
 # Axmol Engine community
 
 Please join us!
- * [GitHub Discussions](https://github.com/axmolengine/axmol/discussions)
+ * [GitHub Discussions (Axmol's main discussion board)](https://github.com/axmolengine/axmol/discussions)
  * [Discord](https://discord.gg/TvY2nwPbQR) 
  * [Reddit](https://www.reddit.com/r/axmol/)
 
