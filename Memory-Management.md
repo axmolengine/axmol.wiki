@@ -333,8 +333,13 @@ addChild(sprite2);
 _sprites.pushBack(sprite2);
 ```
 
-When you no longer need the list of sprites, then you do this:
+When you no longer need the list of sprites, empty the list:
 
 ```cpp
 _sprites.clear(); // This automatically calls release() on all the items in the list, then empties the list.
+```
+
+The same applies if you remove specific entries from the list.  For example, if we only want to remove the first sprite in the list, then we simply call:
+```cpp
+_sprites.erase(0); // Remove first entry in the list. This automatically calls release() on the sprite object being removed
 ```
