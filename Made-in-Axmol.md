@@ -33,6 +33,7 @@ To make your game, app or extension to appear in the search, please do not forge
 # C++ tutorials
 - [Learn C++](https://www.learncpp.com)
 - [C++ Reference](https://en.cppreference.com/w/)
+- [C++ Core Guidelines (2023)](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html)
 
 # Axmol in the press
 - [Code & Web: What is Axmol Engine](https://www.codeandweb.com/knowledgebase/what-is-axmol-engine) 
