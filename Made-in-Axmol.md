@@ -6,7 +6,7 @@
 To make your game, app or extension to appear in the search, please do not forget to add the topic "Axmol" to your repository.
 
 
-# Axmol Tutorials
+# Axmol tutorials
 - [Code & Web Axmol Tutorials](https://www.codeandweb.com/texturepacker/tutorials/axmol)
     - [How to use 2d dynamic light effects in Axmol Engine](https://www.codeandweb.com/spriteilluminator/tutorials/how-to-use-light-effects-with-axmol-engine) / [GitHub](https://github.com/CodeAndWeb/axmol-dynamic-lighting-example)
     - [How to create a physics enabled game with Axmol Engine](https://www.codeandweb.com/physicseditor/tutorials/how-to-create-a-physics-enabled-game-with-axmol-engine) / [GitHub](https://github.com/CodeAndWeb/axmol-game-engine-physics-tutorial)
@@ -15,6 +15,10 @@ To make your game, app or extension to appear in the search, please do not forge
 - [How to port Cocos2d-x game to Axmol game engine](https://anivalegames.com/2023/03/04/how-to-port-cocos2d-x-game-to-axmol-game-engine/) 
 - [Axmol Engine - Android Studio - Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
 - Last but not least: The Axmol 'cpp-tests'. Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
+
+# Axmol advanced tutorials
+
+- [Memory Management in Axmol ](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 
 # Cocos2d-x tutorials
 - [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/) (If you're a true beginner with Cocos-Axmol, please check this first!)   
