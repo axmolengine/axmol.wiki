@@ -14,8 +14,7 @@ Languages:
  * Lua
 
 Download it:
- * [Latest Release](https://github.com/axmolengine/axmol/releases)
- * [Gitee Mirror](https://gitee.com/axmolengine/axmol)
+ * [Latest Release](https://github.com/axmolengine/axmol/releases) / [Mirror](https://gitee.com/axmolengine/axmol)
  * [How to install](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md)
 
 Important links:
@@ -25,8 +24,8 @@ Important links:
  * [Licence](https://github.com/axmolengine/axmol/blob/dev/LICENSE)
  * [Migration guide for Cocos2d-x users](https://github.com/axmolengine/axmol/discussions/1231) 
 
-Projects:
- * Please check our page [Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) for some showcase channels, tutorials and other interesting stuff.
+Projects & tutorials:
+ * Please check our page [Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol).
 
 # Who is Axmol Engine for
 
@@ -49,8 +48,8 @@ Projects:
 # Axmol Engine community
 
 Please join us!
- * [GitHub Discussions (Axmol's main discussion board)](https://github.com/axmolengine/axmol/discussions)
- * [Discord](https://discord.gg/TvY2nwPbQR) 
+ * [GitHub Discussions](https://github.com/axmolengine/axmol/discussions) (preferred way for questions and discussing the engine)
+ * [Discord](https://discord.gg/QjaQBhFVay)
  * [Reddit](https://www.reddit.com/r/axmol/)
 
 # Why Axmol was born (Why a fork of Cocos2d-x)
@@ -90,3 +89,4 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
 * Suggestions, bug fixes, and improvements are highly appreciated!
 * [Instructions for contributing](https://github.com/axmolengine/axmol/blob/d8d3137515a73e5c2395cae04d6b5ef6b1cc6777/CONTRIBUTING.md)
 * [Collaborators list](https://github.com/axmolengine/axmol/blob/dev/AUTHORS.md)
+* Please do not forget to add the topic "Axmol" to any related repository you create!
