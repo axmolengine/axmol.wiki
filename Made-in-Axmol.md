@@ -1,7 +1,7 @@
 # Extensions, games, apps and forks
 
 * [On GitHub - search by topic](https://github.com/topics/axmol)
-* [On Discord, #showcase channel](https://discord.gg/HCUEPhJw)
+* [On Discord, #showcase channel](https://discord.gg/QjaQBhFVay)
 
 To make your game, app or extension to appear in the search, please do not forget to add the topic "Axmol" to your repository.
 
