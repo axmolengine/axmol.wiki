@@ -17,7 +17,7 @@ To make your game, app or extension to appear in the search, please do not forge
 - Last but not least: The Axmol 'cpp-tests'. Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
 # Cocos2d-x tutorials
-- [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/)    
+- [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/) (If you're a true beginner with Cocos-Axmol, please check this first!)   
 - [Cocos2d-x tutorial for beginners](https://www.kodeco.com/1848-cocos2d-x-tutorial-for-beginners)
 
 
