@@ -3,7 +3,7 @@
 * [On GitHub - search by topic](https://github.com/topics/axmol)
 * [On Discord, #showcase channel](https://discord.gg/QjaQBhFVay)
 
-To make your game, app or extension to appear in the GitHub search, please do not forget to add the topic "Axmol" to your repository.
+To make your game, app or extension to appear in the GitHub search, please do not forget to add the topic "`Axmol`" to your repository.
 
 
 # Axmol tutorials
