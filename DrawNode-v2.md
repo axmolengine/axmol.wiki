@@ -9,11 +9,13 @@ Content isn't stabil yet!
 
 - `Filled Polygon` and `DrawNodeVersion`
 
-![image](https://github.com/axmolengine/axmol/assets/8652787/ccc10124-f4a7-4d08-9fe0-f663a6ddc64e)
+![image](https://github.com/axmolengine/axmol/assets/8652787/af6042ac-2e93-49ea-b583-94c4e5c375e5)
+
+Yellow = v1, Orange = v2
 
 Each 'drawPolygon()' behavior can be controlled separately with 'DrawNodeVersion':
 
-- `DrawNode::DrawNodeVersion::v1`  (cocos2dx/axmol 1.x/2.0)
+- `DrawNode::DrawNodeVersion::v1`  (cocos2dx/axmol 1.x/2.0)  
 - `DrawNode::DrawNodeVersion::v2`  (axmol 2.1)
 
 Source snippet:
