@@ -25,10 +25,10 @@ for (int iy = 0; iy < 5; iy++)
 	x = 0;
 	for (int ix = 0; ix < 13; ix++)
 	{
-		wrongOrder4[0] = Vec2(x + o + w, y + o - h);
-		wrongOrder4[1] = Vec2(x + o + w * 2, y + o);
-		wrongOrder4[2] = Vec2(x + o + w * 2 + h, y + o + w);
-		wrongOrder4[3] = Vec2(x + o + w * 2, y + o + w * 2);
+		vertices[0] = Vec2(x + o + w, y + o - h);
+		vertices[1] = Vec2(x + o + w * 2, y + o);
+		vertices[2] = Vec2(x + o + w * 2 + h, y + o + w);
+		vertices[3] = Vec2(x + o + w * 2, y + o + w * 2);
 
 		if (AXRANDOM_0_1() > 0.5f)
 		{
@@ -40,7 +40,7 @@ for (int iy = 0; iy < 5; iy++)
 			drawNode1->setDNVersion(DrawNode::DrawNodeVersion::v2);
 			color = Color4F::ORANGE;
 		}
-		drawNode1->drawPolygon(wrongOrder4, 4, Color4F(0.7f, 0.7f, 0.7f, 0.5f), 1, color);
+		drawNode1->drawPolygon(vertices, 4, Color4F(0.7f, 0.7f, 0.7f, 0.5f), 1, color);
 		x += 70;
 	}
 	y += 80;
