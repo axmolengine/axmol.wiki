@@ -4,7 +4,7 @@
 Not finished!!! 
 Content isn't stabil yet!
 
-## DrawNode - New API
+## DrawNode v2 - New API
 - drawPie()
 
 - `Filled Polygon` and `DrawNodeVersion`
