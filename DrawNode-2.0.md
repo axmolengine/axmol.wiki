@@ -14,3 +14,9 @@ Content isn't stabil yet!
 ### Performance
 
 ### Restrictions
+- `Filled Polygon` using Poly2Tri for triangulation
+   
+   - Since there are no Input validation of the data given for triangulation you need to think about this. 
+   - Poly2Tri/drawPolygon() does not support repeat points within epsilon.
+   - If you have a cyclic function that generates random points make sure you don't add the same coordinate twice.
+   - If you are given input and aren't sure same point exist twice you need to check for this yourself.
