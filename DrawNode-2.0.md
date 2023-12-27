@@ -13,7 +13,7 @@ Content isn't stabil yet!
 ## DrawNode - Tricks 'n' Tips
 ### Performance
 - `Filled Polygon`
-   - using Poly2Tri for triangulation and has the same restrictions!
+   - using Poly2Tri for triangulation and has the same restrictions (no checks for performance)!
 
 - `Individual Thickness`
    - `Thickness = 1.0f` (default) is the fastest.
