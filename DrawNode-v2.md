@@ -6,8 +6,47 @@ Content isn't stabil yet!
 
 ## DrawNode - New API
 - drawPie()
-- Filled Polygon
+
+- `Filled Polygon` and `DrawNodeVersion`
+
+![image](https://github.com/axmolengine/axmol/assets/8652787/ccc10124-f4a7-4d08-9fe0-f663a6ddc64e)
+
+You can control the drawPolygon behaviour with `DrawNodeVersion`:
+
+- `DrawNode::DrawNodeVersion::v1`  (cocos2dx/axmol 1.x/2.0)
+- `DrawNode::DrawNodeVersion::v2`  (axmol 2.1)
+
+Source snippet:
+```c++
+for (int iy = 0; iy < 5; iy++)
+{
+	x = 0;
+	for (int ix = 0; ix < 13; ix++)
+	{
+		wrongOrder4[0] = Vec2(x + o + w, y + o - h);
+		wrongOrder4[1] = Vec2(x + o + w * 2, y + o);
+		wrongOrder4[2] = Vec2(x + o + w * 2 + h, y + o + w);
+		wrongOrder4[3] = Vec2(x + o + w * 2, y + o + w * 2);
+
+		if (AXRANDOM_0_1() > 0.5f)
+		{
+			drawNode1->setDNVersion(DrawNode::DrawNodeVersion::v1);
+			color = Color4F::YELLOW;
+		}
+		else
+		{
+			drawNode1->setDNVersion(DrawNode::DrawNodeVersion::v2);
+			color = Color4F::ORANGE;
+		}
+		drawNode1->drawPolygon(wrongOrder4, 4, Color4F(0.7f, 0.7f, 0.7f, 0.5f), 1, color);
+		x += 70;
+	}
+	y += 80;
+}
+```
+
 - Individual Thickness
+
 - Scale/Rotation
 
 ## DrawNode - Tricks 'n' Tips
