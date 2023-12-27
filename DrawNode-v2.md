@@ -1,4 +1,4 @@
-# DrawNode 2.0
+# DrawNode v2
 
 ***  work in progress ***
 Not finished!!! 
