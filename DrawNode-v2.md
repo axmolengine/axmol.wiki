@@ -15,6 +15,7 @@ Yellow = v1, Orange = v2
 
 Each 'drawPolygon()' behavior can be controlled separately with 'DrawNodeVersion':
 
+`setDNVersion()`
 - `DrawNode::DrawNodeVersion::v1`  (cocos2dx/axmol 1.x/2.0)  
 - `DrawNode::DrawNodeVersion::v2`  (axmol 2.1)
 
@@ -50,6 +51,15 @@ for (int iy = 0; iy < 5; iy++)
 - Individual Thickness
 
 - Scale/Rotation
+```
+    setDNScale()
+    setDNScaleX()
+    setDNScaleY()
+    setDNRotation()
+    getDNRotation()
+    setDNCenter()
+    getDNCenter()
+```
 
 ## DrawNode - Tricks 'n' Tips
 ### Performance
