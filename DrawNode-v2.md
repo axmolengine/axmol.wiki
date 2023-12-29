@@ -55,6 +55,8 @@ for (int iy = 0; iy < 5; iy++)
 ```
 
 - `Individual Thickness`
+  - Optional parameter on the most `'draw*()'` methods.
+  - Default value: `1.0f`
 
 - `Scale/Rotation/Position`
 ```
