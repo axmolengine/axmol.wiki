@@ -87,3 +87,7 @@ Position:
    - Poly2Tri does not support repeat points within epsilon.
    - If you have a cyclic function that generates random points make sure you don't add the same coordinate twice.
    - If you are given input and aren't sure same point exist twice you need to check for this yourself.
+
+- Thickness
+Thickness values > ~4 showing wrong artefakts (e.g. drawPie() example)
+![image](https://github.com/axmolengine/axmol/assets/8652787/6e0962e6-08b1-4eef-ab0e-e1500787ca83)
