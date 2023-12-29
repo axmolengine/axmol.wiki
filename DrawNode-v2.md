@@ -7,6 +7,11 @@ Content isn't stabil yet!
 ## DrawNode v2 - New API
 - drawPie()
 
+Having 4 different drawing modus
+
+![image](https://github.com/axmolengine/axmol/assets/8652787/1431d2cc-4590-4059-af4a-4c5005f0abf0)
+
+
 - `Filled Polygon` and `DrawNodeVersion`
 
 ![image](https://github.com/axmolengine/axmol/assets/8652787/af6042ac-2e93-49ea-b583-94c4e5c375e5)
