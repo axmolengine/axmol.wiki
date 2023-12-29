@@ -5,7 +5,7 @@ Not finished!!!
 Content isn't stabil yet!
 
 ## DrawNode v2 - New API
-- drawPie()
+- `drawPie()`
 
 Having 4 different drawing modus
 
@@ -16,7 +16,8 @@ Having 4 different drawing modus
 
 ![image](https://github.com/axmolengine/axmol/assets/8652787/af6042ac-2e93-49ea-b583-94c4e5c375e5)
 
-Yellow = v1, Orange = v2
+v1 = Yellow
+v2 = Orange
 
 Each 'drawPolygon()' behavior can be controlled separately with 'DrawNodeVersion':
 
@@ -53,9 +54,9 @@ for (int iy = 0; iy < 5; iy++)
 }
 ```
 
-- Individual Thickness
+- `Individual Thickness`
 
-- Scale/Rotation/Position
+- `Scale/Rotation/Position`
 ```
 Scale:
     setDNScale()
@@ -88,7 +89,7 @@ Position:
    - If you have a cyclic function that generates random points make sure you don't add the same coordinate twice.
    - If you are given input and aren't sure same point exist twice you need to check for this yourself.
 
-- `Thickness`
+- `Individual Thickness`
 
 Thickness values > ~4 showing artefakts (e.g. `drawPie()` example)
 ![image](https://github.com/axmolengine/axmol/assets/8652787/6e0962e6-08b1-4eef-ab0e-e1500787ca83)
