@@ -55,15 +55,20 @@ for (int iy = 0; iy < 5; iy++)
 
 - Individual Thickness
 
-- Scale/Rotation
+- Scale/Rotation/Position
 ```
+Scale:
     setDNScale()
     setDNScaleX()
     setDNScaleY()
+Rotation:
     setDNRotation()
     getDNRotation()
     setDNCenter()
     getDNCenter()
+Position:
+    setPosition()
+    getPosition()
 ```
 
 ## DrawNode - Tricks 'n' Tips
