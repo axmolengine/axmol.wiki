@@ -91,5 +91,5 @@ Position:
 
 - `Individual Thickness`
 
-Thickness values > ~4 showing artefakts (e.g. `drawPie()` example)
+Thickness values > ~4 showing artefakts on open polygons (e.g. `drawPie()` example)
 ![image](https://github.com/axmolengine/axmol/assets/8652787/6e0962e6-08b1-4eef-ab0e-e1500787ca83)
