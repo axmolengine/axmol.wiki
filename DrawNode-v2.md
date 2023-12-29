@@ -1,5 +1,3 @@
-# DrawNode v2
-
 ***  work in progress ***
 Not finished!!! 
 Content isn't stabil yet!
