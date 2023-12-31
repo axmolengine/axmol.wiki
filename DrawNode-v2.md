@@ -7,21 +7,19 @@ Content isn't stabil yet!
 
 Having 4 different drawing modus
 
-![image](https://github.com/axmolengine/axmol/assets/8652787/1431d2cc-4590-4059-af4a-4c5005f0abf0)
+![image](https://github.com/axmolengine/axmol/assets/8652787/ae2e2e5d-6005-4476-8c7f-80915537172b)
 
 
-- `Filled Polygon` and `DrawNodeVersion`
+- `Filled Polygon` and backwards compatibility
 
-![image](https://github.com/axmolengine/axmol/assets/8652787/af6042ac-2e93-49ea-b583-94c4e5c375e5)
+![image](https://github.com/axmolengine/axmol/assets/8652787/4e7cf690-8ea2-4faf-89d6-b52a157b4b4f)
 
-v1 = Yellow
-v2 = Orange
+cocos2dx/axmol 1.x/2.0 = Yellow = setIsConvex(true)
+axmol 2.1              = Orange = setIsConvex(false) default
 
-Each 'drawPolygon()' behavior can be controlled separately with 'DrawNodeVersion':
+Each 'drawPolygon()' backwards compatibility can be controlled separately with 'setIsConvex(true/false)':
 
-`setDNVersion()`
-- `DrawNode::DrawNodeVersion::v1`  (cocos2dx/axmol 1.x/2.0)  
-- `DrawNode::DrawNodeVersion::v2`  (axmol 2.1)
+
 
 Source snippet:
 ```c++
@@ -37,12 +35,12 @@ for (int iy = 0; iy < 5; iy++)
 
 		if (AXRANDOM_0_1() > 0.5f)
 		{
-			drawNode1->setDNVersion(DrawNode::DrawNodeVersion::v1);
+			drawNode1->setIsConvex(true);
 			color = Color4F::YELLOW;
 		}
 		else
 		{
-			drawNode1->setDNVersion(DrawNode::DrawNodeVersion::v2);
+			drawNode1->setIsConvex(false); // default value!
 			color = Color4F::ORANGE;
 		}
 		drawNode1->drawPolygon(vertices, 4, Color4F(0.7f, 0.7f, 0.7f, 0.5f), 1, color);
