@@ -44,8 +44,8 @@ for (int iy = 0; iy < 5; iy++)
 ## DrawNode - Tricks 'n' Tips
 ### Performance
 - `Filled Polygon`
-   - No checks on drawPolygon()! 
-     drawPolygon() using Poly2Tri for triangulation and has the same restrictions.
+   - No checks on drawPolygon()
+     - drawPolygon() using Poly2Tri for triangulation and has the same restrictions.
 
 ### Restrictions
 - `Filled Polygon`/Poly2Tri restrictions:
