@@ -1,5 +1,5 @@
 ## Support for custom texture atlas (sprite sheet) formats
-- Default sprite sheet format is PLIST v3.  A description of the format may be found [https://www.codeandweb.com/knowledgebase/cocos2d-plist-file-format](here).  This is the format that the `TexturePacker` application outputs when you select the "Cocos2d-x" option.
+- Default sprite sheet format is PLIST v3.  A description of the format may be found [here](https://www.codeandweb.com/knowledgebase/cocos2d-plist-file-format).  This is the format that the `TexturePacker` application outputs when you select the "Cocos2d-x" option.
 - Custom sprite sheet format reader is created by implementing the `SpriteSheetLoader` interface, then registering this implementation by calling `SpriteFrameCache::registerSpriteSheetLoader()`.
 - Custom SpriteSheetLoader must have a unique identifier, which is assigned by using the `SpriteSheetFormat::CUSTOM` as the base value. For example, `MyFormatId = SpriteSheetFormat::CUSTOM + 10`.
 - In cpp-tests, SpriteFrameCache test has an implementation of a JSON sprite sheet format loader, implemented with the name `GenericJsonArraySpriteSheetLoader`.  Use the `GenericJsonArraySpriteSheetLoader` and the default `PlistSpriteSheetLoader` as examples on how to implement the `SpriteSheetLoader` interface.
