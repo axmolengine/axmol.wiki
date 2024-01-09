@@ -81,9 +81,6 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
     - Axmol is an engine with various low level capabilities, like molecules in our real world.
     - Axmol is a multi-platform engine for desktop, Xbox (UWP) and mobile games.
 
-## Supported Physics Engines and Custom Texture Atlas Implementations
-* [Check here](https://github.com/axmolengine/axmol/blob/dev/APPENDIX.md)
-
 ## How to contribute
 
 * Suggestions, bug fixes, and improvements are highly appreciated!
