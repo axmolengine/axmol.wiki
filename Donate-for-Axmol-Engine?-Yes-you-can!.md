@@ -5,6 +5,6 @@ I think I can speak for all 'Top 10' contributors:
  - Each detected bug/issue can also be on a roadmap and not fixed as fast as possible.
 
 Donation means:
-- Its a gift for some hart work and to donate is your free decision. 
+- Its a gift for some hard work and to donate is your free decision. 
 
 If **Axmol Engine** helped you please consider a [Donation for Axmol Engine](https://opencollective.com/axmol)
