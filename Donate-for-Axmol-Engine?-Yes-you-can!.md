@@ -5,7 +5,7 @@ I think I can speak for all 'Top 10' contributors:
  - Each detected bug/issue can also be on a roadmap and not fixed as fast as possible.
 
 Donation means:
-- Donation is a gift for some hart work and your free desision. 
+- Donation is a gift for some hart work and your free decision. 
 - Another reason is:
   - A small donation is a possible way to push some wishes on the top.
 
