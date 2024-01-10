@@ -10,5 +10,4 @@ Donation means:
   - A small donation is a possible way to push some wishes on the top.
 
 
-Here it's possible:
-[Donate for Axmol Engine](https://opencollective.com/axmol)
+If Axmol Engine helped you please consider [Donation  for Axmol Engine](https://opencollective.com/axmol)
