@@ -1,4 +1,4 @@
-![](https://axmolengine.github.io/manual/latest/logo.png)
+![](https://axmolengine.github.io/logo.png)
 # What is Axmol Engine
 
 Axmol Engine is an open-source, C++ multi-platform engine designed for mobile devices, desktop, and Xbox, well-suited for 2D game development. It was launched in November 2019 as a fork of Cocos2d-x v4.0.
