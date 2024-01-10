@@ -1,4 +1,4 @@
-### Don't say No! 
+### Don't say: No! 
 I think I can speak for all 'Top 10' contributors:
  - We try to fix as fast as possible.
  - But we make it for free and mostly for having fun.
