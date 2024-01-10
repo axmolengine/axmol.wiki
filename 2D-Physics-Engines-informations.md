@@ -16,7 +16,7 @@
   - Tricks 'n' Tips 
     - Problems with `setContentSize()` see also Issue #1573
       
-      NOTE: The content size of a sprite cannot be changed after the physics object is set on a node.  This means you should not call  `setContentSize()` with a different size (directly or indirectly) *after* you have set the physics body on the node.  You can scale the node `setScale`, rotate it, or anything else, just do not change the content size once a physics body is attached.  For animating sprites, this also means sprite frames in an animation must all be the same size.
+      NOTE: The content size of a sprite cannot be changed after the physics object is set on a node.  This means you should not call  `setContentSize()` with a different size (directly or indirectly) *after* you have set the physics body on the node.  You can scale the node (via `setScale`), rotate it, etc., just do not change the content size once a physics body is attached.  For animating sprites, this also means sprite frames in an animation must all be the same size.
 
 
 - **Outdated/Abandom/Cocos2d-x**:
