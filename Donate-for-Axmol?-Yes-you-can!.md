@@ -12,8 +12,6 @@ But each detected bug/issue can also be on a roadmap and not fixed as fast as po
 
 Off topic:
 Maybe a small donation is a possible way to push some wishes on the top.
-But this is not really easy to handle and not a good way.
-I have seen such requests on lot of 'open source' frameworks, also on `Cocos2d-x` or `Godot`.
 ```
 
 Here it's possible:
