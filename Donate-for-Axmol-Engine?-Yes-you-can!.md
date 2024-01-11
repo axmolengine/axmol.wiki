@@ -1,3 +1,7 @@
+<a href="https://opencollective.com/axmol/donate" target="_blank">
+  <img src="https://opencollective.com/axmol/donate/button@2x.png?color=blue" width=300 />
+</a>
+
 ### Don't say: No! 
 I think I can speak for all 'Top 10' contributors:
  - We try to fix as fast as possible.
@@ -9,6 +13,3 @@ Donation means:
 
 If **Axmol Engine** helped you please consider a [Donation for Axmol Engine](https://opencollective.com/axmol)
 
-<a href="https://opencollective.com/axmol/donate" target="_blank">
-  <img src="https://opencollective.com/axmol/donate/button@2x.png?color=blue" width=300 />
-</a>
