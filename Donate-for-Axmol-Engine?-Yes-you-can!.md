@@ -8,3 +8,7 @@ Donation means:
 - Its a gift for some hard work and to donate is your free decision. 
 
 If **Axmol Engine** helped you please consider a [Donation for Axmol Engine](https://opencollective.com/axmol)
+
+<a href="https://opencollective.com/axmol/donate" target="_blank">
+  <img src="https://opencollective.com/axmol/donate/button@2x.png?color=blue" width=300 />
+</a>
