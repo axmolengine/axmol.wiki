@@ -1,11 +1,3 @@
-# Extensions, games, apps and forks
-
-* [On GitHub - search by topic](https://github.com/topics/axmol)
-* [On Discord, #showcase channel](https://discord.gg/QjaQBhFVay)
-
-To make your game, app or extension to appear in the GitHub search, please do not forget to add the topic "`Axmol`" to your repository.
-
-
 # Axmol tutorials
 
 ## Basic tutorials
@@ -34,10 +26,5 @@ To make your game, app or extension to appear in the GitHub search, please do no
 - [Learn C++](https://www.learncpp.com)
 - [C++ Reference](https://en.cppreference.com/w/)
 - [C++ Core Guidelines (2023)](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html)
-
-# Axmol in the press
-- [Code & Web: What is Axmol Engine](https://www.codeandweb.com/knowledgebase/what-is-axmol-engine) 
-
-
 
 
