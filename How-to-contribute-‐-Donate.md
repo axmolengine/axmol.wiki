@@ -15,6 +15,6 @@ Speaking for all 'Top 10' contributors:
  - We do it for free and mostly for fun.
 
 Your donation means:
-- We can keep working and updating this wonderful engine. 
+- We can keep updating this wonderful engine. 
 
 If **Axmol Engine** helped you, please consider [donating in Open Collective.](https://opencollective.com/axmol)  Thank you very much!
