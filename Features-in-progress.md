@@ -60,7 +60,6 @@ for (int iy = 0; iy < 5; iy++)
 
 # Extension DrawNodeEx ‐ a new kind of sprite class
 
-## Extension DrawNodeEx 
 => The new DrawNode v2 and more!
    - DrawNodeEx is not only a class for drawing primitives, it's more: 
      - It's a kind of sprite created from drawing primitives!
