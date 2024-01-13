@@ -66,3 +66,9 @@ for (int iy = 0; iy < 5; iy++)
      - It's a kind of sprite created from drawing primitives!
 
 At the moment all infos be there: [#1579](https://github.com/axmolengine/axmol/issues/1579)
+
+# Rendering artifacts with 'tile' based textures
+
+All info there: Rendering artifacts [#1552](https://github.com/axmolengine/axmol/issues/1552)
+
+Maybe somebody want write it better as only a link?
