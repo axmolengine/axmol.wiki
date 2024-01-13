@@ -11,7 +11,7 @@
 
 ## Advanced tutorials
 
-- [Memory Management in Axmol ](https://github.com/axmolengine/axmol/wiki/Memory-Management)
+- [Memory Management in Axmol ](https://github.com/axmolengine/axmol/wiki/Memory-Management) in this same Wiki.
 - The Axmol 'cpp-tests'. Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
 ## Video tutorials
