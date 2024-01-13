@@ -3,10 +3,10 @@
 * [Home](https://github.com/axmolengine/axmol/wiki)
 
 ### GENERAL  
-* [Tutorials](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol)  
+* [Tutorials](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) 
+* [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide) 
 * [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information)  
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
-* [Renamed Types](https://github.com/axmolengine/axmol/wiki/Renamed-Types)
 
 ### ADVANCED  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
