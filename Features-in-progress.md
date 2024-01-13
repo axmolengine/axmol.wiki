@@ -1,6 +1,6 @@
 Here we compile info about the advancements and features in progress. Only for advanced users and contributors!
 
-# DrawNode - New API
+# DrawNode - New API info
 
 - `drawPie()`
 
