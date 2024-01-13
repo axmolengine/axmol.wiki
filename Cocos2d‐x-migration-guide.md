@@ -2,9 +2,9 @@
 
 If you are include engine headers not only cocos2d.h/axmol.h, then you should read this guide for quick fix your header includes of your project sources.
 
-1. clone https://github.com/axmolengine/axmol-migrate
-2. Goto folder `axmol-migrate` and run `pwsh ./build.ps1 -xb "'--config', 'Release'"`
-3. use `axmol-migrate` to migrate your project sources folder
+1. Clone https://github.com/axmolengine/axmol-migrate
+2. Go to folder `axmol-migrate` and run `pwsh ./build.ps1 -xb "'--config', 'Release'"`
+3. Use `axmol-migrate` to migrate your project sources folder
 `./build_x64/bin/Release/axmol-migrate source --fuzzy --source-dir path/to/your/project/sources/folder`
 
 ## Notes
