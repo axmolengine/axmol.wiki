@@ -12,4 +12,4 @@
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 
 ### ABOUT  
-* [Contribute](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)  
+* [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)  
