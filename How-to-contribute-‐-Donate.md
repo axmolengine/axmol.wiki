@@ -10,7 +10,6 @@
 
 ## Donations
 
-Speaking for all 'Top 10' contributors:
  - We try to fix all the problems as fast as we can, or we set them on a roadmap.
  - We do it for free and mostly for fun.
 
