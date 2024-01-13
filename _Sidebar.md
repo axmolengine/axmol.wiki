@@ -10,6 +10,7 @@
 
 ### ADVANCED  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
+* [Features in progress](https://github.com/axmolengine/axmol/wiki/Features-in-progress)
 
 ### ABOUT  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)  
