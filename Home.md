@@ -84,10 +84,5 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
 
 ## How to contribute
 
-* Suggestions, bug fixes, and improvements are highly appreciated!
-  - [Instructions for contributing](https://github.com/axmolengine/axmol/blob/d8d3137515a73e5c2395cae04d6b5ef6b1cc6777/CONTRIBUTING.md)
-  - [Collaborators list](https://github.com/axmolengine/axmol/blob/dev/AUTHORS.md)
-* Please do not forget to add the topic `axmol` to any related repository you create!
-* If Axmol Engine helped you please consider adding a star on GitHub.
-* ["Donate" for Axmol Engine](https://github.com/axmolengine/axmol/wiki/Donate-for-Axmol-Engine%3F-Yes-you-can!)
+* Please check our [How to Contribute page](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate).
 
