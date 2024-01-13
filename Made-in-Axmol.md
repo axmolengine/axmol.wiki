@@ -1,7 +1,11 @@
 # Axmol tutorials
 
 ## Basic tutorials
-- [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/) (If you're a true beginner with Cocos-Axmol, please check this first! All you learn is relevant for Axmol too)
+
+If you're a true beginner with Cocos-Axmol, please check the following link first! All you learn will be relevant for Axmol too:  
+- [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/)
+
+Web tutorials:
 - [Code & Web Axmol Tutorials](https://www.codeandweb.com/texturepacker/tutorials/axmol)
     - [How to use 2d dynamic light effects in Axmol Engine](https://www.codeandweb.com/spriteilluminator/tutorials/how-to-use-light-effects-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-dynamic-lighting-example)
     - [How to create a physics enabled game with Axmol Engine](https://www.codeandweb.com/physicseditor/tutorials/how-to-create-a-physics-enabled-game-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-game-engine-physics-tutorial)
@@ -9,14 +13,13 @@
     - Check the website for more tutorials!
 - [How to port Cocos2d-x game to Axmol game engine](https://anivalegames.com/2023/03/04/how-to-port-cocos2d-x-game-to-axmol-game-engine/) 
 
+Video tutorials:
+- [Axmol Engine - Android Studio - Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
+
 ## Advanced tutorials
 
 - [Memory Management in Axmol ](https://github.com/axmolengine/axmol/wiki/Memory-Management) in this same Wiki.
-- The Axmol 'cpp-tests'. Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
-
-## Video tutorials
-
-- [Axmol Engine - Android Studio - Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
+- The Axmol `cpp-tests` ([here in WebAssembly](https://axmol.netlify.app/wasm/cpp-tests/cpp-tests)). Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
 # Cocos2d-x tutorials
 - [Cocos2d-x Docs in GitHub](https://github.com/cocos2d/cocos2d-x-docs/tree/master/en)
