@@ -6,7 +6,7 @@
 * [Tutorials](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol)  
 * [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information)  
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
-* [Renamed Types](https://github.com/axmolengine/axmol/wiki/Rename-Types)
+* [Renamed Types](https://github.com/axmolengine/axmol/wiki/Renamed-Types)
 
 ### ADVANCED  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
