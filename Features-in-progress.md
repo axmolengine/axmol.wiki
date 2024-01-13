@@ -1,3 +1,5 @@
+Here we compile info about the advancements and features in progress. Only for advanced users and contributors!
+
 # DrawNode - New API
 
 - `drawPie()`
@@ -55,3 +57,12 @@ for (int iy = 0; iy < 5; iy++)
    - Poly2Tri does not support repeat points within epsilon.
    - If you have a cyclic function that generates random points make sure you don't add the same coordinate twice.
    - If you are given input and aren't sure same point exist twice you need to check for this yourself.
+
+# Extension DrawNodeEx ‐ a new kind of sprite class
+
+## Extension DrawNodeEx 
+=> The new DrawNode v2 and more!
+   - DrawNodeEx is not only a class for drawing primitives, it's more: 
+     - It's a kind of sprite created from drawing primitives!
+
+At the moment all infos be there: [#1579](https://github.com/axmolengine/axmol/issues/1579)
