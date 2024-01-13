@@ -25,8 +25,8 @@ Important links:
  * [Licence](https://github.com/axmolengine/axmol/blob/dev/LICENSE)
  * [Migration guide for Cocos2d-x users](https://github.com/axmolengine/axmol/discussions/1231) 
 
-Projects & tutorials:
- * Please check our page [Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol).
+Tutorials:
+ * Please check our [Tutorials page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol).
 
 # Who is Axmol Engine for
 
