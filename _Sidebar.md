@@ -4,7 +4,7 @@
 
 ### GENERAL  
 * [Tutorials](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol)  
-* [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-informations)  
+* [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information)  
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
 * [Renamed Types](https://github.com/axmolengine/axmol/wiki/Rename-Types)
 
