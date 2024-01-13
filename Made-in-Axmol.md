@@ -3,9 +3,9 @@
 ## Basic tutorials
 - [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/) (If you're a true beginner with Cocos-Axmol, please check this first! All you learn is relevant for Axmol too)
 - [Code & Web Axmol Tutorials](https://www.codeandweb.com/texturepacker/tutorials/axmol)
-    - [How to use 2d dynamic light effects in Axmol Engine](https://www.codeandweb.com/spriteilluminator/tutorials/how-to-use-light-effects-with-axmol-engine) / [GitHub](https://github.com/CodeAndWeb/axmol-dynamic-lighting-example)
-    - [How to create a physics enabled game with Axmol Engine](https://www.codeandweb.com/physicseditor/tutorials/how-to-create-a-physics-enabled-game-with-axmol-engine) / [GitHub](https://github.com/CodeAndWeb/axmol-game-engine-physics-tutorial)
-    - [Tutorial: Using sprite sheet animations in Axmol Engine](https://www.codeandweb.com/texturepacker/tutorials/animations-and-spritesheets-in-axmol-engine) / [GitHub](https://github.com/CodeAndWeb/axmol-sprite-sheet-tutorial)
+    - [How to use 2d dynamic light effects in Axmol Engine](https://www.codeandweb.com/spriteilluminator/tutorials/how-to-use-light-effects-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-dynamic-lighting-example)
+    - [How to create a physics enabled game with Axmol Engine](https://www.codeandweb.com/physicseditor/tutorials/how-to-create-a-physics-enabled-game-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-game-engine-physics-tutorial)
+    - [Tutorial: Using sprite sheet animations in Axmol Engine](https://www.codeandweb.com/texturepacker/tutorials/animations-and-spritesheets-in-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-sprite-sheet-tutorial)
     - Check the website for more tutorials!
 - [How to port Cocos2d-x game to Axmol game engine](https://anivalegames.com/2023/03/04/how-to-port-cocos2d-x-game-to-axmol-game-engine/) 
 
