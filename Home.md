@@ -8,7 +8,7 @@ Supported platforms:
  * Mobile: iOS, Android
  * Desktop: Windows, Linux, macOS, tvOS
  * Console: Xbox (Universal Windows Platform)
- * Web: WebAssembly
+ * Web: WebAssembly (Preview: [Axmol tests](https://axmol.netlify.app/wasm/cpp-tests/cpp-tests) / [FairyGUI tests](https://axmol.netlify.app/wasm/fairygui-tests/fairygui-tests))
 
 Languages:
  * C++
