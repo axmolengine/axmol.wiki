@@ -1,4 +1,4 @@
-## 2D Physics Engines informations:
+## Available 2D Physics Engines
 
 - **Chipmunk2D** engine (Cpp Test: Chipmunk2D - Basic) 
   - Use class PhysicsSpriteChipmunk2D 
@@ -19,12 +19,12 @@
       NOTE: The content size of a sprite cannot be changed after the physics object is set on a node.  This means you should not call  `setContentSize()` with a different size (directly or indirectly) *after* you have set the physics body on the node.  You can scale the node (via `setScale`), rotate it, etc., just do not change the content size once a physics body is attached.  For animating sprites, this also means sprite frames in an animation must all be the same size.
 
 
-- **Outdated/Abandom/Cocos2d-x**:
-  - class PhysicsSprite: Be only part of the axmol for backwards compatibility with Cocos2d-x.
+- **Outdated / Abandoned / Cocos2d-x**:
+  - Class PhysicsSprite: Be only part of the axmol for backwards compatibility with Cocos2d-x.
 Use AX_ENABLE_BOX2D_INTEGRATION 1 (using Box2D) or AX_ENABLE_CHIPMUNK_INTEGRATION 1 (using Chipmunk2D)
 
-## Chipmunk2D-/Box2D - Testbeds:
-The goals where: 
+## Chipmunk2D - Box2D - Testbeds:
+The goals were: 
 - Using the original source files of the testbeds as possible. 
 - Let the original source files be the original sources as much as possible.
 - Give "a small view" to the Testbed examples.
