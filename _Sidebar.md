@@ -4,9 +4,10 @@
 
 ### GENERAL  
 [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-informations)
+[Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)
 
 ### ADVANCED  
-[Memory Management](https://github.com/axmolengine/axmol/wiki/Memory-Management)
+[Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 
 ### ABOUT  
 [Contribute](https://github.com/axmolengine/axmol/wiki/Donate-for-Axmol-Engine%3F-Yes-you-can!)
