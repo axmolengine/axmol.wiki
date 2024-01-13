@@ -9,8 +9,8 @@ If you are include engine headers not only cocos2d.h/axmol.h, then you should re
 
 ## Notes
 
-The command line `axmol-migrate.exe` can fix 99% or 100% for some project (i.e. [OpenGD](https://github.com/axmolengine/axmol-migrate/actions/runs/5485636126/jobs/9994685016): ) of your includes, after execute it, you can manually fix compile error of you project.
-The `axmol-migrate` can compile on windows, macos, linux
+The command line `axmol-migrate.exe` can fix 99% (or 100% for some projects) of your includes. After executing it, you can manually fix any compile error.
+The `axmol-migrate` can compile on Windows, MacOS and Linux.
 
 
 # Renamed Types
