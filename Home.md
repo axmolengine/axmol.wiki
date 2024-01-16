@@ -19,17 +19,17 @@ Download it:
  * [How to install](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md)
 
 Important links:
- * [Website](https://axmolengine.github.io/)
+ * [Website: Axmol.org](https://axmol.org/)
  * [Documentation](https://axmolengine.github.io/manual/latest/)
  * [GitHub](https://github.com/axmolengine/axmol)
  * [Licence](https://github.com/axmolengine/axmol/blob/dev/LICENSE)
- * [Migration guide for Cocos2d-x users](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)
 
 Tutorials:
- * Please check our [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials).
+ * [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials)
+ * [Migration guide for Cocos2d-x users](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)
 
 Games and extensions showcase:
- * Please check our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol).
+ * [Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol)
 
 
 # Who is Axmol Engine for
