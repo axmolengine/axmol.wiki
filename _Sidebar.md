@@ -3,8 +3,11 @@
 * [Home](https://github.com/axmolengine/axmol/wiki)
 
 ### GENERAL  
-* [Tutorials](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) 
+* [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials)
 * [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide) 
+* [Showcase: Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) 
+
+### FEATURES
 * [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information)  
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
 
@@ -13,4 +16,5 @@
 * [Features in progress](https://github.com/axmolengine/axmol/wiki/Features-in-progress)
 
 ### ABOUT  
-* [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)  
+* [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
+* [Axmol website](https://axmol.org)  
