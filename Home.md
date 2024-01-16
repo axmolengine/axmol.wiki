@@ -68,6 +68,7 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
  * x86_64 and Apple Silicon support
  * Supports UWP (Xbox portability)
  * New MediaPlayer via videotexture streaming render
+ * OpenGL3.3 core profile and GLES3.0 with new shader workflow aka glslcc
  * Lot of new extensions
 
 [Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md)
