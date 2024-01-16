@@ -2,6 +2,7 @@
 
 The links in this sections are a selection of interesting products related with Axmol compiled by halx99 [here](https://github.com/axmolengine/axmol/discussions/694), in alphabetical order. This list is not comprehensive by any means. If you want to find more products made with Axmol, we recommend: 
 * [A search in GitHub](https://github.com/topics/axmol) (by the topic `axmol`)
+* [In our subreddit](https://www.reddit.com/r/axmol/comments/197r4gj/axmol_showcase/), "axmol showcase" post.
 * [Inside our Discord](https://discord.gg/QjaQBhFVay), channel #showcase.
 
 For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials).
@@ -33,7 +34,9 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 
 ## How to showcase your product
 
-* If you product is in GitHub, please label it with `axmol` as a topic.
-* Please use the channel #showcase inside [our Discord](https://discord.gg/QjaQBhFVay).
+* If your product is in GitHub, please label it with `axmol` as a topic.
+* Please use the "axmol showcase" post [in our subreddit](https://www.reddit.com/r/axmol/comments/197r4gj/axmol_showcase/).
+* And also, you can use the channel #showcase inside [our Discord](https://discord.gg/QjaQBhFVay).
+
 
 Looking forward to seeing your creations!
