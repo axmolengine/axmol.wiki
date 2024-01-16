@@ -78,7 +78,7 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
 ## What does the engine name `Axmol` stands for?
 - The Axmol word structure:
     - `a`: one
-    - `x`: unknown or comes from cocos2d-x
+    - `x`: unknown, or comes from Cocos2d-x
     - `mol`: molecule
 - The Axmol pronunciation: `/æksmoʊl/`
 - The Axmol slug:
