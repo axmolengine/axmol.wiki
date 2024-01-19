@@ -23,6 +23,7 @@ Video tutorials:
 
 # Cocos2d-x tutorials
 - [Cocos2d-x Docs in GitHub](https://github.com/cocos2d/cocos2d-x-docs/tree/master/en)
+- [GameFromScratch Cocos2d-x Tutorial](https://gamefromscratch.com/cocos2d-x-c-game-programming-tutorial-series/)
 - [Kodeco - Cocos2d-x tutorial for beginners](https://www.kodeco.com/1848-cocos2d-x-tutorial-for-beginners)
 
 # C++ tutorials
