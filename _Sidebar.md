@@ -3,6 +3,7 @@
 * [Home](https://github.com/axmolengine/axmol/wiki)
 
 ### GENERAL  
+* [Frequently Asked Questions](https://github.com/axmolengine/axmol/wiki/FAQ)
 * [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials)
 * [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide) 
 * [Showcase: Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) 
