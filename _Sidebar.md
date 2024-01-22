@@ -18,6 +18,4 @@
 
 ### ABOUT  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
-* [Axmol website](https://axmol.org) 
-* [Discord](https://discord.gg/QjaQBhFVay) 
-* [Reddit](https://www.reddit.com/r/axmol/)
+* [Website](https://axmol.org) / [Discord](https://discord.gg/QjaQBhFVay) / [Reddit](https://www.reddit.com/r/axmol/)
