@@ -57,10 +57,6 @@ Please join us!
  * [Discord](https://discord.gg/QjaQBhFVay)
  * [Reddit](https://www.reddit.com/r/axmol/)
 
-# Why Axmol was born (Why a fork of Cocos2d-x)
-
-Cocos2d-x has not received updates since 2019, and it has been confirmed that it will no longer receive further updates, as all Cocos resources have been directed to Cocos Creator. Axmol serves as the solution for those who wish to continue working with Cocos2d-x in an updated manner, compatible with newer hardware.
-
 # Some improvements over Cocos2d-x v4.0
 
  * Supports the latest Android SDK out of the box
@@ -75,6 +71,10 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
 
 
 # FAQ
+
+## Why Axmol was born (Why a fork of Cocos2d-x)
+
+Cocos2d-x has not received updates since 2019, and it has been confirmed that it will no longer receive further updates, as all Cocos resources have been directed to Cocos Creator. Axmol serves as the solution for those who wish to continue working with Cocos2d-x in an updated manner, compatible with newer hardware.
 
 ## What does the engine name `Axmol` stands for?
 - The Axmol word structure:
@@ -91,3 +91,6 @@ Cocos2d-x has not received updates since 2019, and it has been confirmed that it
 
 * Please check our [How to Contribute page](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate).
 
+## I want to know more
+
+* Please check our complete FAQ [here](https://github.com/axmolengine/axmol/wiki/FAQ)!
