@@ -12,17 +12,14 @@ A. [You can choose between C++ and Lua during the installation](https://github.c
 
 ***
 
-**Q. What does the engine name `Axmol` stands for?**
+**Q. What does the name `Axmol` stands for?**
 
-A. The Axmol word structure:
-    - `a`: one
-    - `x`: unknown, or comes from Cocos2d-x
-    - `mol`: molecule
-- The Axmol pronunciation: `/æksmoʊl/`
-- The Axmol slug:
-    - Axmol is a fork of Cocos2d-x v4.0
-    - Axmol is an engine with various low level capabilities, like molecules in our real world.
-    - Axmol is a multi-platform engine for desktop, Xbox (UWP) and mobile games.
+A. The Axmol word structure is as follows:   
+- `a`: one  
+- `x`: unknown, or comes from Cocos2d-x  
+- `mol`: molecule
+- Pronunciation: `/æksmoʊl/`
+- Axmol is an engine with various low level capabilities, like molecules in our real world.
 
 ***
 
