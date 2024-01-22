@@ -8,7 +8,7 @@ A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is 
 
 **Q. Axmol is a C++ engine, so why there is a Lua option?**
 
-A. [You can choose between C++ and Lua during the installation](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use toLua (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
+A. [You can choose between C++ and Lua during the installation](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
 
 ***
 
