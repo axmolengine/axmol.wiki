@@ -30,4 +30,4 @@ Video tutorials:
 - [Learn C++](https://www.learncpp.com)
 - [C++ Reference](https://en.cppreference.com/w/)
 - [C++ Core Guidelines (2023)](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html)
-
+- [C++ Full Course for free (YouTube)](https://youtu.be/-TkoO8Z07hI?si=W1jSi0YdF6qg4OqX)
