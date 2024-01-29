@@ -1,16 +1,16 @@
 # Extensions List
 
 - Asset Manager
-- Live2D
+- Live2D ([English Community](https://community.live2d.com))
 - Spine
 - FairyGUI
 - Particle 3D
 - Lua Libraries
 - Cocostudio connect
 
-Deprecated (will be erased in 2.2.0): 
+**Deprecated** (will be erased in 2.2.0): 
 
-- DragonBones
+- DragonBones ([Website](https://dragonbones.github.io/en/index.html))
 
 ## How to disable extensions
 
