@@ -1,0 +1,25 @@
+# Extensions List
+
+- Asset Manager
+- Live2D
+- Spine
+- FairyGUI
+- Particle 3D
+- Lua Libraries
+- Cocostudio connect
+
+Deprecated (will be erased in 2.2.0): 
+
+- DragonBones
+
+## How to disable extensions
+
+Is convenient to disable any extensions you may not require, since it'll speed up the build. For example, this is what you add to your CMakeLists.txt to disable each one of the following extensions:
+
+    set(AX_ENABLE_EXT_SPINE OFF CACHE BOOL "Build extension spine" FORCE)
+    set(AX_ENABLE_EXT_DRAGONBONES OFF CACHE BOOL "Build extension DragonBones" FORCE)
+    set(AX_ENABLE_EXT_COCOSTUDIO OFF CACHE BOOL "Build extension cocostudio" FORCE)
+    set(AX_ENABLE_EXT_FAIRYGUI OFF CACHE BOOL "Build extension FairyGUI" FORCE)
+    set(AX_ENABLE_EXT_ASSETMANAGER OFF CACHE BOOL "Build extension asset-manager" FORCE)
+    set(AX_ENABLE_EXT_PARTICLE3D OFF CACHE BOOL "Build extension Particle3D" FORCE)
+    set(AX_ENABLE_EXT_LUA OFF CACHE BOOL "Build lua libraries" FORCE)
