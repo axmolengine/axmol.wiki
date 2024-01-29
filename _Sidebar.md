@@ -9,6 +9,7 @@
 * [Showcase: Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) 
 
 ### FEATURES
+* [Extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
 * [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information)  
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
 
