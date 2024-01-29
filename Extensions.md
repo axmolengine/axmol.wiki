@@ -7,7 +7,7 @@
 - Effekseer particle creator ([Website](https://effekseer.github.io/en/))
 - Particle 3D
 - Lua Libraries
-- Cocostudio connect
+- Cocostudio
 
 **Deprecated** (will be erased in 2.2.0): 
 
