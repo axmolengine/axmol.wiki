@@ -18,6 +18,12 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 ***
 
+**Q. How can I disable extensions I don't need?**
+
+A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
+
+***
+
 **Q. What does the name `Axmol` stands for?**
 
 A. The Axmol word structure is as follows:   
