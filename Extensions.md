@@ -14,7 +14,7 @@
 
 ## How to disable extensions
 
-Is convenient to disable any extensions you may not require, since it'll speed up the build. For example, this is what you add to your CMakeLists.txt to disable each one of the following extensions:
+It is convenient to disable any extensions you may not require, since it'll speed up the build. For example, this is what you add to your `CMakeLists.txt` to disable each one of the following extensions:
 
     set(AX_ENABLE_EXT_SPINE OFF CACHE BOOL "Build extension spine" FORCE)
     set(AX_ENABLE_EXT_DRAGONBONES OFF CACHE BOOL "Build extension DragonBones" FORCE)
