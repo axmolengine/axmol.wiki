@@ -2,8 +2,8 @@
 
 - Asset Manager
 - Live2D ([English Community](https://community.live2d.com))
-- Spine
-- FairyGUI
+- Spine ([Website](http://esotericsoftware.com))
+- FairyGUI ([Website](https://www.fairygui.com))
 - Particle 3D
 - Lua Libraries
 - Cocostudio connect
