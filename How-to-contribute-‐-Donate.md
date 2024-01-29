@@ -10,4 +10,4 @@
 
 ## Donations
 
-If **Axmol Engine** helped you, please consider [donating in Open Collective](https://opencollective.com/axmol). Thank you very much!
+If **Axmol Engine** helped you, please consider donating in [Open Collective](https://opencollective.com/axmol) or in [GitHub Sponsors](https://github.com/sponsors/axmolengine). Thank you very much!
