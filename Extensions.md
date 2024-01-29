@@ -11,6 +11,7 @@
 **Deprecated** (will be erased in 2.2.0): 
 
 - DragonBones ([Website](https://dragonbones.github.io/en/index.html))
+- GUI
 
 ## How to disable extensions
 
