@@ -1,11 +1,11 @@
 # Extensions List
 
-- Asset Manager
 - Live2D ([English Community](https://community.live2d.com))
 - Spine ([Website](http://esotericsoftware.com))
 - FairyGUI ([Website](https://www.fairygui.com))
 - Effekseer particle creator ([Website](https://effekseer.github.io/en/))
 - Particle 3D
+- Asset Manager
 - Lua Libraries
 - Cocostudio
 
