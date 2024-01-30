@@ -6,6 +6,7 @@
 - Effekseer particle creator ([Website](https://effekseer.github.io/en/))
 - Particle 3D
 - Asset Manager
+- DrawNodeEx
 - Lua Libraries
 - Cocostudio
 
