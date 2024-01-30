@@ -22,6 +22,8 @@ All the extension are active by default unless otherwise stated.
 
 More info in the [extensions Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/README.md).
 
+[About Sprite Sheets](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)
+
 ## How to disable extensions
 
 It is convenient to disable any extensions you may not require, since it'll speed up the build. For example, this is what you add to your `CMakeLists.txt` to disable each one of the following extensions:
