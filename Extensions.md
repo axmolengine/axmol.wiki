@@ -5,7 +5,7 @@ All the extension are active by default unless otherwise stated.
 - Spine ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/spine/README.md) - [Website](http://esotericsoftware.com))
 - FairyGUI ([Website](https://www.fairygui.com))
 - ImGUI ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/ImGui/README.md) - [Website](https://libgdx.com/wiki/graphics/2d/imgui))
-- Live2D ([English Community](https://community.live2d.com)) - OFF by default
+- Live2D ([Readme (Japanese)](https://github.com/axmolengine/axmol/blob/2.1/extensions/Live2D/Framework/README.md) - [English Community](https://community.live2d.com)) - OFF by default
 - Effekseer particle creator ([Website](https://effekseer.github.io/en/)) - OFF by default
 - Particle 3D
 - Asset Manager
