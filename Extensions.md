@@ -10,7 +10,7 @@ All the extension are active by default unless otherwise stated.
 - Physics Nodes ([Axmol Wiki page](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information))
 - Particle 3D
 - Asset Manager
-- DrawNodeEx
+- DrawNodeEx (More info [here](https://github.com/axmolengine/axmol/wiki/Features-in-progress))
 - Inspector ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/Inspector/README.md))
 - Lua Libraries
 - Cocostudio
