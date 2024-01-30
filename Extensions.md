@@ -4,7 +4,7 @@
 - Live2D ([English Community](https://community.live2d.com))
 - Spine ([Website](http://esotericsoftware.com))
 - FairyGUI ([Website](https://www.fairygui.com))
-- Effekseer particle creator ([Website](https://effekseer.github.io/en/))
+- Effekseer particle creator ([Website](https://effekseer.github.io/en/) / [Docs](https://effekseer.github.io/Help_Tool/en/index.html))
 - Particle 3D
 - Lua Libraries
 - Cocostudio
