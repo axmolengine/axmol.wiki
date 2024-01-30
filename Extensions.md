@@ -1,9 +1,12 @@
 # Extensions List
 
-- Live2D ([English Community](https://community.live2d.com))
+All the extension are active by default unless otherwise stated.
+
 - Spine ([Website](http://esotericsoftware.com))
 - FairyGUI ([Website](https://www.fairygui.com))
-- Effekseer particle creator ([Website](https://effekseer.github.io/en/))
+- ImGUI ([Website](https://libgdx.com/wiki/graphics/2d/imgui))
+- Live2D ([English Community](https://community.live2d.com)) - OFF by default
+- Effekseer particle creator ([Website](https://effekseer.github.io/en/)) - OFF by default
 - Particle 3D
 - Asset Manager
 - DrawNodeEx
@@ -23,9 +26,9 @@ More info in the [extensions Readme](https://github.com/axmolengine/axmol/blob/2
 It is convenient to disable any extensions you may not require, since it'll speed up the build. For example, this is what you add to your `CMakeLists.txt` to disable each one of the following extensions:
 
     set(AX_ENABLE_EXT_SPINE OFF CACHE BOOL "Build extension spine" FORCE)
-    set(AX_ENABLE_EXT_DRAGONBONES OFF CACHE BOOL "Build extension DragonBones" FORCE)
     set(AX_ENABLE_EXT_COCOSTUDIO OFF CACHE BOOL "Build extension cocostudio" FORCE)
     set(AX_ENABLE_EXT_FAIRYGUI OFF CACHE BOOL "Build extension FairyGUI" FORCE)
     set(AX_ENABLE_EXT_ASSETMANAGER OFF CACHE BOOL "Build extension asset-manager" FORCE)
     set(AX_ENABLE_EXT_PARTICLE3D OFF CACHE BOOL "Build extension Particle3D" FORCE)
     set(AX_ENABLE_EXT_LUA OFF CACHE BOOL "Build lua libraries" FORCE)
+    set(AX_ENABLE_EXT_DRAGONBONES OFF CACHE BOOL "Build extension DragonBones" FORCE)
