@@ -7,6 +7,7 @@
 - Particle 3D
 - Asset Manager
 - DrawNodeEx
+- Inspector
 - Lua Libraries
 - Cocostudio
 
