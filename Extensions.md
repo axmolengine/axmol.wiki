@@ -4,7 +4,7 @@
 - Live2D ([English Community](https://community.live2d.com))
 - Spine ([Website](http://esotericsoftware.com))
 - FairyGUI ([Website](https://www.fairygui.com))
-- Effekseer particle creator ([Website](https://effekseer.github.io/en/) / [Docs](https://effekseer.github.io/Help_Tool/en/index.html))
+- Effekseer particle creator ([Website](https://effekseer.github.io/en/))
 - Particle 3D
 - Lua Libraries
 - Cocostudio
@@ -14,7 +14,7 @@
 - DragonBones ([Website](https://dragonbones.github.io/en/index.html))
 - GUI
 
-More info in the [extensions Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/README.md)
+More info in the [extensions Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/README.md).
 
 ## How to disable extensions
 
