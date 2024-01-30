@@ -23,7 +23,7 @@ Important links:
  * [Documentation](https://axmolengine.github.io/manual/latest/)
  * [GitHub](https://github.com/axmolengine/axmol)
  * [Licence](https://github.com/axmolengine/axmol/blob/dev/LICENSE)
- * [Extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
+ * [Available extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
 
 Tutorials:
  * [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials)
