@@ -4,13 +4,13 @@ All the extension are active by default unless otherwise stated.
 
 - Spine ([Website](http://esotericsoftware.com))
 - FairyGUI ([Website](https://www.fairygui.com))
-- ImGUI ([Instructions](https://github.com/axmolengine/axmol/blob/2.1/extensions/ImGui/README.md) - [Website](https://libgdx.com/wiki/graphics/2d/imgui))
+- ImGUI ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/ImGui/README.md) - [Website](https://libgdx.com/wiki/graphics/2d/imgui))
 - Live2D ([English Community](https://community.live2d.com)) - OFF by default
 - Effekseer particle creator ([Website](https://effekseer.github.io/en/)) - OFF by default
 - Particle 3D
 - Asset Manager
 - DrawNodeEx
-- Inspector
+- Inspector ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/Inspector/README.md))
 - Lua Libraries
 - Cocostudio
 
