@@ -2,7 +2,7 @@
 
 ## Basic tutorials
 
-If you're a true beginner with Cocos-Axmol, please check the following link first! All you learn will be relevant for Axmol too:  
+If you're a true beginner with Cocos-Axmol, please check the following link first! Everything you learn will be relevant for Axmol too:  
 - [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/)
 
 Web tutorials:
