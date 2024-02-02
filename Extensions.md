@@ -26,7 +26,7 @@ More info in the [extensions Readme](https://github.com/axmolengine/axmol/blob/2
 
 ## How to disable extensions
 
-It is convenient to disable any extensions you may not require, since it'll speed up the build. For example, this is what you add to your `CMakeLists.txt` to disable each one of the following extensions:
+It is convenient to disable any extensions you may not require since it'll speed up the build. For example, this is what you add to your project's `CMakeLists.txt` to disable each one of the following extensions:
 
     set(AX_ENABLE_EXT_SPINE OFF CACHE BOOL "Build extension spine" FORCE)
     set(AX_ENABLE_EXT_COCOSTUDIO OFF CACHE BOOL "Build extension cocostudio" FORCE)
