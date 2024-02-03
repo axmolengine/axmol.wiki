@@ -2,23 +2,23 @@
 
 All the extension are active by default unless otherwise stated.
 
-- Spine ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/spine/README.md) / [Website](http://esotericsoftware.com))
-- FairyGUI ([Website](https://www.fairygui.com))
-- ImGUI ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/ImGui/README.md) / [Website](https://libgdx.com/wiki/graphics/2d/imgui))
-- Live2D ([Readme-JA](https://github.com/axmolengine/axmol/blob/2.1/extensions/Live2D/Framework/README.md) / [English Community](https://community.live2d.com)) - OFF by default
-- Effekseer particle creator ([Website](https://effekseer.github.io/en/)) - OFF by default
-- Physics Nodes ([Axmol Wiki page](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information))
-- Particle 3D
-- Asset Manager
-- DrawNodeEx (More info [here](https://github.com/axmolengine/axmol/wiki/Features-in-progress))
-- Inspector ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/Inspector/README.md))
-- Lua Libraries
-- Cocostudio
+- **FairyGUI**: user Interface ([Website](https://www.fairygui.com) - [FairyGUI tests](https://axmol.netlify.app/wasm/fairygui-tests/fairygui-tests))
+- **ImGUI**: user Interface ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/ImGui/README.md) / [Website](https://libgdx.com/wiki/graphics/2d/imgui))
+- **Spine**: animation ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/spine/README.md) / [Website](http://esotericsoftware.com))
+- **Live2D**: animation ([Readme-JA](https://github.com/axmolengine/axmol/blob/2.1/extensions/Live2D/Framework/README.md) / [English Community](https://community.live2d.com)) - OFF by default
+- **Effekseer**: particle creator ([Website](https://effekseer.github.io/en/)) - OFF by default
+- **Physics Nodes** ([Axmol Wiki page](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information))
+- **Particle 3D**
+- **Asset Manager**
+- **DrawNodeEx** (More info [here](https://github.com/axmolengine/axmol/wiki/Features-in-progress))
+- **Inspector** ([Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/Inspector/README.md))
+- **Lua Libraries**
+- **Cocostudio**
 
-**Deprecated** (will be erased in 2.2.0): 
+Deprecated (will be erased in 2.2.0): 
 
-- DragonBones ([Website](https://dragonbones.github.io/en/index.html))
-- GUI
+- **DragonBones** ([Website](https://dragonbones.github.io/en/index.html))
+- **GUI**
 
 More info in the [extensions Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/README.md).
 
