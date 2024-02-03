@@ -6,6 +6,18 @@ A. [Cocos2d-x](https://www.cocos.com/en/cocos2d-x) has not received updates sinc
 
 ***
 
+**Q. What extensions are included with Axmol, How can I disable the ones I don't need?**
+
+A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
+
+***
+
+**Q. How can I add external libraries or frameworks to my project?**
+
+A. Please check our [Adding External Libraries and Frameworks page](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks).
+
+***
+
 **Q. What kind of memory management uses Axmol?**
 
 A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is a comprehensive [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management) available for reference. As of now, there are no current plans to adopt smart pointers, but we are open to proposals.
@@ -15,12 +27,6 @@ A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is 
 **Q. Axmol is a C++ engine, so why there is a Lua option?**
 
 A. You can choose between C++ and Lua when creating a [new project](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
-
-***
-
-**Q. How can I disable extensions I don't need?**
-
-A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
 
 ***
 
