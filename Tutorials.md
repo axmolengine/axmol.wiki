@@ -35,6 +35,6 @@ Video tutorials:
 - [C++ Full Course for free (YouTube)](https://youtu.be/-TkoO8Z07hI?si=W1jSi0YdF6qg4OqX)
 
 # CMake tutorials
-- [Official Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
+- [Official CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
 - [An introduction to modern CMake](https://cliutils.gitlab.io/modern-cmake/)
 - [Introduction to modern CMake for beginners](https://www.internalpointers.com/post/modern-cmake-beginner-introduction)
