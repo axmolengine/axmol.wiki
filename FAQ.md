@@ -6,7 +6,7 @@ A. [Cocos2d-x](https://www.cocos.com/en/cocos2d-x) has not received updates sinc
 
 ***
 
-**Q. What extensions are included with Axmol, How can I disable the ones I don't need?**
+**Q. What extensions are included with Axmol, and how can I disable the ones I don't need?**
 
 A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
 
