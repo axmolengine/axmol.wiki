@@ -70,7 +70,7 @@ macro(ADD_XCFRAMEWORK fwname appname paths)
 endmacro(ADD_XCFRAMEWORK)
 ```
 
-Finally, to link the required frameworks to your application, add the following lines:
+Finally, to link the required frameworks to your application, add the following lines to link the required libraries:
 ```
 ADD_XCFRAMEWORK(FBLPromises ${APP_NAME} "${CMAKE_SOURCE_DIR}/thirdparty/Firebase/ios/FirebaseAnalytics/")
 ADD_XCFRAMEWORK(FirebaseAnalytics ${APP_NAME} "${CMAKE_SOURCE_DIR}/thirdparty/Firebase/ios/FirebaseAnalytics/")
@@ -90,4 +90,4 @@ ADD_XCFRAMEWORK(GoogleDataTransport ${APP_NAME} "${CMAKE_SOURCE_DIR}/thirdparty/
 target_include_directories(${APP_NAME} PUBLIC ${CMAKE_CURRENT_LIST_DIR}/thirdparty/Firebase/ios)
 ```
 
-
+The above example is not comprehensive, and depending on your requirements, you may need to link with more libraries, or less of them.  Refer to the [Firebase](https://firebase.google.com/docs/ios/setup) documentation for more details.
