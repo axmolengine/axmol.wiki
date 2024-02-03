@@ -11,7 +11,7 @@ Web tutorials:
     - [How to create a physics enabled game with Axmol Engine](https://www.codeandweb.com/physicseditor/tutorials/how-to-create-a-physics-enabled-game-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-game-engine-physics-tutorial)
     - [Tutorial: Using sprite sheet animations in Axmol Engine](https://www.codeandweb.com/texturepacker/tutorials/animations-and-spritesheets-in-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-sprite-sheet-tutorial)
     - Check the website for more tutorials!
-- [How to port Cocos2d-x game to Axmol game engine](https://anivalegames.com/2023/03/04/how-to-port-cocos2d-x-game-to-axmol-game-engine/) 
+- [Anivale Games - How to port Cocos2d-x game to Axmol game engine](https://anivalegames.com/2023/03/04/how-to-port-cocos2d-x-game-to-axmol-game-engine/) 
 
 Video tutorials:
 - [Axmol Engine - Android Studio - Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
