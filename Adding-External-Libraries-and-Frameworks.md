@@ -38,7 +38,7 @@ target_link_libraries(${APP_NAME}
 
 This is a little more involved.  
 
-As a practical example, let's say you wish to link to the Firebase SDK frameworks, and more specifically, Firebase Crashlytics.  
+As a practical example, let's say you wish to link to the Firebase SDK frameworks, and more specifically, Firebase Crashlytics.  Refer to [https://firebase.google.com/docs/ios/setup](https://firebase.google.com/docs/ios/setup) for more information.
 
 The first thing is to add the framework to your project directory structure.  For this example, the frameworks will exist in a sub-directory of your project named "thirdparty".  So, Firebase SDK for iOS will be in the following path:
 `[project_dir]/thirdparty/Firebase/ios`]
