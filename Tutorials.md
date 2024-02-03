@@ -18,7 +18,8 @@ Video tutorials:
 
 ## Advanced tutorials
 
-- [Memory Management in Axmol](https://github.com/axmolengine/axmol/wiki/Memory-Management), in this same Wiki.
+- [Memory Management in Axmol](https://github.com/axmolengine/axmol/wiki/Memory-Management)
+- [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)
 - The Axmol `cpp-tests` ([here in WebAssembly](https://axmol.netlify.app/wasm/cpp-tests/cpp-tests)). Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
 # Cocos2d-x tutorials
