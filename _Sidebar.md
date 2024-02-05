@@ -5,9 +5,9 @@
 ### GENERAL  
 * [Frequently Asked Questions](https://github.com/axmolengine/axmol/wiki/FAQ)
 * [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials)
-* [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)
-* [Axmol vs Cocos2d-x](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) 
 * [Showcase: Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) 
+* [Axmol vs Cocos2d-x](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) 
+* [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)
 
 ### FEATURES
 * [Extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
