@@ -64,11 +64,12 @@ Please join us!
  * Uses C++20 instead C++11 or older
  * x86_64 and Apple Silicon support
  * Supports UWP (Xbox portability)
+ * Supports WebAssembly
  * New MediaPlayer via videotexture streaming render
  * OpenGL3.3 core profile and GLES3.0 with new shader workflow aka glslcc
- * Lot of new extensions
+ * Lots of new extensions
 
-[Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md)
+[Axmol vs Cocos2d-x comparison](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) / [Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md)
 
 
 # FAQ
