@@ -6,6 +6,13 @@ A. [Cocos2d-x](https://www.cocos.com/en/cocos2d-x) has not received updates sinc
 
 ***
 
+**Q. What are the changes from Cocos2d-x to Axmol Engine?**
+
+A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) we prepared a comparison between the two engines. For a full comprehensive list, please check the [full list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md).
+
+
+***
+
 **Q. What extensions are included with Axmol, and how can I disable the ones I don't need?**
 
 A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
