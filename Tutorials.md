@@ -14,7 +14,7 @@ Web tutorials:
 - [Anivale Games - How to port Cocos2d-x game to Axmol game engine](https://anivalegames.com/2023/03/04/how-to-port-cocos2d-x-game-to-axmol-game-engine/) 
 
 Video tutorials:
-- [Axmol Engine - Android Studio - Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
+- [Real Gear Inc. - Axmol Engine Android Studio Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
 
 ## Advanced tutorials
 
