@@ -95,7 +95,7 @@ The above example is not comprehensive, and depending on your requirements, you 
 
 ## How to call 3rd party libraries or frameworks
 
-Each library is different and we can't give answers for any of them. As a rule of thumb, it depends of the language of the library. If the library is written in:
+Each library is different, and we can't provide answers for all of them. As a rule of thumb, it depends on the language of the library. If the library is written in:
 
 - **C / C++**: please check the documentation of the library.
 - **Objective-C**: there's interoperability between Obj-C and C++ by using Objective-Cpp files (.mm).
