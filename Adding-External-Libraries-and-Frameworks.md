@@ -97,7 +97,7 @@ The above example is not comprehensive, and depending on your requirements, you 
 
 Each library is different and we can't give answers for any of them. As a rule of thumb, it depends of the language of the library. If the library is written in:
 
-- **C / C++**: please check the C/C++ documentation of the library.
+- **C / C++**: please check the documentation of the library.
 - **Objective-C**: there's interoperability between Obj-C and C++ by using Objective-Cpp files (.mm).
 - **Swift**: check this [Mixing Swift and C++](https://www.swift.org/documentation/cxx-interop/) documentation.
 - **Java**: you will have to write adapters using [JNI](https://en.wikipedia.org/wiki/Java_Native_Interface). Also, please check these [JNI tips](https://developer.android.com/training/articles/perf-jni#general-tips).
