@@ -11,9 +11,9 @@
 
 ### FEATURES
 * [Extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
-* [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information)  
+* [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information) 
+* [New MediaPlayer](https://github.com/axmolengine/axmol/wiki/Media-Player) 
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
-* [New MediaPlayer](https://github.com/axmolengine/axmol/wiki/Media-Player)
 
 ### ADVANCED  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
