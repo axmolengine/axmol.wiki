@@ -1,0 +1,1 @@
+[Website](https://axmol.org) / [Docs](https://axmol.org/manual/latest/) / [Discord](https://discord.gg/QjaQBhFVay) / [Reddit](https://www.reddit.com/r/axmol/)
