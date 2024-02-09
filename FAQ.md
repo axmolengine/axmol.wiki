@@ -10,6 +10,11 @@ A. [Cocos2d-x](https://www.cocos.com/en/cocos2d-x) has not received updates sinc
 
 A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) we prepared a comparison between the two engines. For a full comprehensive list, please check the [full list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md).
 
+***
+
+**Q. I have a Cocos2d-x project. Can I convert it to Axmol Engine?**
+
+A. Of course. We've prepared a small [Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide) in the Wiki for your reference.
 
 ***
 
