@@ -35,3 +35,5 @@ It is convenient to disable any extensions you may not require since it'll speed
     set(AX_ENABLE_EXT_PARTICLE3D OFF CACHE BOOL "Build extension Particle3D" FORCE)
     set(AX_ENABLE_EXT_LUA OFF CACHE BOOL "Build lua libraries" FORCE)
     set(AX_ENABLE_EXT_DRAGONBONES OFF CACHE BOOL "Build extension DragonBones" FORCE)
+
+Related: [Axmol’s CMake Options](https://github.com/axmolengine/axmol/blob/dev/CMakeOptions.md)
