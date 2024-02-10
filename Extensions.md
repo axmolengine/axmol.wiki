@@ -15,14 +15,16 @@ All the extension are active by default unless otherwise stated.
 - **Lua Libraries**
 - **Cocostudio**
 
-Deprecated (will be erased in 2.2.0): 
+Deprecated: 
 
 - **DragonBones** ([Website](https://dragonbones.github.io/en/index.html))
 - **GUI**
 
 More info in the [extensions Readme](https://github.com/axmolengine/axmol/blob/2.1/extensions/README.md).
 
-[About Sprite Sheets](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)
+## How to find more extensions
+
+Need more extensions? Check our [Showcase Page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol).
 
 ## How to disable extensions
 
