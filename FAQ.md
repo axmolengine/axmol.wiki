@@ -57,3 +57,7 @@ A. The Axmol word structure is as follows:
 
 A. Please check our [How to Contribute page](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate).
 
+***
+
+Search for more questions in [GitHub Discussions](https://github.com/axmolengine/axmol/discussions).
+
