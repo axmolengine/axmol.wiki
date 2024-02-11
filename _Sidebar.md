@@ -22,4 +22,3 @@
 
 ### ABOUT  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
-* [Axmol.org](https://axmol.org) / [Docs](https://axmol.org/manual/latest/) / [Discord](https://discord.gg/QjaQBhFVay) / [Reddit](https://www.reddit.com/r/axmol/)
