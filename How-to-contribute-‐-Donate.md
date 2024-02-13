@@ -3,7 +3,7 @@
 ## How to contribute
 
 * Suggestions, bug fixes, and improvements are highly appreciated!
-  - [Instructions for contributing](CONTRIBUTING.md)
+  - [Instructions for contributing](https://github.com/axmolengine/axmol/blob/dev/CONTRIBUTING.md)
   - [Collaborators list](https://github.com/axmolengine/axmol/blob/dev/AUTHORS.md)
 * Please do not forget to add the topic `axmol` to any related repository you create!
 * Adding a star on GitHub will help us as well. Thank you!
