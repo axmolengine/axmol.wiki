@@ -24,6 +24,7 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Game Controller Test](https://github.com/aismann/game-controller-test)
 * [HeightMap](https://github.com/solan-solan/HeightMap/tree/smooth_lod_passing)
 * [Infinite Scroll](https://github.com/danialias/InfiniteScrollNode)
+* [LocalizedString](https://github.com/danialias/LocalizedString)
 * [SpriterPro4Axmol](https://github.com/aismann/SpriterPro4axmol)
 * [WASM Support](https://github.com/nowasm/axmol): already merged with the main repo, but this is the original.
 
