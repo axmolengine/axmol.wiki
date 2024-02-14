@@ -59,5 +59,7 @@ A. Please check our [How to Contribute page](https://github.com/axmolengine/axmo
 
 ***
 
-Search for more questions in [GitHub Discussions](https://github.com/axmolengine/axmol/discussions).
+**Q. I have a question that is not in the FAQ. What can I do?**
+
+A. You can search for more questions in [GitHub Discussions](https://github.com/axmolengine/axmol/discussions). If you can't find it there, please read here some indications about [how to make questions](https://github.com/axmolengine/axmol/blob/dev/CONTRIBUTING.md).
 
