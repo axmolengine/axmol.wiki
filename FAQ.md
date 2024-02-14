@@ -1,48 +1,48 @@
 # Frequently Asked Questions
 
-**Q. Why Axmol was born? Why a fork of Cocos2d-x? And, is it different from Cocos Creator?**
+#### Q. Why Axmol was born? Why a fork of Cocos2d-x? And, is it different from Cocos Creator?
 
 A. [Cocos2d-x](https://www.cocos.com/en/cocos2d-x) has not received updates since 2019, and it has been confirmed that it will no longer receive further updates, as all Cocos resources have been directed to Cocos Creator (a different engine with a visual interface, similar to Unity or Godot). Axmol serves as the solution for those who wish to continue working with Cocos2d-x in an updated manner, compatible with newer hardware, while keeping it open-source.
 
 ***
 
-**Q. What are the changes from Cocos2d-x to Axmol Engine?**
+#### Q. What are the changes from Cocos2d-x to Axmol Engine?
 
 A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) we prepared a comparison between the two engines. For a full comprehensive list, please check the [full list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md).
 
 ***
 
-**Q. I have a Cocos2d-x project. Can I convert it to Axmol Engine?**
+#### Q. I have a Cocos2d-x project. Can I convert it to Axmol Engine?
 
 A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide) in the Wiki for your reference.
 
 ***
 
-**Q. What extensions are included with Axmol, and how can I disable the ones I don't need?**
+#### Q. What extensions are included with Axmol, and how can I disable the ones I don't need?
 
 A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
 
 ***
 
-**Q. How can I add external libraries or frameworks to my project?**
+#### Q. How can I add external libraries or frameworks to my project?
 
 A. Please check our [Adding External Libraries and Frameworks page](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks).
 
 ***
 
-**Q. What kind of memory management uses Axmol?**
+#### Q. What kind of memory management uses Axmol?
 
 A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is a comprehensive [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management) available for reference. As of now, there are no current plans to adopt smart pointers, but we are open to proposals.
 
 ***
 
-**Q. Axmol is a C++ engine, so why there is a Lua option?**
+#### Q. Axmol is a C++ engine, so why there is a Lua option?
 
 A. You can choose between C++ and Lua when creating a [new project](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
 
 ***
 
-**Q. What does the name `Axmol` stands for?**
+#### Q. What does the name `Axmol` stands for?
 
 A. The Axmol word structure is as follows:   
 - `a`: one  
@@ -53,13 +53,13 @@ A. The Axmol word structure is as follows:
 
 ***
 
-**Q. How can I contribute with the project or make a donation?**
+#### Q. How can I contribute with the project or make a donation?
 
 A. Please check our [How to Contribute page](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate).
 
 ***
 
-**Q. I have a question that is not in the FAQ. What can I do?**
+#### Q. I have a question that is not in the FAQ. What can I do?
 
 A. You can search for more questions in [GitHub Discussions](https://github.com/axmolengine/axmol/discussions). If you can't find it there, please read here some indications about [how to make questions](https://github.com/axmolengine/axmol/blob/dev/CONTRIBUTING.md).
 
