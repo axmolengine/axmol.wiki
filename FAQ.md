@@ -44,7 +44,14 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 #### Q. How to print to console?
 
-A. Please use `AXLOG`. As an alternative for Windows, inside `main.cpp` enable the lines marked as `freopen`. This will allow `std::cout` to work.
+A. Please use `AXLOG`. As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
+```cpp
+AllocConsole();
+freopen("CONIN$", "r", stdin);
+freopen("CONOUT$", "w", stdout);
+freopen("CONOUT$", "w", stderr);
+```
+`AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the stdin, stdout, and strerr to the same console window.
 
 [//]: # (This is a markdown comment. For adding new questions, please do it from here.)
 
