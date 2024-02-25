@@ -42,6 +42,12 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 ***
 
+#### Q. How to print to console?
+
+A. Please use `AXLOG`. As an alternative for Windows, inside `main.cpp` enable the lines marked as `freopen`. This will allow `std::cout` to work.
+
+***
+
 #### Q. What does the name `Axmol` stands for?
 
 A. The Axmol word structure is as follows:   
