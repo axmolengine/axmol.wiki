@@ -46,6 +46,8 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 A. Please use `AXLOG`. As an alternative for Windows, inside `main.cpp` enable the lines marked as `freopen`. This will allow `std::cout` to work.
 
+[//]: # (This is a markdown comment. For adding new questions, please do it from here.)
+
 ***
 
 #### Q. What does the name `Axmol` stands for?
