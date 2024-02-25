@@ -51,7 +51,7 @@ freopen("CONIN$", "r", stdin);
 freopen("CONOUT$", "w", stdout);
 freopen("CONOUT$", "w", stderr);
 ```
-`AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the stdin, stdout, and strerr to the same console window.
+`AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the `stdin`, `stdout`, and `strerr` to the same console window.
 
 [//]: # (This is a markdown comment. For adding new questions, please do it from here.)
 
