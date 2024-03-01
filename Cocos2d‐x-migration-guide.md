@@ -14,7 +14,7 @@ If in your Cocos2d-x project you're including engine headers different from `coc
 
 # Renamed Types
 
-All the Cocos2d-x methods that make the same function than the Standard Template Library in modern C++ has been deprecated. For example, for `CCString` please `std::string` instead, etc.
+All the Cocos2d-x methods that make the same function than the Standard Template Library in modern C++ has been deprecated. For example, for `CCString` please use `std::string` instead, etc.
 
 ### Classes & Structs
 
