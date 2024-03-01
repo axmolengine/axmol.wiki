@@ -22,6 +22,11 @@ A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/
 
 A. They have been deprecated. Please use the Standard Template Library (STL) instead. For more deprecated nodes, please check the [Migration Guide - Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
 
+***
+
+#### Q. How can I put sounds and music in my game?
+
+A. Please include `"audio/AudioEngine.h"` in your files.
 
 ***
 
