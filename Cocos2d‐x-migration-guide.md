@@ -1,6 +1,6 @@
 # Migration guide
 
-Migrating from Cocos2d-x to Axmol Engine is straightforward. You will need to change the namespace form USING_NS_CC to USING_NS_AX, and check the [Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide/_edit#renamed-types) in this same page in order to solve the errors.
+Migrating from Cocos2d-x to Axmol Engine is straightforward. You will need to change the namespace form `USING_NS_CC` to `USING_NS_AX`, and check the [Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide/_edit#renamed-types) in this same page in order to solve the errors that may appear.
 
 If in your Cocos2d-x project you're including engine headers different from cocos2d.h (or axmol.h), it's recommended to follow this steps for quick fixing the header's includes of your project source code:
 
@@ -9,15 +9,12 @@ If in your Cocos2d-x project you're including engine headers different from coco
 3. Use `axmol-migrate` to migrate your project sources folder
 `./build_x64/bin/Release/axmol-migrate source --fuzzy --source-dir path/to/your/project/sources/folder`
 
-## Notes
-
-The command line `axmol-migrate.exe` can fix 99% (or 100% for some projects) of your includes. After executing it, you can manually fix any compile error.
-The `axmol-migrate` can compile on Windows, MacOS and Linux.
+**Notes:** The command line `axmol-migrate.exe` can fix 99% (or 100% for some projects) of your includes. After executing it, you can manually fix any compile error. The `axmol-migrate` can compile on Windows, MacOS and Linux.
 
 
 # Renamed Types
 
-All the Cocos2d-x methods that make the same function than the Standard Template Library in modern C++ has been deprecated. For example, `CCString`: please `std::string` instead, etc.
+All the Cocos2d-x methods that make the same function than the Standard Template Library in modern C++ has been deprecated. For example, for `CCString` please `std::string` instead, etc.
 
 ### Classes & Structs
 
