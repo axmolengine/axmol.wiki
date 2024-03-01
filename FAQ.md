@@ -56,7 +56,9 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 #### Q. How to print to console?
 
-A. Please use `AXLOG` (it works in a similar way than `printf`). As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
+A. Please use `AXLOG`. It works in a similar way than `printf`. Please note you will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
+
+As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
 ```cpp
 AllocConsole();
 freopen("CONIN$", "r", stdin);
