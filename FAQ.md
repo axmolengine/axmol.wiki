@@ -18,6 +18,13 @@ A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/
 
 ***
 
+#### Q. Where are `CCString`, `CCDictonary` and many other nodes I can't find?
+
+A. They have been deprecated. Please use the Standard Template Library (STL) instead. For more deprecated nodes, please check the [Migration Guide - Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
+
+
+***
+
 #### Q. What extensions are included with Axmol, and how can I disable the ones I don't need?
 
 A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
