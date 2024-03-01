@@ -27,7 +27,7 @@ A. They have been deprecated. Please use the Standard Template Library (STL) ins
 
 #### Q. What extensions are included with Axmol, and how can I disable the ones I don't need?
 
-A. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
+A. Axmol Engine include many extensions, like Spine2D or Live2D. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
 
 ***
 
