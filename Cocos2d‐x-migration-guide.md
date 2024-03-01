@@ -1,5 +1,7 @@
 # Migration guide
 
+Migrating from Cocos2d-x to Axmol Engine is straightforward. You will need to change the namespace form USING_NS_CC to USING_NS_AX, and check the [Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide/_edit#renamed-types) in this same page in order to solve the errors.
+
 If in your Cocos2d-x project you're including engine headers different from cocos2d.h (or axmol.h), it's recommended to follow this steps for quick fixing the header's includes of your project source code:
 
 1. Clone https://github.com/axmolengine/axmol-migrate
@@ -15,12 +17,14 @@ The `axmol-migrate` can compile on Windows, MacOS and Linux.
 
 # Renamed Types
 
+All the Cocos2d-x methods that make the same function than the Standard Template Library in modern C++ has been deprecated. For example, `CCString`: please `std::string` instead, etc.
+
 ### Classes & Structs
 
-- RngSeed => **FastRNG** UNDER math/FastRNG.h
-- Sprite3D => **MeshRenderer** UNDER 3d/CCMeshRenderer.h
-- Sprite3DMaterial => **MeshMaterial** UNDER 3d/CCMeshMaterial.h
+- `RngSeed` => **FastRNG** UNDER `math/FastRNG.h`
+- `Sprite3D` => **MeshRenderer** UNDER `3d/CCMeshRenderer.h`
+- `Sprite3DMaterial` => **MeshMaterial** UNDER `3d/CCMeshMaterial.h`
 
 ### Functions & Methods
 
-- Director::isDisplayStats() => **Director::isStatsDisplay()** UNDER base/CCDirector.h
+- `Director::isDisplayStats()` => **Director::isStatsDisplay()** UNDER `base/CCDirector.h`
