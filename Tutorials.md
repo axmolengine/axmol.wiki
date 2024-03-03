@@ -21,11 +21,11 @@ Video tutorials:
 - [Memory Management in Axmol](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 - [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)
 
-## Axmol `cpp-tests`
+## Axmol cpp-tests
 
 `cpp-tests` may be the best tutorial for Axmol Engine users. It's a demonstration of all the functionalities of the engine, all included in the source code. 
 
-[Here is how it works.](https://axmol.netlify.app/wasm/cpp-tests/cpp-tests)
+[Here is how it works](https://axmol.netlify.app/wasm/cpp-tests/cpp-tests)
 
 All the source code is available, so anyone can open the files and check how it's done. Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
