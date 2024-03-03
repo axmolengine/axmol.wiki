@@ -35,7 +35,7 @@ Run it, see how things work, and then read the code to figure out how things are
 
 # Cocos2d-x tutorials
 
-Having a lot of Cocos2d-x tutorals may be of a great help but also can bring confusion. Please be aware there is a lot of deprecations for older Cocos2d-x versions. Only v3 and v4 may be relevant for Axmol Engine. For extra help about deprecated methods, please check [Migration Guide - Renamed Types](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
+Having a lot of Cocos2d-x tutorials around the internet may be of a great help, but also can bring confusion. Please be aware there is a lot of deprecations for older Cocos2d-x versions. Only v3 and v4 may be relevant for Axmol Engine. For extra help about deprecated methods, please check [Migration Guide - Renamed Types](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
 
 - [Cocos2d-x Docs in GitHub](https://github.com/cocos2d/cocos2d-x-docs/tree/master/en)
 - [GameFromScratch Cocos2d-x Tutorial](https://gamefromscratch.com/cocos2d-x-c-game-programming-tutorial-series/)
