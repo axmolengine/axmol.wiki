@@ -24,9 +24,38 @@ A. They have been deprecated. Please use the Standard Template Library (STL) ins
 
 ***
 
-#### Q. How can I put sounds and music in my game?
+#### Q. Where are the tutorials for Axmol Engine?
 
-A. Please include `"audio/AudioEngine.h"` in your files.
+A. We have prepared a comprehensive list in this same wiki: [Tutorials](https://github.com/axmolengine/axmol/wiki/Tutorials).
+
+***
+
+#### Q. How can add images, sounds and data to my game?
+
+A. The location of the resources should be in the folder named "Contents", and the build process will take care of copying those resources to the correct place. For adding extra folders inside the "Contents" folder, please add the new paths with `FileUtils::getInstance()->addSearchPath("My Folder")`.
+
+***
+
+#### Q. How can I play sounds and music inside my game?
+
+A. Axmol Engine have AudioEngine as an audio player. Please include `"audio/AudioEngine.h"` in your files.
+
+***
+
+#### Q. How can I print to console? `printf` and `log` doesn't work.
+
+A. Please use `AXLOG`. It works in a similar way than `printf`. Please note you will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
+
+As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
+```cpp
+AllocConsole();
+freopen("CONIN$", "r", stdin);
+freopen("CONOUT$", "w", stdout);
+freopen("CONOUT$", "w", stderr);
+```
+`AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the `stdin`, `stdout`, and `strerr` to the same console window.
+
+[//]: # (This is a markdown comment. For adding new questions, please do it from here.)
 
 ***
 
@@ -51,23 +80,6 @@ A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is 
 #### Q. Axmol is a C++ engine, so why there is a Lua option?
 
 A. You can choose between C++ and Lua when creating a [new project](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
-
-***
-
-#### Q. How to print to console?
-
-A. Please use `AXLOG`. It works in a similar way than `printf`. Please note you will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
-
-As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
-```cpp
-AllocConsole();
-freopen("CONIN$", "r", stdin);
-freopen("CONOUT$", "w", stdout);
-freopen("CONOUT$", "w", stderr);
-```
-`AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the `stdin`, `stdout`, and `strerr` to the same console window.
-
-[//]: # (This is a markdown comment. For adding new questions, please do it from here.)
 
 ***
 
