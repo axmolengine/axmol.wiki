@@ -2,7 +2,7 @@
 
 ## Basic tutorials
 
-If you're a true beginner with Cocos-Axmol, please check the following link first! Everything you learn will be relevant for Axmol too:  
+If you're a true beginner with Cocos-Axmol, please check the following link first! Almost everything you learn will be relevant for Axmol Engine too:  
 - [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/)
 
 Web tutorials:
@@ -27,7 +27,11 @@ Video tutorials:
 
 [Here is how it works](https://axmol.netlify.app/wasm/cpp-tests/cpp-tests)
 
-All the source code is available, so anyone can open the files and check how it's done. Compile it, run it, see how things work, and then read the code to figure out how things are done. It's all in there.
+All the source code is available, so anyone can open the files and check how it's done. 
+
+For compiling, open a terminal, navigate to the `tests/cpp-tests` folder, and use the `axmol build ...` command that is relevant for the platform you want to target. [More instructions about installing here](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md).
+
+Run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
 # Cocos2d-x tutorials
 
