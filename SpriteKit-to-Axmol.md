@@ -44,11 +44,10 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - For the same reason, be careful with the extensions of the files. You will need to explicitely indicate them.
 
-- For preloading fonts, you can use invisible labels:
+- For preloading fonts, you can use an invisible label:
 
-      auto preload = Label::createWithTTF("Preload", “fontName.ttf”, 24);
-      preload->setVisible(false); 
-      this->addChild(preload);
+      Label::createWithTTF("", “fontName.ttf”, 24);
+
 
 - For preloading audio, you can use:
 
