@@ -15,7 +15,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       parent->getContentSize().width / 2
       parent->getContentSize().height / 2
 
-- `zPosition` in SpriteKit is relative to the parent, `zOrder` in Axmol Engine is relative to the whole scene. You can set the `zOrder` as the second parameter of `addChild`.
+- `zPosition` in SpriteKit is always relative to the parent, `zOrder` in Axmol Engine can be local or global. You can set the `zOrder` as the second parameter of `addChild`.
 
 - SpriteKit counts angles in counter-clockwise radians and Axmol in clockwise degrees. You can use `AX_DEGREES_TO_RADIANS()` and `AX_RADIANS_TO_DEGREES()`, and don’t forget to invert the signs.
 
@@ -59,7 +59,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 ## Touch
 
-- SpriteKit will respond to any touch from any node in the screen. In Axmol Engine you will have to set a callback for all the nodes you want to react to the touch. For example, if you set a callback to `this`, it will react to touch, but not other nodes. In order to do that, you will have to set a new callback for them, in the same way than you did for `this`.
+- SpriteKit will respond to any touch from any node in the screen. In Axmol Engine you will have to set a callback for all the nodes you want to react to the touch. For example, if you set a callback to `this`, it will react to touch, but other nodes will not. In order to do that, you will have to set a new callback for them, in the same way than you did for `this`.
 
 - Be aware that a lot of UI items in Axmol have a callback option incorporated that may make your life easier.
 
@@ -81,7 +81,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - `UserDefaults` is almost identical to `NSUserDefaults`, but it's updated with `flush()`.
 
-- Reading .plist files is not oficially supported by Axmol Engine, but you can do it anyways with `FileUtils` and `getValueMapFromFile`.
+- Reading .plist files is not officially supported by Axmol Engine, but you can do it anyways with `FileUtils` and `getValueMapFromFile`.
 
 - For concatenating strings, `fmt::format` is the most similar to `NSString stringWithFormat`.
 
