@@ -85,7 +85,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - For concatenating strings, `fmt::format` is the most similar to `NSString stringWithFormat`.
 
-- `NSLocalizedString` doesn’t exist in Axmol. You can program your own solution, but checking our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) for user created solutions may be a good idea. It may help for rendering arabic text as well, for example.
+- `NSLocalizedString` doesn’t exist in Axmol. You can program your own solution, but checking our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) for user created solutions may be a good idea. It may help for rendering Arabic text as well, for example.
 
 - If you are converting your app to Android, in order to access the device capabilities and libraries you will have to use [JNI](https://en.wikipedia.org/wiki/Java_Native_Interface). This includes vibration, in-app purchases and any other library specific for Android.
 
