@@ -10,7 +10,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a convers
 
 - SpriteKit counts in points, Axmol in pixels. Convert your position and size numbers for Axmol based on your `AppDelegate` resolutions. Generally, a point in SpriteKit correspond to two pixels.
 
-- When setting a children sprite in a parent sprite, it will appear by default to the bottom left corner instead to the anchor point (usually the center of the sprite). If you don’t want to modify the anchor points, use the the following code in order to find the parent center to replicate the SpriteKit behaviour.
+- In Axmol Engine, when setting a children sprite in a parent sprite, it will appear by default to the bottom left corner instead to the anchor point (usually the center of the sprite). If you don’t want to modify the anchor points, use the the following code in order to find the parent center to replicate the SpriteKit behaviour.
 
       parent->getContentSize().width / 2
       parent->getContentSize().height / 2
