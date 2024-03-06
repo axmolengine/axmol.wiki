@@ -49,7 +49,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       Label::createWithTTF("", “fontName.ttf”, 24);
 
 
-- For preloading audio, you can use:
+- For preloading sound effects, you can use:
 
       AudioEngine::preload(“sound.wav", [](bool success){
      	 AXLOG("Audio preloaded");
