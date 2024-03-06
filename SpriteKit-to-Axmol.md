@@ -44,7 +44,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - For the same reason, be careful with the extensions of the files. You will need to explicitely indicate them.
 
-- For preloading heavy fonts (i.e. Japanese), you can use an invisible label:
+- For preloading heavy fonts (i.e. Japanese), you can use:
 
       Label::createWithTTF("", “fontName.ttf”, 24);
 
