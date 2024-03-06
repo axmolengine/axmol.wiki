@@ -15,7 +15,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       parent->getContentSize().width / 2
       parent->getContentSize().height / 2
 
-- `zPosition` in SpriteKit is always relative to the parent, `zOrder` in Axmol Engine can be local or global. You can set the `zOrder` as the second parameter of `addChild`.
+- `zPosition` in SpriteKit is always relative to the parent.  In Axmol, the default z-ordering is also relative to the parent (local Z ordering), and can be either set when adding a node to a parent through `Node::addChild` methods, or explicitly set on the child node via `Node::setLocalZOrder`. Axmol also supports global Z ordering for nodes, which dictates the Z position in the entire scene, and in this case the local Z order is applied to child nodes of the same parent that are also at the same global Z position. Global Z order can only be set on a node via `Node::setGlobalZOrder`.
 
 - SpriteKit counts angles in counter-clockwise radians and Axmol in clockwise degrees. You can use `AX_DEGREES_TO_RADIANS()` and `AX_RADIANS_TO_DEGREES()`, and don’t forget to invert the signs.
 
