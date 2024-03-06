@@ -1,0 +1,99 @@
+# Converting SpriteKit games to Axmol Engine
+
+For the main part, SpriteKit and Axmol Engine are almost identical, so a conversion is quite an easy task. Please mind there some names changes (i.e. `alpha` -> `opacity`, `zPosition` -> `zOrder`, etc.) and also take in account the following indications.
+
+**Important:** Add your code to the `Source` folder and your assets to the `Content` folder. Do not forget to update `CMakeLists.txt` as well. All the code in this file are shown with `USING_NS_AX` active. `auto` will choose the correct variable or pointer type for you.
+
+## Sprites and positions
+
+- Similarly to SpriteKit, setting your screen resolution and your `ResolutionPolicy` inside `AppDelegate` is the first step you should take.
+
+- SpriteKit counts in points, Axmol in pixels. Convert your position and size numbers for Axmol based on your `AppDelegate` resolutions. Generally, a point in SpriteKit correspond to two pixels.
+
+- When setting a children sprite in a parent sprite, it will appear by default to the bottom left corner instead to the anchor point (usually the center of the sprite). If you don’t want to modify the anchor points, use the the following code in order to find the parent center to replicate the SpriteKit behaviour.
+
+      parent->getContentSize().width / 2
+      parent->getContentSize().height / 2
+
+- `zPosition` in SpriteKit is relative to the parent, `zOrder` in Axmol Engine is relative to the whole scene. You can set the `zOrder` as the second parameter of `addChild`.
+
+- SpriteKit counts angles in counter-clockwise radians and Axmol in clockwise degrees. You can use `AX_DEGREES_TO_RADIANS()` and `AX_RADIANS_TO_DEGREES()`, and don’t forget to invert the signs.
+
+- `centerRect` in SpriteKit doesn’t work with `Sprite` nodes in Axmol. You will need to set a `ui::Scale9Sprite` and `setCapInsets` (being careful with the points to pixel conversions).
+
+
+## Actions
+
+- In SpriteKit, easings are modifiers of certain actions. In Axmol Engine, easings have their own actions. First create the action, and then the easing for that action. It will create a new action. 
+
+      auto rotateLeft = RotateTo::create(6.0f, 25.0f);  // Action to ease
+      auto easeRotateLeft = EaseInOut::create(rotateLeft, 3.0f);  // Easing
+
+- The equivalent SpriteKit `runBlock` action in Axmol is `CallFunc`:
+
+      auto runBlockEquivalent = CallFunc::create([=](){
+		// Do what you want
+      });
+
+
+## Assets
+
+- There is no `.xcassets` folder in Axmol. For setting paths for your folders inside the Contents folder, please use:
+
+	`FileUtils::getInstance()->addSearchPath(“folder”);`
+
+- For the same reason, be careful with the extensions of the files. You will need to explicitely indicate them.
+
+- For preloading fonts, you can use invisible labels:
+
+      auto preload = Label::createWithTTF("Preload", “fontName.ttf”, 24);
+      preload->setVisible(false); 
+      this->addChild(preload);
+
+- For preloading audio, you can use:
+
+      AudioEngine::preload(“sound.wav", [](bool success){
+     	 AXLOG("Audio preloaded");
+      });
+
+
+## Touch
+
+- SpriteKit will respond to any touch from any node in the screen. In Axmol Engine you will have to set a callback for all the nodes you want to react to the touch. For example, if you set a callback to `this`, it will react to touch, but not other nodes. In order to do that, you will have to set a new callback for them, in the same way than you did for `this`.
+
+- Be aware that a lot of UI items in Axmol have a callback option incorporated that may make your life easier.
+
+- There is no `nodesAtPoint` function in Axmol Engine. This code works in an equivalent way to SpriteKit `nodesAtPoint`, but you can use any solution of your own:
+
+      Node *parentNode = event->getCurrentTarget();
+      Point touchPosition = parentNode->convertTouchToNodeSpace(touches.at(0));
+      for(const auto& node : parentNode->getChildren()) {
+         if (node->getBoundingBox().containsPoint(touchPosition)) {
+             if (node->getName() == “My node name”)
+             {
+	          // Do something
+             }
+          }
+       }
+
+
+## Data & others
+
+- `UserDefaults` is almost identical to `NSUserDefaults`, but it's updated with `flush()`.
+
+- Reading .plist files is not oficially supported by Axmol Engine, but you can do it anyways with `FileUtils` and `getValueMapFromFile`.
+
+- For concatenating strings, `fmt::format` is the most similar to `NSString stringWithFormat`.
+
+- `NSLocalizedString` doesn’t exist in Axmol. You can program your own solution, but checking our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) for user created solutions may be a good idea. It may help for rendering arabic text as well, for example.
+
+- If you are converting your app to Android, in order to access the device capabilities and libraries you will have to use [JNI](https://en.wikipedia.org/wiki/Java_Native_Interface). This includes vibration, in-app purchases and any other library specific for Android.
+
+
+## Memory management
+
+- Axmol Engine use a similar system to SpriteKit for historic reasons. [Please read here for more info](https://github.com/axmolengine/axmol/wiki/Memory-Management). 
+
+***
+
+This list is not comprehensive by any means, but it may be a good start point. If you have more questions, please check our [FAQ](https://github.com/axmolengine/axmol/wiki/FAQ), our [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials) and [GitHub discussions](https://github.com/axmolengine/axmol/discussions). 
