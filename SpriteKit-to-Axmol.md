@@ -32,7 +32,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 - The equivalent SpriteKit `runBlock` action in Axmol is `CallFunc`:
 
       auto runBlockEquivalent = CallFunc::create([=](){
-		// Do what you want
+		// Do something
       });
 
 
