@@ -46,11 +46,10 @@ A. Axmol Engine have AudioEngine as an audio player. Please include `"audio/Audi
 
 A. Please use `AXLOG`. It works in a similar way than `printf`. Please note you will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
 
-NOTE: 
-- Since axmol-2.1.3, `axmol::log` was removed, the `axmol::print` and `AXLOG` are leave for compatibility purpose and marked as `DEPRECATED`, please use `AXLOGD/AXLOGI/AXLOGW/AXLOGE` instead, it's format string is `fmtlib` styled, and no longer require convert `std::string` with `.c_str()` or `std::string_view` with `.data()`.
-- The axmol-2.1.3 new logging system also provide API: `ax::setLogLevel(ax::LogLevel)` and `ax::setLogFmtFlag(ax::LogFmtFlag)` to control
+NOTE for axmol-2.1.3: 
+- Implement a new logging system also provide API: `ax::setLogLevel(ax::LogLevel)` and `ax::setLogFmtFlag(ax::LogFmtFlag)` to control
 logging level, prefix style or enable log text colorful.
-
+- `axmol::log` was removed, the `axmol::print` and `AXLOG` are leave for compatibility purpose and marked as `DEPRECATED`, please use `AXLOGD/AXLOGI/AXLOGW/AXLOGE` instead, it's format string is `fmtlib` styled, and no longer require convert `std::string` with `.c_str()` or `std::string_view` with `.data()`.
 
 As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
 ```cpp
