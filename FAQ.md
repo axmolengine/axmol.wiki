@@ -46,12 +46,18 @@ A. Axmol Engine have AudioEngine as an audio player. Please include `"audio/Audi
 
 A. Please use `AXLOG`. It works in a similar way than `printf`. Please note you will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
 
+NOTE: since axmol-2.1.3, `axmol::log` was removed, and `axmol::print` leave for compatibility and marked as `DEPRECATED`, please use `AXLOGD` instead,
+it `fmtlib` styled format, and no longer require convert `std::string` with `.c_str()` or `std::string_view` with `.data()`.
+
 As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
 ```cpp
 AllocConsole();
 freopen("CONIN$", "r", stdin);
 freopen("CONOUT$", "w", stdout);
 freopen("CONOUT$", "w", stderr);
+
+// since axmol-2.1.3 just use follow code instead, it will create a RAII object of `EmbedConsole` at current function execution line
+#include "platform/win32/EmbedConsole.h"
 ```
 `AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the `stdin`, `stdout`, and `strerr` to the same console window.
 
