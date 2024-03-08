@@ -36,6 +36,8 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       });
 - For opacity fading actions (`FadeIn`, `FadeOut`, `FadeTo`) to affect the children of a node, you will need to set `setCascadeOpacityEnabled(true)`.
 
+- Is not possible to use the same action with several nodes. You will have to duplicate it with another name, or use `clone()`.
+
 
 ## Assets
 
