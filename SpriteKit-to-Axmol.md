@@ -34,6 +34,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       auto runBlockEquivalent = CallFunc::create([=](){
 		// Do something
       });
+- For opacity fading actions (`FadeIn`, `FadeOut`, `FadeTo`) to affect the children of a node, you will need to set `setCascadeOpacityEnabled(true)`.
 
 
 ## Assets
