@@ -8,7 +8,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - Similarly to SpriteKit, setting your screen resolution and your `ResolutionPolicy` inside `AppDelegate` is the first step you should take.
 
-- SpriteKit counts in points, Axmol in pixels. Convert your position and size numbers for Axmol based on your `AppDelegate` resolutions. Generally, a point in SpriteKit correspond to two pixels.
+- SpriteKit counts in points, Axmol in pixels. Convert your position and size numbers for Axmol based on your `AppDelegate` resolutions. In SpriteKit, depending on the scaling ratio, 1 point correspond to 1 pixel on non-retina screens, to 2 pixels on screens with a 2x scaling, and to 3 pixels in screens with 3x scaling.
 
 - In Axmol Engine, when setting a children sprite in a parent sprite, it will appear by default to the bottom left corner instead to the anchor point (usually the center of the sprite). If you don’t want to modify the anchor points, use the the following code in order to find the parent center to replicate the SpriteKit behaviour.
 
