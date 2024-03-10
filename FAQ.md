@@ -18,6 +18,12 @@ A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/
 
 ***
 
+#### Q. I have a SpriteKit project. Can I convert it to Axmol Engine?
+
+A. We've prepared a [SpriteKit to Axmol Engine](https://github.com/axmolengine/axmol/wiki/SpriteKit-to-Axmol) guide in the Wiki for your reference.
+
+***
+
 #### Q. Where are `CCString`, `CCDictonary` and many other nodes I can't find?
 
 A. They have been deprecated. Please use the Standard Template Library (STL) instead. For more deprecated nodes, please check the [Migration Guide - Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
