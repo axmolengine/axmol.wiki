@@ -44,12 +44,13 @@ A. Axmol Engine have AudioEngine as an audio player. Please include `"audio/Audi
 
 #### Q. How can I print to console? `printf` and `log` doesn't work.
 
-A. Please use `AXLOG`. It works in a similar way than `printf`. Please note you will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
+A. **UP TO axmol-2.1.2**: Please use `AXLOG`. It works in a similar way than `printf`. You will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
 
-NOTE for axmol-2.1.3: 
+**FOR axmol-2.1.3** and later: Please use `AXLOGD/AXLOGI/AXLOGW/AXLOGE`. Their format is in the same style than `fmtlib` or C++20 `std::format`, and no longer requires converting `std::string` with `.c_str()` or `std::string_view` with `.data()`.
+
 - Implemented a new logging system API: `ax::setLogLevel(ax::LogLevel)` and `ax::setLogFmtFlag(ax::LogFmtFlag)` in order to control
 logging level, prefix style, or to enable colorful log text.
-- `axmol::log` was removed. `axmol::print` and `AXLOG` are left for compatibility purposes and marked as `DEPRECATED`. Please use `AXLOGD/AXLOGI/AXLOGW/AXLOGE` instead. Their format is in the same style than `fmtlib`, and no longer requires converting `std::string` with `.c_str()` or `std::string_view` with `.data()`.
+- `axmol::log` was removed. `axmol::print` and `AXLOG` are left for compatibility purposes and marked as `DEPRECATED`. 
 
 As an alternative for Windows, inside `main.h` add `#define USE_WIN32_CONSOLE` or inside `main.cpp` uncomment or add this code:
 ```cpp
