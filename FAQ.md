@@ -46,7 +46,7 @@ A. Axmol Engine have AudioEngine as an audio player. Please include `"audio/Audi
 
 A. **UP TO axmol-2.1.2**: Please use `AXLOG`. It works in a similar way than `printf`. You will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
 
-**FOR axmol-2.1.3** and later: Please use `AXLOGD/AXLOGI/AXLOGW/AXLOGE`. Their format is in the same style than `fmtlib` or C++20 `std::format`, and no longer requires converting `std::string` with `.c_str()` or `std::string_view` with `.data()`.
+**FOR axmol-2.1.3**: Please use `AXLOGD/AXLOGI/AXLOGW/AXLOGE`. Their format is in the same style than `fmtlib` or C++20 `std::format`, and no longer requires converting `std::string` with `.c_str()` or `std::string_view` with `.data()`.
 
 - Implemented a new logging system API: `ax::setLogLevel(ax::LogLevel)` and `ax::setLogFmtFlag(ax::LogFmtFlag)` in order to control
 logging level, prefix style, or to enable colorful log text.
