@@ -19,7 +19,7 @@ Download it:
  * [How to install](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md)
 
 Important links:
- * [Website: Axmol.org](https://axmol.dev)
+ * [Website: Axmol.dev](https://axmol.dev)
  * [Documentation](https://axmolengine.github.io/manual/latest/)
  * [GitHub](https://github.com/axmolengine/axmol)
  * [Licence](https://github.com/axmolengine/axmol/blob/dev/LICENSE)
