@@ -1,1 +1,1 @@
-[Axmol.org](https://axmol.org) / [Docs](https://axmol.org/manual/latest/) / [Discord](https://discord.gg/QjaQBhFVay) / [Reddit](https://www.reddit.com/r/axmol/)
+[Axmol.dev](https://axmol.dev) / [Docs](https://axmol.org/manual/latest/) / [Discord](https://discord.gg/QjaQBhFVay) / [Reddit](https://www.reddit.com/r/axmol/)
