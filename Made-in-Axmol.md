@@ -21,6 +21,7 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Arabic Text Renderer](https://github.com/DelinWorks/arabic-text-renderer-cpp-axmol)
 * [Axmol Examples](https://github.com/aismann/axmol_examples): examples of applications made with Axmol
 * [Axmol Extensions](https://github.com/paulocoutinhox/axmol-extensions): a project that aim to compile all the extensions for Axmol
+* [EasyJNI for Axmol](https://github.com/danialias/EasyJNI-Axmol)
 * [Game Controller Test](https://github.com/aismann/game-controller-test)
 * [HeightMap](https://github.com/solan-solan/HeightMap/tree/smooth_lod_passing)
 * [Infinite Scroll](https://github.com/danialias/InfiniteScrollNode)
