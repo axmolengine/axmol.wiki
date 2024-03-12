@@ -11,10 +11,6 @@ target_include_directories(${APP_NAME}
 )
 ```
 
-## Creating your own library
-
-TODO
-
 ## Ensuring build order
 If you need to ensure that the libraries you need to link are built before your application/library, then use [add_dependencies](https://cmake.org/cmake/help/latest/command/add_dependencies.html).
 
