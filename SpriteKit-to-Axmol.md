@@ -81,6 +81,8 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 ## Data & others
 
+- `enumerateChildren` behavior is different to SpriteKit's `enumerateChildNodesWithName`. To make operations over groups of children, it's recommended to get them in a `std::vector` with `utils::findChildren` and then do the operations.
+
 - `UserDefaults` is almost identical to `NSUserDefaults`, but it's updated with `flush()`.
 
 - Reading .plist files is not officially supported by Axmol Engine, but you can do it anyways with `FileUtils` and `getValueMapFromFile`.
@@ -89,7 +91,9 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - `NSLocalizedString` doesn’t exist in Axmol. You can program your own solution, but checking our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) for user created solutions may be a good idea. It may help for rendering Arabic text as well, for example.
 
-- If you are converting your app to Android, in order to access the device capabilities and libraries you will have to use [JNI](https://en.wikipedia.org/wiki/Java_Native_Interface). This includes vibration, in-app purchases and any other library specific for Android.
+- If you are converting your app to Android, in order to access the device capabilities and libraries you will have to use [JNI](https://en.wikipedia.org/wiki/Java_Native_Interface). This includes vibration, in-app purchases and any other library specific for Android. Also, check [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol).
+
+-
 
 
 ## Memory management
