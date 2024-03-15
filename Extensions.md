@@ -38,4 +38,6 @@ It is convenient to disable any extensions you may not require since it'll speed
     set(AX_ENABLE_EXT_LUA OFF CACHE BOOL "Build lua libraries" FORCE)
     set(AX_ENABLE_EXT_DRAGONBONES OFF CACHE BOOL "Build extension DragonBones" FORCE)
 
+Add this lines after `if(NOT DEFINED BUILD_ENGINE_DONE) # to test Dummy into root project`, within that conditional block.
+
 Related: [Axmol’s CMake Options](https://github.com/axmolengine/axmol/blob/dev/CMakeOptions.md)
