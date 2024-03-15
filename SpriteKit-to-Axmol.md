@@ -2,7 +2,7 @@
 
 For the main part, SpriteKit and Axmol Engine are almost identical, so a game conversion from iOS to Android is not a hard task. Please mind there are some names changes (i.e. `alpha` -> `opacity`, `zPosition` -> `zOrder`, etc.), and also take in account the following indications.
 
-**Important:** Add your code to the `Source` folder and your assets to the `Content` folder. Do not forget to update `CMakeLists.txt` as well. All the code in this file are shown with `USING_NS_AX` active. `auto` will choose the correct variable or pointer type for you.
+**Important:** Add your code to the `Source` folder and your assets to the `Content` folder. Do not forget to update `CMakeLists.txt` as well when adding new files. All the code in this file are shown with `USING_NS_AX` active. `auto` will choose the correct variable or pointer type for you.
 
 ## Sprites and positions
 
