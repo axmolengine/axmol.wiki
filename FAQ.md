@@ -40,7 +40,7 @@ A. We have prepared a comprehensive list in this same wiki: [Tutorials](https://
 
 A. The location of the resources should be in the folder named "Content", and the build process will take care of copying those resources to the correct place. Do not add `Content/` in your paths. 
 
-For adding extra folders inside the "Content" folder, please add the new paths with `FileUtils::getInstance()->addSearchPath("My Folder")`.
+For adding extra folders inside the "Content" folder, you can write the full path when calling the file, or add the new paths with `FileUtils::getInstance()->addSearchPath("My Folder")`.
 
 ***
 
