@@ -36,7 +36,7 @@ A. We have prepared a comprehensive list in this same wiki: [Tutorials](https://
 
 ***
 
-#### Q. How can add images, sounds and data to my game?
+#### Q. How can I add images, sounds and data to my game?
 
 A. The location of the resources should be in the folder named "Content", and the build process will take care of copying those resources to the correct place. Do not add `Content/` in your paths. 
 
