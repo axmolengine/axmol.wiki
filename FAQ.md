@@ -24,12 +24,6 @@ A. We've prepared a [SpriteKit to Axmol Engine](https://github.com/axmolengine/a
 
 ***
 
-#### Q. I need to save my player settings. What can I do?
-
-A. You can use `UserDefaults` for that task, as is the easiest solution available. For more tailored solutions, you will need to access the writable path using `FileUtils::getWritablePath()` in order to save your database. For example, if the settings are stored in a SQLite database, then you could either create the database at runtime in the writable path, or package one with your application (in the Contents folder) and then copy it over to the writable folder when the app first runs.
-
-***
-
 #### Q. Where are `CCString`, `CCDictonary` and many other nodes I can't find?
 
 A. They have been deprecated. Please use the Standard Template Library (STL) instead. For more deprecated nodes, please check the [Migration Guide - Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
@@ -53,6 +47,12 @@ For adding extra folders inside the "Content" folder, you can write the full pat
 #### Q. How can I play sounds and music inside my game?
 
 A. Axmol Engine have AudioEngine as an audio player. Please include `"audio/AudioEngine.h"` in your files.
+
+***
+
+#### Q. I need to save my player settings. What can I do?
+
+A. You can use `UserDefaults` for that task, as is the easiest solution available. For more tailored solutions, you will need to access the writable path using `FileUtils::getWritablePath()` in order to save your database. For example, if the settings are stored in a SQLite database, then you could either create the database at runtime in the writable path, or package one with your application (in the Contents folder) and then copy it over to the writable folder when the app first runs.
 
 ***
 
