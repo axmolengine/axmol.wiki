@@ -26,6 +26,7 @@ Important links:
  * [Available extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
 
 Tutorials:
+ * [Frequently Asked Questions](https://github.com/axmolengine/axmol/wiki/FAQ)
  * [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials)
  * [Migration guide for Cocos2d-x users](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)
  * [Converting SpriteKit games to Axmol Engine](https://github.com/axmolengine/axmol/wiki/SpriteKit-to-Axmol)
