@@ -12,6 +12,11 @@ A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2
 
 ***
 
+#### Q. How to switch 3rdparty mirror to gitee?
+
+A. `Create a empty file: 1k/.gitee`
+
+***
 
 #### Q. How to clean 3rdparty prebuilt folders?
 
