@@ -20,7 +20,7 @@ A. Create a empty file: `1k/.gitee`
 
 #### Q. How to clean 3rdparty prebuilt folders?
 
-A. `git clean -fdx -e '*.zip' -e 'external' -e 'cache'`
+A. `git clean -fdx -e '*.zip' -e 'tools' -e 'cache'`
 
 ***
 
