@@ -1,6 +1,6 @@
 # Converting SpriteKit games to Axmol Engine
 
-For the main part, SpriteKit and Axmol Engine are almost identical, so a game conversion from iOS to Android is not a hard task. Please keep in mind there are some name changes (i.e. `alpha` -> `opacity`, `zPosition` -> `zOrder`, etc.), and also take in account the following indications.
+For the main part, SpriteKit and Axmol Engine are almost identical, so a game conversion from iOS to Android is not a hard task. Please keep in mind there are some name changes (i.e. `alpha` -> `opacity`, `zPosition` -> `zOrder`, etc.), and also take in account the indications in the sections below.
 
 **Important:** Add your code to the `Source` folder and your assets to the `Content` folder. Do not forget to update `CMakeLists.txt` when adding new classes. All the code in this file are shown with `USING_NS_AX` active. `auto` will choose the correct variable or pointer type for you.
 
@@ -16,6 +16,8 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       parent->getContentSize().height / 2
 
 - `zPosition` in SpriteKit is always relative to the parent. In Axmol, the default z-ordering is also relative to the parent (local Z ordering), and can be either set when adding a node to a parent through `Node::addChild` methods, or explicitly set on the child node via `Node::setLocalZOrder`. Axmol also supports global Z ordering for nodes, which dictates the Z position in the entire scene. Global Z order can only be set on a node via `Node::setGlobalZOrder`.
+
+- SpriteKit set alpha and color values between 0 and 1. In Axmol, opacity and color values are set between `0` and `255`.
 
 - SpriteKit counts angles in counter-clockwise radians and Axmol in clockwise degrees. You can use `AX_RADIANS_TO_DEGREES()` (also `AX_DEGREES_TO_RADIANS()`), and don’t forget to invert the signs.
 
