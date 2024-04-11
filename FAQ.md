@@ -118,6 +118,40 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 ***
 
+#### Q. How to add Axmol as a git submodule?
+
+A. After creating a new project, run the following commands:
+```
+git submodule add https://github.com/axmolengine/axmol axmol
+git submodule init
+git submodule update
+```
+
+This will add the "axmol" folder in your project, and CMake will automatically detect this and use it as part of your project, instead of using the Axmol installation in the environment path.  This will still use the tools from the Axmol in the environment path, but if you wish to use the tools within the `<project path>/axmol/tools/` path, then you have several options, such as:
+
+Use the `axmol` command using the local copy, such as `<project path>/axmol/tools/console/axmol build ...`
+
+or
+
+Add a Powershell script in your local folder (in this example, it would be named `axmol.ps1`):
+```
+$localAxmol = (Join-Path $PSScriptRoot 'axmol/tools/console')
+
+if (Test-Path -Path $localAxmol) {
+    $scriptPath = (Join-Path $localAxmol '/axmol.ps1')
+    Invoke-Expression "$scriptPath $args"
+} else {
+    Invoke-Expression "axmol $args"
+}
+```
+
+Then in the project path, you the script via `./axmol` (the `./` is important, since you want to run the local script).  For example: 
+`./axmol build -p win32 -c`
+
+If it detects the local axmol folder, then it will use that along with the tools within it rather than the Axmol installation in the environment path.  Note that doing this will mean you may not be using the latest version of the tools, since it will utilizing the tools within the local axmol folder in the project.
+
+***
+
 #### Q. What does the name `Axmol` stands for?
 
 A. The Axmol word structure is as follows:   
