@@ -12,18 +12,6 @@ A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2
 
 ***
 
-#### Q. How to switch 3rdparty mirror to gitee?
-
-A. Create a empty file: `1k/.gitee`
-
-***
-
-#### Q. How to clean 3rdparty prebuilt folders?
-
-A. `git clean 3rdparty -dfx`
-
-***
-
 #### Q. I have a Cocos2d-x project. Can I convert it to Axmol Engine?
 
 A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide) in the Wiki for your reference.
@@ -149,6 +137,18 @@ Then in the project path, you the script via `./axmol` (the `./` is important, s
 `./axmol build -p win32 -c`
 
 If it detects the local axmol folder, then it will use that along with the tools within it rather than the Axmol installation in the environment path.  Note that doing this will mean you may not be using the latest version of the tools, since it will utilizing the tools within the local axmol folder in the project.
+
+***
+
+#### Q. How can I clean third party prebuilt folders?
+
+A. Please use `git clean 3rdparty -dfx`
+
+***
+
+#### Q. How to switch a third party mirror to gitee?
+
+A. Create a empty file with `1k/.gitee`
 
 ***
 
