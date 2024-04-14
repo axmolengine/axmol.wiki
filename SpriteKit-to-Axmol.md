@@ -17,6 +17,8 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - `zPosition` in SpriteKit is always relative to the parent. In Axmol, the default z-ordering is also relative to the parent (local Z ordering), and can be either set when adding a node to a parent through `Node::addChild` methods, or explicitly set on the child node via `Node::setLocalZOrder`. Axmol also supports global Z ordering for nodes, which dictates the Z position in the entire scene. Global Z order can only be set on a node via `Node::setGlobalZOrder`.
 
+- Normally, you only can change the scale in Axmol (with `setScale`). For changing the size, use `setStretchEnabled(true)` and then call `setContentSize()` to whatever you need. 
+
 - SpriteKit set alpha and color values between `0` and `1`. In Axmol, opacity and color values are set between `0` and `255`.
 
 - SpriteKit counts angles in counter-clockwise radians and Axmol in clockwise degrees. You can use `AX_RADIANS_TO_DEGREES()` (also `AX_DEGREES_TO_RADIANS()`), and don’t forget to invert the signs.
