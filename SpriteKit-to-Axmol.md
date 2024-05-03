@@ -4,7 +4,8 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 **Important:** Add your code to the `Source` folder and your assets to the `Content` folder. Do not forget to update `CMakeLists.txt` when adding new classes. All the code in this file are shown with `USING_NS_AX` active. `auto` will choose the correct variable or pointer type for you.
 
-## Sprites and positions
+
+## Sprites, positions and other nodes
 
 - Similarly to SpriteKit, setting your screen resolution and your `ResolutionPolicy` inside `AppDelegate` is the first step you should take.
 
@@ -25,6 +26,8 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - `centerRect` in SpriteKit doesn’t work with `Sprite` nodes in Axmol. You will need to set a `ui::Scale9Sprite` and `setCapInsets` (being careful with the points to pixel conversions).
 
+- To make `ClippingNode` in Axmol to work in the same way as `SKCropNode`, you will need to use `setAlphaThreshold(0.05f)`.
+
 
 ## Actions
 
@@ -38,6 +41,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       auto runBlockEquivalent = CallFunc::create([=](){
 		// Do something
       });
+
 - For opacity fading actions (`FadeIn`, `FadeOut`, `FadeTo`) to affect the children of a node, you will need to set `setCascadeOpacityEnabled(true)`.
 
 - Is not possible to use the same action with several nodes. You will have to duplicate it with another name, or use `clone()`.
@@ -54,7 +58,6 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 - For preloading fonts you can use:
 
       Label::createWithTTF("", “fontName.ttf”, 24);
-
 
 - For preloading sound effects, you can use:
 
