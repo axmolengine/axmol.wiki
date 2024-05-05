@@ -35,6 +35,10 @@ The `<Axmol>/core/cocos2d.h` header file is provided for convenience, and contai
 
 - `Director::isDisplayStats()` => **Director::isStatsDisplay()** UNDER `base/CCDirector.h`
 
-# Extensions
+## Extensions
 
 If you need to use common extensions, such as Spine, Live2D, FairyGUI, Effekseer etc., then the extensions that are included with the Axmol source can be enabled via cmake options.  Refer to [this](https://github.com/axmolengine/axmol/wiki/Extensions) page for more information.
+
+## Shaders
+
+Axmol 2.x now utilizes [glslcc](https://github.com/septag/glslcc) to compile shaders for each renderer backend (OpenGL, Metal etc.). Use the existing [Axmol shaders](https://github.com/axmolengine/axmol/tree/dev/core/renderer/shaders) as a reference in case you need to update your own shaders to the new format. The changes are describe in issue [1279](https://github.com/axmolengine/axmol/issues/1279).
