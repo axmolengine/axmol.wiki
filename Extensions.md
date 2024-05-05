@@ -41,3 +41,9 @@ It is convenient to disable any extensions you may not require since it'll speed
 Add this lines after `if(NOT DEFINED BUILD_ENGINE_DONE) # to test ProjectName into root project`, within that conditional block.
 
 Related: [Axmol’s CMake Options](https://github.com/axmolengine/axmol/blob/dev/CMakeOptions.md)
+
+## Extension-specific notes
+
+### Spine
+
+The Spine runtimes that work with Axmol are located at [https://github.com/axmolengine/spine-axmol](https://github.com/axmolengine/spine-axmol).  Several versions of the Spine runtime are supported with Axmol.  If there is a newer version of the Spine runtime that you require, then log an issue request against that repository. Please do not log the issue on the Esoteric Spine runtime repository, or on their forums, as they do not currently maintain the Axmol-compatible Spine run-times (although this may change in the future).
