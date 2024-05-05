@@ -21,6 +21,10 @@ For quick fixing the header's includes of your project source code:
 
 All the Cocos2d-x methods that make the same function than the Standard Template Library in modern C++ has been deprecated. For example, for `CCString` please use `std::string` instead, etc.
 
+Axmol uses the `ax` namespace, which replaces the `cocos2d` namespace.
+
+The `<Axmol>/core/cocos2d.h` header file is provided for convenience, and contains a number of Cocos2d-x to Axmol mappings for the namespace, existing types and macros.  It can be used via `#include "cocos2d.h"` to ease migration, although it would be best to update the code over time to the Axmol naming for the sake of future compatibility and maintenance of a project.
+
 ### Classes & Structs
 
 - `RngSeed` => **FastRNG** UNDER `math/FastRNG.h`
@@ -30,3 +34,7 @@ All the Cocos2d-x methods that make the same function than the Standard Template
 ### Functions & Methods
 
 - `Director::isDisplayStats()` => **Director::isStatsDisplay()** UNDER `base/CCDirector.h`
+
+# Extensions
+
+If you need to use common extensions, such as Spine, Live2D, FairyGUI, Effekseer etc., then the extensions that are included with the Axmol source can be enabled via cmake options.  Refer to [this](https://github.com/axmolengine/axmol/wiki/Extensions) page for more information.
