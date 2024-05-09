@@ -73,7 +73,7 @@ freopen("CONIN$", "r", stdin);
 freopen("CONOUT$", "w", stdout);
 freopen("CONOUT$", "w", stderr);
 
-// since axmol-2.1.3 just use follow code instead, it will create a RAII object of `EmbedConsole` at current function execution line
+// since axmol-2.1.3 just use follow code instead above 4 lines, it will create a RAII object of `EmbedConsole` at current function execution line
 #include "platform/win32/EmbedConsole.h"
 ```
 `AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the `stdin`, `stdout`, and `strerr` to the same console window.
