@@ -50,6 +50,6 @@ The Spine runtimes that work with Axmol are located at [https://github.com/axmol
 
 ### ImGUI for Android
 
-The ImGUI implementation for Android was a test implementation to try and see if ImGUI would work, since it was previously limited to desktop (Windows/OpenGL). The input handling in ImGUI on the Android version is also not working correctly, so there is little point in using it on that platform.
+The ImGui implementation for Android was a test implementation to try and see if ImGui would work on that platform, since it was previously limited to desktop (Windows/OpenGL).  The input handling in the Android implementation of ImGui may also not be working correctly, so there is little point in using it on that platform for the time being.
 
-It would be best to disable ImGUI if you're building a project (including cpp-tests) for Android, at least until all these issues are fixed.
+It would be best to disable ImGui if you're building a project (including cpp-tests) for Android, at least until all these issues with the Android ImGui implementation are addressed.
