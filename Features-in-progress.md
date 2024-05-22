@@ -3,7 +3,9 @@ Here we compile info about the advancements and features in progress. Only for a
 # DrawNode v2 - for testing phase called extension::DrawNodeEx)
 - DrawNodeEx ‐ The new DrawNode v2 and more!
    - It's not only a class for drawing primitives, it's more: 
-     - It's a kind of sprite created from drawing primitives! See this [GCE Vectrex - All Games Collection | Complete Vectrex library](https://www.youtube.com/watch?v=pnzrSEH2PUg)
+     - It's a kind of sprite created from drawing primitives! See these links below for "draw primitives" games:
+       - [GCE Vectrex - All Games Collection | Complete Vectrex library](https://www.youtube.com/watch?v=pnzrSEH2PUg)
+       - [My Top 10 Favorite Vectrex Games](https://www.youtube.com/watch?v=jYqrrwRfvKA)
 
 At the moment all infos about DrawNode v2 be there: [#1579](https://github.com/axmolengine/axmol/issues/1579)
 
