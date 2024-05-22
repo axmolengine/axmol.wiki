@@ -47,3 +47,9 @@ Related: [Axmol’s CMake Options](https://github.com/axmolengine/axmol/blob/dev
 ### Spine
 
 The Spine runtimes that work with Axmol are located at [https://github.com/axmolengine/spine-axmol](https://github.com/axmolengine/spine-axmol).  Several versions of the Spine runtime are supported with Axmol.  If there is a newer version of the Spine runtime that you require, then log an issue request against that repository. Please do not log the issue on the Esoteric Spine runtime repository, or on their forums, as they do not currently maintain the Axmol-compatible Spine run-times (although this may change in the future).
+
+### ImGUI for Android
+
+The ImGUI implementation for Android was a test implementation to try and see if ImGUI would work, since it was previously limited to desktop (Windows/OpenGL). The input handling in ImGUI on the Android version is also not working correctly, so there is little point in using it on that platform.
+
+It would be best to disable ImGUI if you're building a project (including cpp-tests) for Android, at least until all these issues are fixed.
