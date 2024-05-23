@@ -4,6 +4,7 @@ The links in this sections are a selection of interesting products related with 
 * [A search in GitHub](https://github.com/topics/axmol) (by the topic `axmol` or `axmolengine`)
 * [In our Subreddit](https://www.reddit.com/r/axmol/comments/197r4gj/axmol_showcase/), "axmol showcase" post.
 * [Inside our Discord](https://discord.gg/QjaQBhFVay), channel #showcase.
+* [On the interesting related page #694](https://github.com/axmolengine/axmol/discussions/694)
 
 For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials).
 
