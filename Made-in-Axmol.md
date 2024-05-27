@@ -18,9 +18,10 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
 * [Vigilante](https://github.com/aesophor/vigilante)
 
+Videos:
 
-- [Misfit Knight - alpha demo (video)](https://www.youtube.com/watch?v=3nPVrxiO-bc)
-- [Axmol Engine - Box2d demo (video)](https://www.youtube.com/watch?v=arbdwd84NEQ)
+- [Misfit Knight - alpha demo](https://www.youtube.com/watch?v=3nPVrxiO-bc)
+- [Axmol Engine - Box2d demo](https://www.youtube.com/watch?v=arbdwd84NEQ)
 
 ## Extensions and tools
 
