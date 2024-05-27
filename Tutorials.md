@@ -15,6 +15,7 @@ Web tutorials:
 
 Video tutorials:
 - [Real Gear Inc. - Axmol Engine Android Studio Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
+- [Games Studio Two - Axmol Engine Box2D demo (YouTube)](https://www.youtube.com/watch?v=arbdwd84NEQ)
 
 ## Advanced tutorials
 
