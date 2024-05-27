@@ -4,7 +4,7 @@ The links in this sections are a selection of interesting products related with 
 * [A search in GitHub](https://github.com/topics/axmol) (by the topic `axmol` or `axmolengine`)
 * [In our Subreddit](https://www.reddit.com/r/axmol/comments/197r4gj/axmol_showcase/), "axmol showcase" post.
 * [Inside our Discord](https://discord.gg/QjaQBhFVay), channel #showcase.
-* [On the interesting related page #694](https://github.com/axmolengine/axmol/discussions/694)
+* [On the "interesting related" page #694](https://github.com/axmolengine/axmol/discussions/694)
 
 For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials).
 
@@ -16,7 +16,10 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Rebound](https://github.com/DelinWorks/Rebound)
 * [Simple Snake](https://github.com/aismann/SimpleSnake)
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
-* [Vigilante](https://github.com/aesophor/vigilante)
+* [Vigilante](https://github.com/aesophor/vigilante)   
+
+* [Misfit Knight - alpha demo (video)](https://www.youtube.com/watch?v=3nPVrxiO-bc)
+* [Axmol Engine - Box2d demo (video)](https://www.youtube.com/watch?v=arbdwd84NEQ)
 
 ## Extensions and tools
 
