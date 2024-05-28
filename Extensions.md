@@ -28,6 +28,8 @@ Need more extensions? Check our [Showcase Page](https://github.com/axmolengine/a
 
 ## How to disable extensions
 
+Since v2.1.3 there is a new option: `AX_EXT_HINT`, set it to `OFF` can disable all extensions by default, then you can enable one by one which extension do you required.
+
 It is convenient to disable any extensions you may not require since it'll speed up the build. For example, this is what you add to your project's `CMakeLists.txt` to disable each one of the following extensions:
 
     set(AX_ENABLE_EXT_SPINE OFF CACHE BOOL "Build extension spine" FORCE)
