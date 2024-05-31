@@ -106,6 +106,25 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 ***
 
+#### Q. I'm experimenting some sprite jittering issues, what can I do?
+
+A. You can try to turn on vsync (off by default). 
+
+```
+void AppDelegate::initGLContextAttrs()
+{
+    // set OpenGL context attributes: red, green, blue, alpha, depth, stencil, multisamplesCount
+    GLContextAttrs glContextAttrs = {8, 8, 8, 8, 24, 8, 0};
+    glContextAttrs.vsync = true;
+
+    GLView::setGLContextAttrs(glContextAttrs);
+}
+```
+
+For desktop apps, it can be an option for the user to turn on or off at runtime. Please be aware it adds some overhead, so for games that require very small input lag, it may not be an option.
+
+***
+
 #### Q. How to add Axmol as a git submodule?
 
 A. After creating a new project, run the following commands:
