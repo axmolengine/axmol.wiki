@@ -1,0 +1,6 @@
+- Visual Studio 2022: https://visualstudio.microsoft.com/
+- VCRedist: 
+    - https://aka.ms/vs/17/release/VC_redist.x64.exe
+    - https://aka.ms/vs/17/release/VC_redist.x86.exe
+- Android Studio: https://developer.android.com/studio
+- Gradle: https://github.com/gradle/gradle/releases
