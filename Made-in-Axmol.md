@@ -16,6 +16,7 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 ## Games and other products
 
 * [Flappy Bird Axmol](https://github.com/OscarLeif/FlappyBird-Axmol)
+* [Game Mania World](https://paulocoutinho.pages.dev/gamemania/home/)
 * [Grow Square](https://paulocoutinho.pages.dev/games/)
 * [Open Geometry Dash (OpenGD)](https://github.com/Open-GD/OpenGD)
 * [Rebound](https://github.com/DelinWorks/Rebound)
