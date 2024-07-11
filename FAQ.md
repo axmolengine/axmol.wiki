@@ -167,7 +167,7 @@ A. Please use `git clean 3rdparty -dfx`
 
 #### Q. How to switch a third party mirror to gitee?
 
-A. Create a empty file with `1k/.gitee`
+A. Create an empty file with `1k/.gitee`
 
 ***
 
