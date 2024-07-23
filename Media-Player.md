@@ -9,6 +9,6 @@ The new `ui::MediaPlayer`(renamed from `ui::VideoPlayer`) render video as Textur
 | Apple macOS           | H264, HEVC(hvc1)      | NV12, BGR32          | .mp4             | AVFoundation       |
 | Apple tvOS            | H264, HEVC(hvc1)      | NV12, BGR32          | .mp4             | AVFoundation       |
 | Apple iOS             | H264, HEVC(hvc1)      | NV12, BGR32          | .mp4             | AVFoundation       |
-| Android               | H264, HEVC            | NV12                 | .mp4,.mkv,.webm  | [androidx.media3(ExoPlayer2)](https://github.com/androidx/media) |
+| Android               | H264, HEVC            | NV12, I420                 | .mp4,.mkv,.webm  | [androidx.media3(ExoPlayer2)](https://github.com/androidx/media) |
 | Linux                 | H264, HEVC            | NV12                 | .mp4,.mkv,.webm  | libVLC             |
 | WASM                  | NA                    | NA                   | NA               | NA                 |
