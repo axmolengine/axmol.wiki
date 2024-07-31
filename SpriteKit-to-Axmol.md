@@ -57,11 +57,11 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - For preloading fonts you can use:
 
-      Label::createWithTTF("", “fontName.ttf”, 24);
+      Label::createWithTTF("", "fontName.ttf", 24);
 
 - For preloading sound effects, you can use:
 
-      AudioEngine::preload(“sound.wav", [](bool success){
+      AudioEngine::preload("sound.wav", [](bool success){
      	 AXLOG("Audio preloaded");
       });
 
@@ -78,7 +78,7 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
       Point touchPosition = parentNode->convertTouchToNodeSpace(touches.at(0));
       for(const auto& node : parentNode->getChildren()) {
          if (node->getBoundingBox().containsPoint(touchPosition)) {
-             if (node->getName() == “My node name”)
+             if (node->getName() == "My node name")
              {
 	          // Do something
              }
