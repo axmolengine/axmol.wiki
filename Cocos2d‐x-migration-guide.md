@@ -35,6 +35,12 @@ The `<Axmol>/core/cocos2d.h` header file is provided for convenience, and contai
 
 - `Director::isDisplayStats()` => **Director::isStatsDisplay()** UNDER `base/CCDirector.h`
 
+### FileUtils
+
+- `FileUtils::createDirectory` => `FileUtils::createDirectories`
+- `FileUtils::getFileShortName` => `FileUtils::getPathBaseName`
+- `FileUtils::getFileExtension` => `FileUtils::getPathExtension`
+
 ## Extensions
 
 If you need to use common extensions, such as Spine, Live2D, FairyGUI, Effekseer etc., then the extensions that are included with the Axmol source can be enabled via cmake options.  Refer to [this](https://github.com/axmolengine/axmol/wiki/Extensions) page for more information.
