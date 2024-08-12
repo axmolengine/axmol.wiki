@@ -171,15 +171,9 @@ A. Create an empty file with `1k/.gitee`
 
 ***
 
-#### Q. Why ndk-r23c?
+#### Q. Why ndk-r23c, and when Axmol will update the Android NDK to the latest?
 
-A. The ndk-r23c version of the Android NDK is the last one that can build Android apps that run on devices with Android 4.2 and later.
-
-***
-
-#### Q. When Axmol will update the Android NDK to the latest?
-
-A. Maybe when we start using the C++23 standard, around 2026~2029+.
+A. The ndk-r23c version of the Android NDK is the last one that can build Android apps that can run on devices with Android 4.2 and later. The update to the latest version may happen be when we start using the C++23 standard (expected 2026~2029+).
 
 ***
 
