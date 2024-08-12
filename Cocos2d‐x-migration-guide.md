@@ -19,7 +19,7 @@ For quick fixing the header's includes of your project source code:
 
 # Renamed Types
 
-All the Cocos2d-x methods that make the same function than the Standard Template Library in modern C++ has been deprecated. For example, for `CCString` please use `std::string` instead, etc.
+All the Cocos2d-x methods that do the same function than the Standard Template Library in modern C++ has been deprecated. For example, for `CCString` please use `std::string` instead, etc.
 
 Axmol uses the `ax` namespace, which replaces the `cocos2d` namespace.
 
