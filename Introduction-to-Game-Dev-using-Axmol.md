@@ -148,3 +148,5 @@ sprite->setPosition(100, 100); // add the sprite at x,y coordinate of 100, 100
 ```
 
 Sprites may also be created from a small slice of a larger image, which we refer to as a sprite sheet or texture atlas.  This larger image contains many individual images on it, and there are several benefits to using this method of creating sprites.  Without getting into too much detail, some of the benefits include improved performance by reducing the work required to draw graphics on the screen, as well as saving memory.  If you are interested in learning more about this topic, then there are many sources of information, such as [this]( https://en.wikipedia.org/wiki/Texture_atlas ) Wikipedia entry.
+
+**To-be-continued**
