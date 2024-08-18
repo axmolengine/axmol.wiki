@@ -96,7 +96,11 @@ At some point you may want to dive in to learn more about the bits and pieces yo
 
 ## Node
 
-Before we get started with the details of typical objects you would use in your game, let us touch on what a `Node` is.  A `Node` is a type of object that can be added to a scene.  On its own, a node does not do much, not even displaying anything on the screen.  Its purpose is to implement the common properties and functionality used in all types of nodes that inherit from it, such as the position, rotation, and scale of a objects on the screen.  In case it is not already obvious, `Scene` and `Sprite` are both types of nodes, inheriting the same functionality from `Node`, and both adding their own unique functionality on top depending on their specific requirements and features. The concept of inheritance is outside the scope of this guide, and something related to object-oriented programming languages such as C++, so if you're not sure how this works, and would like to know more, then a quick internet search for "C++ inheritance" may help point you in the right direction.  
+Before we get started with the details of typical objects you would use in your game, let us touch on what a `Node` is.  
+
+A `Node` is a type of object that can be added to a scene.  On its own, a node does not do much, not even displaying anything on the screen.  Its purpose is to implement the common properties and functionality used in all types of nodes that inherit from it, such as the position, rotation, and scale of a objects on the screen.  
+
+In case it is not already obvious, `Scene` and `Sprite` are both types of nodes, inheriting the same functionality from `Node`, and both adding their own unique functionality on top depending on their specific requirements and features. The concept of inheritance is outside the scope of this guide, and something related to object-oriented programming languages such as C++, so if you're not sure how this works, and would like to know more, then a quick internet search for "C++ inheritance" may help point you in the right direction.  
 
 ## Scene
 
