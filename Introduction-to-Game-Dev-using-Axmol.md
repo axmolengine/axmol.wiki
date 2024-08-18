@@ -10,7 +10,7 @@ No matter what your reasons are, it helps to keep a few things in mind:
 
 * Avoid overwhelming yourself trying to do everything at once.  Have a big idea? Great! Now split it into smaller, more manageable, pieces. Not sure how? That's fine, hopefully by the end of this guide you will have a better idea on how to do this.
 
-* Avoid focusing too much on doing things the "best way"; there are a multitude of ways to get things done, some better than others, but they don't matter, at last not at the start.  Just a tip: get things working in any way you can, and then when you're finally playing your game, and satisfied that it looks and plays as you want it to, then you can go back and improve the bits and pieces if you absolutely need to. 
+* Avoid focusing too much on doing things the "best way"; there are a multitude of ways to get things done, some better than others, but they don't matter, at least not at the start.  Just a tip: get things working in any way you can, and then when you're finally playing your game, and satisfied that it looks and plays as you want it to, then you can go back and improve the bits and pieces if you absolutely need to. 
 
 ## What makes up a game?
 
