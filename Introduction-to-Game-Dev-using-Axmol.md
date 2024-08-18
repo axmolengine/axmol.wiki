@@ -4,7 +4,7 @@
 
 Perhaps you are here because you have a great idea for a game, or you're interested in learning something about game development, or some other reason that is equally as important.
 
-No matter what your reasons are, keep a few things in mind:
+No matter what your reasons are, it helps to keep a few things in mind:
 
 * Have a somewhat clear goal of what it is you want to achieve; jumping in without having a destination in mind will work against you, bringing much frustration and wasted time with it.
 
