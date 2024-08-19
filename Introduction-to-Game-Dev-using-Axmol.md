@@ -37,7 +37,7 @@ There may be many reasons to choose one game engine over another, but since you 
 
 ## What is the Axmol game engine?
 
-From the description on the front page of the repository, which you may have already come across: "Axmol Engine is an open-source, C++ multi-platform engine designed for mobile devices, desktop, and Xbox, well-suited for 2D game development. It was launched in November 2019 as a fork of Cocos2d-x v4.0."
+From the description on the front page of the repository, which you may have already come across: _"Axmol Engine is an open-source, C++ multi-platform engine designed for mobile devices, desktop, and Xbox, well-suited for 2D game development. It was launched in November 2019 as a fork of Cocos2d-x v4.0."_
 
 Let's focus on the first sentence of that description, and what it means for you:
 
