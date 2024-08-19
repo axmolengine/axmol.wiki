@@ -25,7 +25,7 @@ No matter what your reasons are, it helps to keep a few things in mind:
 
 * Avoid overwhelming yourself trying to do everything at once.  Have a big idea? Great! Now split it into smaller, more manageable, pieces. Not sure how? That's fine, hopefully by the end of this guide you will have a better idea on how to do this.
 
-* Avoid focusing too much on doing things the "best way"; there are a multitude of ways to get things done, some better than others, but they don't matter, at least not at the start.  Just a tip: get things working in any way you can, and then when you're finally playing your game, and satisfied that it looks and plays as you want it to, then you can go back and improve the bits and pieces if you absolutely need to. 
+* Avoid focusing too much on doing things the "best way"; there are a multitude of ways to get things done, some better than others, but they don't matter, at least not at the start.  _Just a tip: get things working in any way you can, and then when you're finally playing your game, and satisfied that it looks and plays as you want it to, then you can go back and improve the bits and pieces if you absolutely need to._
 
 ## What makes up a game?
 
@@ -121,7 +121,7 @@ In case it is not already obvious, `Scene` and `Sprite` are both types of nodes,
 
 As mentioned earlier, the scene is like a stage where everything takes place.  Something important to keep in mind is that there can only be one scene active at any time. 
 
-The basic scene in Axmol is named `Scene`.  On its own it isn't really useful, since it simply exists to provide the base functionality of a scene.  To make use of it, we would need to create our own type of scene, and inherit the functionality from the existing `Scene` type.  When you create a new project, it automatically has an example of this, named `MainScene`, which is a sub-class of `Scene`.  The `MainScene` expands on `Scene` by building up the objects that belong in that scene (such as the sprites and menu items).
+The basic scene in Axmol is named `Scene`.  On its own it isn't really useful, since it simply exists to provide the base functionality of a scene.  To make use of it, we would need to create our own type of scene, and inherit the functionality from the existing `Scene` type.  You can see an example of this when a new project is created in Axmol, where a default scene is created for you, named `MainScene`.  `MainScene` is a sub-class of `Scene`, and simply expands on `Scene` by building up the objects that belong in that scene (such as the sprites and menu items).
 
 When node objects are created, we can add them to the scene, and the scene then manages those nodes.  This forms a sort of tree of nodes, often referred to as a "2D Scene Graph", with the root being the scene, and the branches and leaves being the child nodes in that scene. Generally, any node can have its own children, so for example, a sprite can have many child sprites of its own.  This is important to know, because it allows certain features and functionality that you are more than likely to make use of in your game.  We will expand on what that functionality is a bit later.
 
@@ -145,6 +145,18 @@ Note that if more than one sprite is at the same Z value, then display order is 
 The coordinate system in a scene is based on `x,y` of `0,0`, being in the bottom left corner of the view, so maximum x and y coordinates would be at the top right corner of the view.
 
 When displaying objects, the position is *always* relative to the parent of that object.  If sprites are added as children of a scene, then their position is relative to that scene.
+
+## Scene Graph
+
+The scene graph mentioned earlier can be thought of as a tree of nodes, starting at the root node, which would be a `Scene` object. Refer to the diagram below on what a possible scene graph may look like:
+
+![Sorted_binary_tree_inorder svg](https://github.com/user-attachments/assets/b082d033-73d1-44c9-8f95-56dc23fcbd57)
+
+In the scene graph image above, the root node would be **F** (our scene).  Root node **F** has 2 child objects, being **B** and **G**, and those nodes also have their children as well.  **B** has children **A** and **D**, while **G** has a single child *I*, and so on and so forth.  
+
+Now, to render these nodes in the correct order, the renderer would need to first sort these nodes by their local Z order values, and then use a form of [tree traversal](https://en.wikipedia.org/wiki/Tree_traversal).  The specific technique used in Axmol for this purpose is [in-order](https://en.wikipedia.org/wiki/Tree_traversal#In-order,_LNR) traversal.
+
+In-order traversal processes the nodes from the left-hand side of the tree, then the root node, then the right hand side of the tree.  So, if we think about the previous example above where we add child nodes to a scene, the nodes with the lowest value will be on the left side, and the child nodes with the highest values will be on the right side.
 
 ## Sprites
 
