@@ -158,6 +158,12 @@ Now, to render these nodes in the correct order, the renderer would need to firs
 
 In-order traversal processes the nodes from the left-hand side of the tree, then the root node, then the right hand side of the tree.  So, if we think about the previous example above where we add child nodes to a scene, the nodes with the lowest value will be on the left side, and the child nodes with the highest values will be on the right side.
 
+How does the in-order traversal impact what you see on the screen? Well, this can be easily understood if you grab a piece of paper, and cut it into 9 pieces of random sizes (this is important!), to represent nodes **A, B, C, D, E, F, G, I, H**. Don't forget to write down one of those letters on each of the 9 pieces of paper. 
+
+Now, traverse the tree (also known as **walking the tree**) in the diagram above, and stack the pieces of paper based on the **in-order** traversal, which would be **A, B, D, C, E, F, G, I, H**. So, the piece of paper with **A** would be at the bottom of the pile, while the **H** piece would be at the top of the pile.  
+
+If you cut the pieces of paper into random sizes, then imagine that they represent different sizes of sprites on your screen (note, yes root node **F** is a scene, but for the sake of this example, assume it is a sprite).  If you pick up that pile of paper (don't drop it!), and place it directly on your monitor screen, then that would represent how you would see the sprites, which would be **H** first, and if **I** is large enough, then you would see some of it to, etc. etc., all the way back to the last sprite, **A**.
+
 ## Sprites
 
 The ubiquitous objects that are the core of every game.  As we touched on earlier, a Sprite is a game object that allows you to display an image, but as you may have guessed, that isn't all we can do with it.  What it also allows you to do is to adjust certain properties of that object, such as the position, rotation, scale, color tint, etc... You can also have that sprite animate, in the simplest form by simply providing the sprite with a sequence of images (frames) that it loops through.
