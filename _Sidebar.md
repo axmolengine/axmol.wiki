@@ -15,14 +15,14 @@
 * [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information) 
 * [New MediaPlayer](https://github.com/axmolengine/axmol/wiki/Media-Player) 
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
+* [Features in progress](https://github.com/axmolengine/axmol/wiki/Features-in-progress)   
 
-### BASIC
+### BASIC TUTORIALS
 * [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol)
 
-### ADVANCED  
+### ADVANCED TUTORIALS  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 * [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)
-* [Features in progress](https://github.com/axmolengine/axmol/wiki/Features-in-progress)
 
 ### ABOUT  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
