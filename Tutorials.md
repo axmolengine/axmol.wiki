@@ -6,15 +6,12 @@ If you're a true beginner, please check the following link first!
 * [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol) _(work in progress)_
 
 
-Web tutorials:
+External tutorials:
 - [Code & Web Axmol Tutorials](https://www.codeandweb.com/texturepacker/tutorials/axmol)
-    - [How to use 2d dynamic light effects in Axmol Engine](https://www.codeandweb.com/spriteilluminator/tutorials/how-to-use-light-effects-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-dynamic-lighting-example)
     - [How to create a physics enabled game with Axmol Engine](https://www.codeandweb.com/physicseditor/tutorials/how-to-create-a-physics-enabled-game-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-game-engine-physics-tutorial)
-    - [Tutorial: Using sprite sheet animations in Axmol Engine](https://www.codeandweb.com/texturepacker/tutorials/animations-and-spritesheets-in-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-sprite-sheet-tutorial)
-    - Check the website for more tutorials!
+    - [Tutorial: Using sprite sheet animations in Axmol Engine](https://www.codeandweb.com/texturepacker/tutorials/animations-and-spritesheets-in-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-sprite-sheet-tutorial)   
+    - [How to use 2d dynamic light effects in Axmol Engine](https://www.codeandweb.com/spriteilluminator/tutorials/how-to-use-light-effects-with-axmol-engine) / [GitHub Repo](https://github.com/CodeAndWeb/axmol-dynamic-lighting-example)     
 - [Anivale Games - How to port Cocos2d-x game to Axmol game engine](https://anivalegames.com/2023/03/04/how-to-port-cocos2d-x-game-to-axmol-game-engine/) 
-
-Video tutorials:
 - [Real Gear Inc. - Axmol Engine Android Studio Setup (YouTube)](https://www.youtube.com/watch?v=cr_lJovFaDI) 
 
 ## Advanced tutorials
