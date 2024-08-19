@@ -16,6 +16,9 @@
 * [New MediaPlayer](https://github.com/axmolengine/axmol/wiki/Media-Player) 
 * [Sprite Sheet Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
 
+### BASIC
+* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol)
+
 ### ADVANCED  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 * [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)
