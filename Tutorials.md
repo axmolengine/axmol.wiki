@@ -39,6 +39,7 @@ Having a lot of Cocos2d-x tutorials around the internet may be of a great help, 
 - [Cocos2d-x Docs in GitHub](https://github.com/cocos2d/cocos2d-x-docs/tree/master/en)
 - [GameFromScratch Cocos2d-x Tutorial](https://gamefromscratch.com/cocos2d-x-c-game-programming-tutorial-series/)
 - [Kodeco - Cocos2d-x tutorial for beginners](https://www.kodeco.com/1848-cocos2d-x-tutorial-for-beginners)
+- [Sonar Systems - Cocos2d-x v3 Tutorial Series](https://www.youtube.com/playlist?list=PLRtjMdoYXLf4od_bOKN3WjAPr7snPXzoe)
 
 # C++ tutorials
 - [Learn C++](https://www.learncpp.com)
