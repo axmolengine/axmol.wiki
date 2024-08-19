@@ -63,9 +63,9 @@ We will be focusing on 2D game development, so with that in mind, what are the m
 
 * **Sprite**: This is an object that you will be making the most use of in your game.  The sprite is used to display something on the screen. It can be a static image, or it can be a series of images (frames) in sequential order, which we can refer to as an animation; there are other ways to animate graphics, but that's a topic for later.  Going back to our "stage", think of object on the stage, be it a prop or an actor, being represented by their own sprite, which you can animate and move around in the scene (ie. an actor jumping and down, all while waving their arms around!).
 
-* **Sound**: Let's say you want to hear the actors on your stage, so how do we achieve that? Well, play an audio track! Yes, it's that simple.  Of course, it is up to you to decide when to play the sound, but it really is that simple.  If you need to play music, then, guess what, play that music! It's all the same, whether it is a short sound effect, or a long music track, it is all handled the same way.  We will cover the "how-to" in more detail later.
+* **Sound**: Let's say you want to hear the actors on your stage, so how do we achieve that? Well, play an audio track! Yes, it's that simple.  Of course, it is up to you to decide when to play the sound, but it really is that simple.  If you need to play music, then, guess what, play that music! Just imagine the amazing atmosphere you can create by having the right mix of music and sounds effects playing at the same time! We will cover the "how-to" in more detail later.  
 
-* **Physics**: It wouldn't be much fun if the actors on your stage would try walk around, only to fall through the floor! No, we can't have that (unless it's a feature in your game!). So, what can we do about it? Quick answer: Physics! (well, kind of).  You don't need knowledge of physics, but we do need a way to utilize it for our purposes, such as in detecting when objects (such as sprites) collide, and have those objects react to that accordingly.  Luckily, some very smart people out there who know a thing or two about physics have done the work for us, creating libraries of code that we can easily integrate into our projects, giving us all the wonderful functionality we need.
+* **Physics**: It wouldn't be much fun if the actors on your stage would try walk around, only to fall through the floor! No, we can't have that (unless it's a feature in your game!). So, what can we do about it? Quick answer: Physics! (well, kind of).  You don't need knowledge of physics, but we do need a way to utilize it for our purposes, such as in detecting when objects (such as sprites) collide, and have those objects react to that accordingly.  Luckily, some very smart people out there who know a thing or two about physics have done the work for us, and all of that is available in Axmol, giving us all the wonderful functionality we need.
 
 * **Input**: Your game would need some way to be controlled by the player.  This can be from a keyboard, mouse, gaming controller etc...  This is perhaps the easiest part of the process, since a game engine would provide you with the functionality you need to receive this input, and carry out an action accordingly.  There really isn't much to it!
 
@@ -131,7 +131,7 @@ For a 2D game, the order in which we add objects to the scene matters, since it 
 
 Examples:
 ```
-// The following adds a previously created sprite displaying a background image, named backgroundSprite, at local z layer -10
+// The following adds a previously created sprite displaying a background image, named backgroundSprite, at local z order of -10
 scene->addChild(backgroundSprite, -10);
 
 // The following does not explicitly set a local Z order for the sprite, then by default it will be 0. 
