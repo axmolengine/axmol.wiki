@@ -152,7 +152,7 @@ The scene graph mentioned earlier can be thought of as a tree of nodes, starting
 
 ![Sorted_binary_tree_inorder svg](https://github.com/user-attachments/assets/b082d033-73d1-44c9-8f95-56dc23fcbd57)
 
-In the scene graph image above, the root node would be **F** (our scene).  Root node **F** has 2 child objects, being **B** and **G**, and those nodes also have their children as well.  **B** has children **A** and **D**, while **G** has a single child *I*, and so on and so forth.  
+In the scene graph image above, the root node would be **F** (our scene).  Root node **F** has 2 child objects, being **B** and **G**, and those nodes also have their children as well.  **B** has children **A** and **D**, while **G** has a single child **I**, and so on and so forth.  
 
 Now, to render these nodes in the correct order, the renderer would need to first sort these nodes by their local Z order values, and then use a form of [tree traversal](https://en.wikipedia.org/wiki/Tree_traversal).  The specific technique used in Axmol for this purpose is [in-order](https://en.wikipedia.org/wiki/Tree_traversal#In-order,_LNR) traversal.
 
