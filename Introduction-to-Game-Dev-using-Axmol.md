@@ -162,7 +162,7 @@ How does the in-order traversal impact what you see on the screen? Well, this ca
 
 Now, traverse the tree (also known as **walking the tree**) in the diagram above, and stack the pieces of paper based on the **in-order** traversal, which would be **A, B, D, C, E, F, G, I, H**. So, the piece of paper with **A** would be at the bottom of the pile, while the **H** piece would be at the top of the pile.  
 
-If you cut the pieces of paper into random sizes, then imagine that they represent different sizes of sprites on your screen (note, yes root node **F** is a scene, but for the sake of this example, assume it is a sprite).  If you pick up that pile of paper (don't drop it!), and place it directly on your monitor screen, then that would represent how you would see the sprites, which would be **H** first, and if **I** is large enough, then you would see some of it to, etc. etc., all the way back to the last sprite, **A**.
+If you cut the pieces of paper into random sizes, then imagine that they represent different sizes of sprites on your screen (note, yes root node **F** is a scene, but for the sake of this example, assume it is a sprite).  If you pick up that pile of paper (don't drop it!), and place it directly on your monitor screen, then that would represent how you would see the sprites, which would be **H** first, and if sprite **I** is large enough, then you would see some of it too, then some of **G**, then **F** etc. etc., all the way back to the last sprite, **A**.
 
 ## Sprites
 
