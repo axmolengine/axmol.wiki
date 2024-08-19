@@ -2,9 +2,9 @@
 
 [**Introduction: So, you want to make a game?**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#so-you-want-to-make-a-game)   
 > [What makes up a game](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#what-makes-up-a-game)   
-> [What is the Axmol game engine?](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/_edit#what-is-the-axmol-game-engine)   
+> [What is the Axmol game engine?](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#what-is-the-axmol-game-engine)   
 > [The basics](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#the-basics)   
-> [How Axmol helps you](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/_edit#how-axmol-helps-you)  
+> [How Axmol helps you](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#how-axmol-helps-you)  
 > >  [Getting started](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#getting-started)   
      
 [**Building blocks: Details, details, details**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#details-details-details) 
