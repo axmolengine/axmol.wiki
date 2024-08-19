@@ -2,8 +2,9 @@
 
 ## Basic tutorials
 
-If you're a true beginner with Cocos-Axmol, please check the following link first! Almost everything you learn will be relevant for Axmol Engine too:  
-- [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/)
+If you're a true beginner, please check the following link first! 
+* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol) (work in progress)
+
 
 Web tutorials:
 - [Code & Web Axmol Tutorials](https://www.codeandweb.com/texturepacker/tutorials/axmol)
@@ -37,6 +38,7 @@ Run it, see how things work, and then read the code to figure out how things are
 
 Having a lot of Cocos2d-x tutorials around the internet may be of a great help, but also can bring confusion. Please be aware there is a lot of deprecations for older Cocos2d-x versions. Only v3 and v4 may be relevant for Axmol Engine. For extra help about deprecated methods, please check [Migration Guide - Renamed Types](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
 
+- [Cocos2d-x Programmers Guide](https://docs.cocos2d-x.org/cocos2d-x/v4/en/)
 - [Cocos2d-x Docs in GitHub](https://github.com/cocos2d/cocos2d-x-docs/tree/master/en)
 - [GameFromScratch Cocos2d-x Tutorial](https://gamefromscratch.com/cocos2d-x-c-game-programming-tutorial-series/)
 - [Kodeco - Cocos2d-x tutorial for beginners](https://www.kodeco.com/1848-cocos2d-x-tutorial-for-beginners)
