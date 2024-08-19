@@ -18,7 +18,7 @@
 * [Features in progress](https://github.com/axmolengine/axmol/wiki/Features-in-progress)   
 
 ### BASIC TUTORIALS
-* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol)
+* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol) (WIP)
 
 ### ADVANCED TUTORIALS  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
