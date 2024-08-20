@@ -9,8 +9,8 @@
      
 [**Building blocks: Details, details, details**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#details-details-details) 
 > [Node](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#node)     
-> [Scene](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#scene)
-> [Scene Graph](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#scene-graph)    
+> [Scene](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#scene)     
+> [Scene Graph](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#scene-graph)        
 > [Sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#sprites)
 > > [Creating a sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#creating-a-sprite)
 
