@@ -133,7 +133,9 @@ Lastly, one of the most important files is the `{project}/CMakeLists.txt` file. 
 
 ![image](https://github.com/user-attachments/assets/912148a0-815f-4bfa-b053-e540a2e87d70)
 
-Axmol utilizes [CMake](https://en.wikipedia.org/wiki/CMake) to generate the project files for each supported development environment, such as for Microsoft Visual Studio, Apple Xcode, Android Studio etc. etc... The `CMakeLists.txt` file is at the heart of that, as it contains all the configuration settings that CMake will use in order to correctly generate the project build files. If your knowledge of CMake is limited, then do spend some time learning it as you work on your project, because it is important to know.  You don't need to know everything about it, but enough to be comfortable in setting up your project up based on your requirements.
+Axmol utilizes [CMake](https://en.wikipedia.org/wiki/CMake) to generate the project files for each supported development environment, such as for Microsoft Visual Studio, Apple Xcode, Android Studio etc. etc... The `CMakeLists.txt` file is at the heart of that, as it contains all the configuration settings that CMake will use in order to correctly generate the project build files. 
+
+If your knowledge of CMake is limited, then do spend some time learning it as you work on your project, because it is important to know.  You don't need to know everything about it, but enough to be comfortable in setting up your project based on your requirements.
 
 # Details, Details, Details
 
