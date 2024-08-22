@@ -82,7 +82,9 @@ There are several ways to install Axmol, with the most up-to-date information be
 
 This guide assumes your development environment is Windows, using Visual Studio 2022 and C++ as our chosen development language.  If you are using MacOS, then simply swap out any platform specific console commands for the MacOS equivalents.
 
-Once Axmol is installed, let's create a new project by running the following command in a Powershell window:
+Once Axmol is installed and setup correctly, we should now be able to create a new project using the `axmol` command available to us.  The project will be created based on a default template, which exists in the `{axmol}/templates/` path, in case you are curious and want to check it out. Avoid modifying anything in the template folder, or in fact any other folder within the axmol engine path (unless you know exactly what you're doing).  Any modifications you want to make to the project files should be done to your own generated project, and not to the default template.
+
+To create a new project, run the following command in a Powershell window:
 
 `axmol new -p org.axmol.mygame -d . -l cpp mygame`
 
@@ -105,6 +107,27 @@ So, open up the generated "mygame.sln" solution in Visual Studio.
 Before we do anything else, let us test this new project to make sure it builds and runs successfully in Visual Studio.  This is usually done via the F5 shortcut (unless you have remapped the command to a different key).  If everything builds successfully, then you should end up with the following window:
 
 ![image](https://github.com/user-attachments/assets/ec012caa-5ef1-4e18-afea-7c80f04612b0)
+
+### Project folder structure
+
+The default folders created when a new project is created via the `axmol new` command will look something like this:
+![image](https://github.com/user-attachments/assets/07c3a3b2-6892-4a5e-a147-6cd4dd8030fb)
+
+The default location of all source code is the `{project}/Source` folder, where you will find the initial generated source files:
+![image](https://github.com/user-attachments/assets/9078766b-ecce-4b93-86fd-751608bd85c1)
+
+How you structure your source code is up to you, but if you're just starting out, then keep all source code in this folder (or in sub-folders of `Source`).  _Note, while sub-folders of `Source/` can be any name you want, there is one name you should not use unless you have a specific purpose to use it, and that is `shaders`.  The `Source/shaders/` folder is reserved for custom shaders that you may want to add to your game, and if you do not know what shaders are just yet, then that is OK, it is not something you need to know in order to start developing a game._
+
+The default location for all assets (graphics, sounds, fonts etc.) that your project uses should be placed in the `{project}/Content/` folder.  For a new project, this is what it looks like:
+![image](https://github.com/user-attachments/assets/f14feb4b-c03b-406b-9191-03cfa1d37dbf)
+
+There are platform specific folders that are in the project, which are there for the purpose of supporting specific target platforms, such as iOS, Android, Windows etc. etc... These folders contain code and resources that you may need to modify for the specific needs of your project, but avoid deleting these folders (unless you know what you're doing!):
+![image](https://github.com/user-attachments/assets/4be049fc-5d78-434c-92ba-06f837b9760d)
+
+Lastly, one of the most important files is the `{project}/CMakeLists.txt` file.  Any configuration changes related to your project would be added to this file:
+![image](https://github.com/user-attachments/assets/912148a0-815f-4bfa-b053-e540a2e87d70)
+
+Axmol utilizes [CMake](https://en.wikipedia.org/wiki/CMake) to generate the project files for each supported development environment, such as for Microsoft Visual Studio, Apple Xcode, Android Studio etc. etc... The `CMakeLists.txt` file is at the heart of that, as it contains all the configuration settings that CMake will use in order to correctly generate the project build files. If your knowledge of CMake is limited, then do spend some time learning it as you work on your project, because it is important to know.  You don't need to know everything about it, but enough to be comfortable in setting up your project up based on your requirements.
 
 # Details, Details, Details
 
