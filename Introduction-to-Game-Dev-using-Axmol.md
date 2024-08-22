@@ -5,8 +5,9 @@
 > [What is the Axmol game engine?](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#what-is-the-axmol-game-engine)   
 > [The basics](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#the-basics)   
 > [How Axmol helps you](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#how-axmol-helps-you)  
-> >  [Getting started](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#getting-started)   
-     
+> > [Getting started](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#getting-started)   
+> > [Project folder structure](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/_edit#project-folder-structure)
+
 [**Building blocks: Details, details, details**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#details-details-details) 
 > [Node](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#node)     
 > [Scene](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#scene)     
@@ -111,20 +112,25 @@ Before we do anything else, let us test this new project to make sure it builds 
 ### Project folder structure
 
 The default folders created when a new project is created via the `axmol new` command will look something like this:
+
 ![image](https://github.com/user-attachments/assets/07c3a3b2-6892-4a5e-a147-6cd4dd8030fb)
 
 The default location of all source code is the `{project}/Source` folder, where you will find the initial generated source files:
+
 ![image](https://github.com/user-attachments/assets/9078766b-ecce-4b93-86fd-751608bd85c1)
 
 How you structure your source code is up to you, but if you're just starting out, then keep all source code in this folder (or in sub-folders of `Source`).  _Note, while sub-folders of `Source/` can be any name you want, there is one name you should not use unless you have a specific purpose to use it, and that is `shaders`.  The `Source/shaders/` folder is reserved for custom shaders that you may want to add to your game, and if you do not know what shaders are just yet, then that is OK, it is not something you need to know in order to start developing a game._
 
 The default location for all assets (graphics, sounds, fonts etc.) that your project uses should be placed in the `{project}/Content/` folder.  For a new project, this is what it looks like:
+
 ![image](https://github.com/user-attachments/assets/f14feb4b-c03b-406b-9191-03cfa1d37dbf)
 
 There are platform specific folders that are in the project, which are there for the purpose of supporting specific target platforms, such as iOS, Android, Windows etc. etc... These folders contain code and resources that you may need to modify for the specific needs of your project, but avoid deleting these folders (unless you know what you're doing!):
+
 ![image](https://github.com/user-attachments/assets/4be049fc-5d78-434c-92ba-06f837b9760d)
 
 Lastly, one of the most important files is the `{project}/CMakeLists.txt` file.  Any configuration changes related to your project would be added to this file:
+
 ![image](https://github.com/user-attachments/assets/912148a0-815f-4bfa-b053-e540a2e87d70)
 
 Axmol utilizes [CMake](https://en.wikipedia.org/wiki/CMake) to generate the project files for each supported development environment, such as for Microsoft Visual Studio, Apple Xcode, Android Studio etc. etc... The `CMakeLists.txt` file is at the heart of that, as it contains all the configuration settings that CMake will use in order to correctly generate the project build files. If your knowledge of CMake is limited, then do spend some time learning it as you work on your project, because it is important to know.  You don't need to know everything about it, but enough to be comfortable in setting up your project up based on your requirements.
