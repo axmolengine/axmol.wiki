@@ -6,7 +6,7 @@
 > [The basics](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#the-basics)   
 > [How Axmol helps you](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#how-axmol-helps-you)  
 > > [Getting started](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#getting-started)   
-> > [Project folder structure](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/_edit#project-folder-structure)
+> > [Project folder structure](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#project-folder-structure)
 
 [**Building blocks: Details, details, details**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#details-details-details) 
 > [Node](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#node)     
