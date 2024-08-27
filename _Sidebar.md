@@ -14,7 +14,7 @@
 * [Extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
 * [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information) 
 * [New MediaPlayer](https://github.com/axmolengine/axmol/wiki/Media-Player) 
-* [Sprite Sheets](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
+* [Sprite Sheets (Texture Atlas)](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Formats)  
 * [Features in progress](https://github.com/axmolengine/axmol/wiki/Features-in-progress)   
 
 ### BASIC TUTORIALS
