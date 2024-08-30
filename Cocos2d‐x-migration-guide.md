@@ -1,6 +1,6 @@
 # Migration guide
 
-Migrating from Cocos2d-x to Axmol Engine is straightforward. You will need to change the namespace form `USING_NS_CC` to `USING_NS_AX`, and check the [Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide/_edit#renamed-types) in this same page in order to solve the errors that may appear.
+Migrating from Cocos2d-x to Axmol Engine is straightforward. You will need to change the namespace form `USING_NS_CC` to `USING_NS_AX`, substitute any appearances of `cocos2d::` for `ax::`, and check the [Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide/_edit#renamed-types) in this same page in order to solve the errors that may appear.
 
 For converting Cocos2d-x v4.0 projects to Axmol Engine, it may be convenient to use the `axmol-migrate` tool to alleviate some workload. Please be aware this is only for convenience, not mandatory, and also older versions of Cocos2d-x (v3.x and older) may not work at all. 
 
