@@ -224,7 +224,7 @@ Sprites may also be created from a small slice of a larger image, which we refer
 
 ### Modifying sprites
 
-Of course, once you place a sprite on the screen, you might want to resize it, rotate it, or adjust its transparency. It doesn't matter if you modify the sprite before or after adding it to the scene.
+Of course, once you place a sprite on the screen, you might want to scale it, rotate it, or adjust its transparency. It doesn't matter if you modify the sprite before or after adding it to the scene.
 
 ```
 sprite->setScale(0.5);    // scales the sprite to half the size
