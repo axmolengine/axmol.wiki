@@ -13,7 +13,9 @@
 > [Scene](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#scene)     
 > [Scene Graph](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#scene-graph)        
 > [Sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#sprites)
-> > [Creating a sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#creating-a-sprite)
+> > [Creating a sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#creating-a-sprite)   
+> > [Sprite sheets](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#sprite-sheets)    
+> > [Modifying sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#modifying-sprites)
 
 *NOTE: This is a work in progress*
 
@@ -216,6 +218,19 @@ scene->addChild(sprite);
 sprite->setPosition(100, 100); // add the sprite at x,y coordinate of 100, 100
 ```
 
-Sprites may also be created from a small slice of a larger image, which we refer to as a sprite sheet or texture atlas.  This larger image contains many individual images on it, and there are several benefits to using this method of creating sprites.  Without getting into too much detail, some of the benefits include improved performance by reducing the work required to draw graphics on the screen, as well as saving memory.  If you are interested in learning more about this topic, then there are many sources of information, such as [this]( https://en.wikipedia.org/wiki/Texture_atlas ) Wikipedia entry.
+### Sprite sheets
+
+Sprites may also be created from a small slice of a larger image, which we refer to as a [sprite sheet or texture atlas](https://en.wikipedia.org/wiki/Texture_atlas).  This larger image contains many individual images on it, and there are several benefits to using this method of creating sprites.  Without getting into too much detail, some of the benefits include improved performance by reducing the work required to draw graphics on the screen, as well as saving memory.  If you are interested in learning more about this topic, please check [this wiki entry]( https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Tools-and-Formats).
+
+### Modifying sprites
+
+Of course, once you place a sprite on the screen, you might want to resize it, rotate it, or adjust its transparency. It doesn't matter if you modify the sprite before or after adding it to the scene.
+
+```
+sprite->setScale(0.5);    // scales the sprite to half the size
+sprite->setOpacity(128);  // set the opacity of the sprite, 0 is transparent, 255 is opaque
+sprite->setRotation(90);  // rotates the sprite 90 degrees
+```
+A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
 
 **To-be-continued**
