@@ -22,7 +22,7 @@
 > > [Easings](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#easings)   
    
 > [UI Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#ui-nodes)        
-> > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/_edit#label)        
+> > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)        
 
 *NOTE: This is a work in progress*
 
