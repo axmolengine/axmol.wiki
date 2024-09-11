@@ -224,7 +224,6 @@ auto sprite = Sprite::create("image.png");
 scene->addChild(sprite);
 sprite->setPosition(Vec2(100, 100)); // add the sprite at x,y coordinate of 100, 100
 ```
-
 ### Sprite sheets
 
 Sprites may also be created from a small slice of a larger image, which we refer to as a [sprite sheet or texture atlas](https://en.wikipedia.org/wiki/Texture_atlas).  This larger image contains many individual images on it, and there are several benefits to using this method of creating sprites.  Without getting into too much detail, some of the benefits include improved performance by reducing the work required to draw graphics on the screen, as well as saving memory.  If you are interested in learning more about this topic, please check [this wiki entry]( https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Tools-and-Formats).
@@ -263,11 +262,11 @@ A full list can be found in the [API documentation](https://axmol.dev/manual/lat
 
 ### Grouping actions
 
-`Spawn`, `Sequence` and `Repeat`, `RepeatForever`.
+`Spawn`, `Sequence` and `Repeat`, `RepeatForever`. (WIP)
 
 ### Easings
 
-`EaseIn`, `EaseOut`, `EaseInOut`.
+`EaseIn`, `EaseOut`, `EaseInOut`. (WIP)
 
 ## UI Nodes
 
