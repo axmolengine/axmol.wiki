@@ -15,7 +15,14 @@
 > [Sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#sprites)
 > > [Creating a sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#creating-a-sprite)   
 > > [Sprite sheets](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#sprite-sheets)    
-> > [Modifying sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#modifying-sprites)
+> > [Modifying sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#modifying-sprites)   
+
+> [Actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions)
+> > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
+> > [Easings](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#easings)   
+   
+> [UI Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#ui-nodes)        
+> > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/_edit#label)        
 
 *NOTE: This is a work in progress*
 
@@ -215,7 +222,7 @@ We are not actually doing anything with the sprite at the moment, since we're ju
 ```
 auto sprite = Sprite::create("image.png");
 scene->addChild(sprite);
-sprite->setPosition(100, 100); // add the sprite at x,y coordinate of 100, 100
+sprite->setPosition(Vec2(100, 100)); // add the sprite at x,y coordinate of 100, 100
 ```
 
 ### Sprite sheets
@@ -224,13 +231,47 @@ Sprites may also be created from a small slice of a larger image, which we refer
 
 ### Modifying sprites
 
-Of course, once you place a sprite on the screen, you might want to scale it, rotate it, or adjust its transparency. It doesn't matter if you modify the sprite before or after adding it to the scene.
+Of course, once you place a sprite on the screen, you might want to make it bigger or smaller, give it an angle, or adjust its transparency. It doesn't matter if you modify the sprite before or after adding it to the scene.
 
 ```
 sprite->setScale(0.5);    // scales the sprite to half the size
 sprite->setOpacity(128);  // set the opacity of the sprite, 0 is transparent, 255 is opaque
 sprite->setRotation(90);  // rotates the sprite 90 degrees
+// etc
 ```
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
+
+## Actions
+
+Games needs movement to express situations, or just to add some flavor. In order to move sprites around, Axmol uses actions
+
+Let's say we want to move the sprite we created before from its original position `(100, 100)` to a new position, `(300, 300)`. This is how we do it.
+```
+auto moveSprite = MoveTo::create(1.0f, Vec2(300, 300));
+sprite->runAction(moveSprite);
+```
+After `MoveTo::create` we have two elements. The first one is the duration (in the example, 1 second), and the second is the position where the sprite will move. After executing this code, the sprite will move in straight line from its original position to the new position. Again, actions can be created before or after adding the sprite to the scene.
+
+There are lots of actions available. Here are some of them:
+```
+auto scaleSprite = ScaleTo::create(1.0f, 2.0f);  // Modifies scale (duration, final scale)
+auto fade = FadeTo::create(0.5f, 0);             // Modifies opacity (duration, final opacity)
+auto wait = DelayTime::create(1.0f);             // Adds a delay (duration) 
+// etc
+```
+A full list can be found in the [API documentation](https://axmol.dev/manual/latest/dd/d0d/group__actions.html).
+
+### Grouping actions
+
+`Spawn`, `Sequence` and `Repeat`, `RepeatForever`.
+
+### Easings
+
+`EaseIn`, `EaseOut`, `EaseInOut`.
+
+## UI Nodes
+
+### Label
+
 
 **To-be-continued**
