@@ -262,7 +262,7 @@ A full list can be found in the [API documentation](https://axmol.dev/manual/lat
 
 ### Grouping actions
 
-`Spawn`, `Sequence` and `Repeat`, `RepeatForever`. (WIP)
+`Spawn`, `Sequence` and `Repeat`, `RepeatForever`. Also `CallFunc`. (WIP)
 
 ### Easings
 
