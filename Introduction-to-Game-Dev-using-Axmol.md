@@ -15,7 +15,11 @@
 > [Sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#sprites)
 > > [Creating a sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#creating-a-sprite)   
 > > [Sprite sheets](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#sprite-sheets)    
-> > [Modifying sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#modifying-sprites)   
+> > [Modifying sprites](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#modifying-sprites)
+
+> [DrawNodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#DrawNodes)
+> > [Drawing primitives](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#DrawingPrimitives)
+> > [DrawNode V2 news](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#DrawNodeV2News)
 
 > [Actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions)
 > > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
