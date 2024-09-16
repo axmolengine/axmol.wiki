@@ -244,6 +244,13 @@ sprite->setRotation(90);  // rotates the sprite 90 degrees
 ```
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
 
+## DrawNodes
+
+### Drawing primitives
+
+### DrawNode V2
+
+
 ## Actions
 
 Games needs movement to express situations, or just to add some flavor. In order to move sprites around, Axmol uses actions
