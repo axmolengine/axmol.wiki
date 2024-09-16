@@ -245,10 +245,13 @@ sprite->setRotation(90);  // rotates the sprite 90 degrees
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
 
 ## DrawNodes
+(WIP)
 
 ### Drawing primitives
+(WIP)
 
 ### DrawNode V2
+(WIP)
 
 
 ## Actions
