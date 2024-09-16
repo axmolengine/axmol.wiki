@@ -19,7 +19,7 @@
 
 > [DrawNodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#DrawNodes)
 > > [Drawing primitives](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#drawing-primitives)    
-> > [DrawNode V2](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#drawnode-v2)
+> > [DrawNode Tricks 'n' Tips](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#drawnode-v2)
 
 > [Actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions)
 > > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
