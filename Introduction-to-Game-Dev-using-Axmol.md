@@ -245,13 +245,33 @@ sprite->setRotation(90);  // rotates the sprite 90 degrees
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
 
 ## DrawNodes
-(WIP)
+Apart from sprites, another way to draw elements on the screen is by using lines and shapes like circles, triangles, or other polygons. For this, Axmol provides **DrawNodes**. These shapes can be filled with solid colors without the need for textures. DrawNodes are often used as placeholders for debugging or as temporary game elements before adding the final sprites.
 
+Here is an example of how to draw a circle:
+```
+auto circle = DrawNode::create();
+
+circle->drawCircle(Vec2(150, 150), 50, 0, 50, false, Color4F::RED);
+// Position, radius, angle, segments, drawLineToCenter, color
+
+this->addChild(drawNode);
+
+```
 ### Drawing primitives
+
+This is a list of the primitives you can use:
+
+- `drawLine`: draws a line     
+- `drawRect`: draws a rectangle     
+- `drawCircle`: draws a circle     
+- `drawPolygon`: draws a polygon     
+
 (WIP)
 
 ### DrawNode V2
+
 (WIP)
+
 
 
 ## Actions
