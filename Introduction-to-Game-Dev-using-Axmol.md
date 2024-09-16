@@ -254,7 +254,7 @@ auto circle = DrawNode::create();
 circle->drawCircle(Vec2(150, 150), 50, 0, 50, false, Color4F::RED);
 // Position, radius, angle, segments, drawLineToCenter, color
 
-this->addChild(drawNode);
+this->addChild(circle);
 
 ```
 ### Drawing primitives
