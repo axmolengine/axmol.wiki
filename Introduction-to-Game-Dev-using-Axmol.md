@@ -268,22 +268,25 @@ This is a list of the primitives you can use:
 - `drawPolygon`: draws a polygon     
 - ...
     
-filled:
+Filled:
 - `drawSolidRect`: draws a solid rectangle
 - `drawSolidTriangle`: draws a solid triangle          
 - `drawSolidCircle`: draws a solid circle     
 - `drawSolidPolygon`: draws a solid polygon
+- ...
 
 Pathes: 
 - `drawQuadBezier`: draws a quad bezier path. 
 - `drawCubicBezier`: draws a cubic bezier path
 - `drawCardinalSpline`: draws a cardinal spline path
 - `drawCatmullRom`: draws a catmul rom path
+- ...
 
 Formes:
- - `drawPie`: draws a pie/arc
- - `drawStar`: draws a star
- - `drawSolidStar`: draws a solid star
+- `drawPie`: draws a pie/arc
+- `drawStar`: draws a star
+- `drawSolidStar`: draws a solid star
+- ...
 
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
 
