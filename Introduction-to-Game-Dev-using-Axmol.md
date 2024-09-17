@@ -262,11 +262,30 @@ this->addChild(circle);
 This is a list of the primitives you can use:
 
 - `drawLine`: draws a line     
-- `drawRect`: draws a rectangle     
+- `drawRect`: draws a rectangle
+- `drawTriangle`: draws a triangle          
 - `drawCircle`: draws a circle     
 - `drawPolygon`: draws a polygon     
+- ...
+    
+filled:
+- `drawSolidRect`: draws a solid rectangle
+- `drawSolidTriangle`: draws a solid triangle          
+- `drawSolidCircle`: draws a solid circle     
+- `drawSolidPolygon`: draws a solid polygon
 
-(WIP)
+Pathes: 
+- `drawQuadBezier`: draws a quad bezier path. 
+- `drawCubicBezier`: draws a cubic bezier path
+- `drawCardinalSpline`: draws a cardinal spline path
+- `drawCatmullRom`: draws a catmul rom path
+
+Formes:
+ - `drawPie`: draws a pie/arc
+ - `drawStar`: draws a star
+ - `drawSolidStar`: draws a solid star
+
+A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
 
 ### DrawNode Tricks 'n' Tips
 
