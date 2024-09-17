@@ -261,10 +261,11 @@ this->addChild(circle);
 
 Here a list of some primitives you can use:
 
+- `drawDot`: draws a dot
 - `drawLine`: draws a line     
-- `drawRect`: draws a rectangle
-- `drawTriangle`: draws a triangle          
+- `drawRect`: draws a rectangle   
 - `drawCircle`: draws a circle     
+- `drawTriangle`: draws a triangle     
 - `drawPolygon`: draws a polygon     
 - ...
     
