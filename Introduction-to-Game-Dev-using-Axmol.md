@@ -259,7 +259,7 @@ this->addChild(circle);
 ```
 ### Drawing primitives
 
-This is a list of the primitives you can use:
+This is a list of some primitives you can use:
 
 - `drawLine`: draws a line     
 - `drawRect`: draws a rectangle
