@@ -271,8 +271,8 @@ Here a list of some primitives you can use:
     
 Filled:
 - `drawSolidRect`: draws a solid rectangle
-- `drawSolidTriangle`: draws a solid triangle          
 - `drawSolidCircle`: draws a solid circle     
+- `drawSolidTriangle`: draws a solid triangle          
 - `drawSolidPolygon`: draws a solid polygon
 - ...
 
