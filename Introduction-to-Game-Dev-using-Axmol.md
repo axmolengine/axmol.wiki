@@ -283,7 +283,7 @@ Pathes:
 - `drawCatmullRom`: draws a catmul rom path
 - ...
 
-Formes:
+Forms:
 - `drawPie`: draws a pie/arc
 - `drawStar`: draws a star
 - `drawSolidStar`: draws a solid star
