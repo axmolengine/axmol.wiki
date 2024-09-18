@@ -276,7 +276,7 @@ Filled:
 - `drawSolidPolygon`: draws a solid polygon
 - ...
 
-Pathes: 
+Paths: 
 - `drawQuadBezier`: draws a quad bezier path. 
 - `drawCubicBezier`: draws a cubic bezier path
 - `drawCardinalSpline`: draws a cardinal spline path
