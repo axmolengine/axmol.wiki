@@ -289,7 +289,7 @@ Forms:
 - `drawSolidStar`: draws a solid star
 - ...
 
-A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
+A full list can be found in the [API documentation](https://axmol.dev/manual/latest/dc/da6/classax_1_1_draw_node.html).
 
 ### DrawNode Tricks 'n' Tips
 
