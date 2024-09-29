@@ -292,9 +292,7 @@ Forms:
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/dc/da6/classax_1_1_draw_node.html).
 
 ### DrawNode Tricks 'n' Tips
-
-(WIP)
-
+- Use `ax::Color4B()` as 'color' parameter instead of `ax::Color4F()` (see #2193): 
 
 
 ## Actions
