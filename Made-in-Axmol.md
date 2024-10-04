@@ -23,6 +23,7 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Simple Snake](https://github.com/aismann/SimpleSnake)
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
 * [Vigilante](https://github.com/aesophor/vigilante)
+* [Puzzle of Mystralia](https://frankensoft.itch.io/puzzle-of-mystralia)
 
 Videos:
 
