@@ -7,14 +7,23 @@ Recovery from an EGL context loss means reloading all image data from disk and r
 
 In Axmol, an event is dispatched, named `EVENT_RENDERER_RECREATED`, which triggers the recovery process, to reload all textures from disk.  Unfortunately, there is no simple way to recover `RenderTexture` texture data, since it does not exist on disk.  If your application makes use of `RenderTexture`, then you have a number of options available to you on how to handle this:
 
-1. Add an event listener for the `EVENT_RENDERER_RECREATED`, and on that event, re-create all `RenderTexture` textures based on the data that you would have kept track of in your app.
-2. Force your entire app to restart via the `AX_ENABLE_RESTART_APPLICATION_ON_CONTEXT_LOST` config option in `PlatformMacros.h`.  You can set this in your `CMakeLists.txt` via:
+### Option 1 (default)
+The default configuration on Android is that a texture cache is enabled to hold copies of all textures, including those generated at runtime (via `RenderTexture` etc.).
+
+This is enabled by the `AX_ENABLE_CACHE_TEXTURE_DATA` definition in `PlatformMacros.h`.  It's enabled by default (value of 1), so if this method of handling the EGL context loss works for you, then there is no need to use the other options.
+
+If for some reason your runtime textures created via `RenderTexture` are not recovered correctly, then you can handle this yourself by adding an event listener for `EVENT_RENDERER_RECREATED`, and on receiving that event, re-create all `RenderTexture` textures based on the data that you would have kept track of in your app.
+
+### Option 2
+Force your entire app to restart via the `AX_ENABLE_RESTART_APPLICATION_ON_CONTEXT_LOST` config option in `PlatformMacros.h`.  You can set this in your `CMakeLists.txt` via:
 ```
 if(ANDROID)
     add_definitions(-DAX_ENABLE_CACHE_TEXTURE_DATA=0 -DAX_ENABLE_RESTART_APPLICATION_ON_CONTEXT_LOST=1)
 endif()
 ```
-3. To avoid a full app restart, add code to restart from the first scene.  This is a little bit more involved, since your application would need to have dummy scene in the scene stack in order to use `Director::getInstance()->popToRootScene()` and then clear all references to texture data, since those references point to invalid data due to the EGL context loss.  An example of this is below:
+
+### Option 3
+To avoid a full app restart, add code to restart from the first scene.  This is a little bit more involved, since your application would need to have dummy scene in the scene stack in order to use `Director::getInstance()->popToRootScene()` and then clear all references to texture data, since those references point to invalid data due to the EGL context loss.  An example of this is below:
 
 ```
 void AppDelegate::applicationDidFinishLoading()
