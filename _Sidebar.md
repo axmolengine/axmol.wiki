@@ -23,6 +23,7 @@
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 * [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)
 * [Android: Handling EGL context loss](https://github.com/axmolengine/axmol/wiki/Options-for-handling-EGL-Context-loss-on-Android)
+* [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)
 
 ### ABOUT  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
