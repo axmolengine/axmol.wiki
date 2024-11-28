@@ -28,7 +28,7 @@
 > > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)   
 > > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)  
 
-[**User input**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#managing-user-input)      
+[**Managing user input**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#managing-user-input)      
 
 *NOTE: This is a work in progress*
 
