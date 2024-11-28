@@ -34,7 +34,7 @@ void main()
 ```
 
 Example fragment shader:
-```
+```glsl
 #version 310 es
 precision highp float;
 precision highp int;
@@ -57,7 +57,7 @@ void main()
 ### Examples of macro usage:
 
 Vertex shader:
-```
+```glsl
 layout(location = POSITION) in vec4 a_position;
 layout(location = TEXCOORD0) in vec2 a_texCoord;
 
@@ -74,7 +74,7 @@ void main()
 }
 ```
 Fragment shader:
-```
+```glsl
 #version 310 es
 precision highp float;
 precision highp int;
