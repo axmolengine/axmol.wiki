@@ -25,7 +25,8 @@
 > > [Easings](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#easings)   
    
 > [UI Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#ui-nodes)        
-> > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)        
+> > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)   
+> > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)       
 
 *NOTE: This is a work in progress*
 
@@ -330,15 +331,60 @@ auto myCustomAction = CallFunc::create([=]() {
    // Write your code here
 });
 ```
-If you encounter issues using it, keep in mind that it relies on a lambda expression, which can be challenging for beginners to understand. Please refer to this [link](https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/) to learn more.
+If you encounter issues using it, keep in mind that it relies on a lambda expression, which can be challenging for beginners to understand. Please refer to [this link](https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/) to learn more.
 
 ### Easings
 
-`EaseIn`, `EaseOut`, `EaseInOut`. (WIP)
+Sometimes, we need more control over how an action's movement is executed. For example, we might want it to start slowly and accelerate toward the endpoint, start fast and decelerate as it reaches the endpoint, or start slow, accelerate, and then decelerate as it approaches the endpoint. These types of functions, which control the speed of animations, are called **Easings**.
+
+Axmol provides `EaseIn`, `EaseOut`, and `EaseInOut` for the examples mentioned above. They act as actions that modify existing actions, similar to grouping or repeating actions. Here is an example of `EaseInOut` modifying the action `moveSprite` we created before:
+```
+auto moveSprite = MoveTo::create(1.0f, Vec2(300, 300)); 
+
+auto easeMoveSprite = EaseInOut::create(moveSprite, 3.0f);
+
+mySprite->runAction(easeMoveSprite);
+```
+The sprite will start accelerating, then it will move quickly toward its destination and finally decelerate gradually, arriving at the endpoint slowly. This will result in a less jarring, more natural animation.
 
 ## UI Nodes
 
 ### Label
 
+The **Label** node is part of the UI nodes. As its name suggests, it is used to display text on the screen. The process of creating and working with it is similar to that of a Sprite node, with the key difference being that you can specify how to create the label. For example, let's create a label using a `.ttf` font:
+```
+Label* myLabel = Label::createWithTTF("My text", "myFont.ttf", 20); // Text, font, font size in pixels
+
+myLabel->setPosition(Vec2(100, 100);
+
+scene->addChild(myLabel);
+```
+It's also possible to create labels with the system font using `Label::createWithSystemFont`, or use bitmap fonts using `Label::createWithBMFont` (it will require a `.fnt` file).
+
+Here are some modifiers for the Label node:
+```
+myLabel->setString("My new text"); // Changes the string
+myLabel->setTextColor(Color4B::WHITE); // Changes the color of the text
+myLabel->setHorizontalAlignment(TextHAlignment::CENTER); // Set the horizontal alignment of the text (also see "setVerticalAlignment")
+```
+A full list can be found in the [API documentation](https://axmol.dev/manual/latest/d2/d1f/classax_1_1_label.html).
+
+### Scale9Sprite
+
+The UI node **Scale9Sprite** allows you to stretch the inner part of a sprite while keeping its four corners intact, without distorting them. This feature is very useful for creating custom buttons.
+```
+auto myButton = ui::Scale9Sprite::create("myUIElement.png);
+
+myButton->setContentSize(Size(sizeX, sizeY)); // Set the desired size of the sprite
+myButton->setPosition(Vec2(100, 100);
+
+scene->addChild(myButton);
+```
+It is possible to fine tune the margins using this:
+```
+myButton->setCapInsets(Rect(7.0, 7.0, 1.0, 1.0));
+// Alternatively, setInsetLeft, setInsetRight, setInsetTop, setInsetBottom
+```
+You can change the content size dynamically, and the Scale9Sprite will adjust automatically.
 
 **To-be-continued**
