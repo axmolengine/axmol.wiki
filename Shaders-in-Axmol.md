@@ -114,15 +114,15 @@ In code, you reference the custom shaders by prefixing the filename with `custom
 
 For example, if your shaders are `{project_root}/Source/shaders/MyEffect.fsh` and `{project_root}/Source/shaders/MyEffect.vsh`, then the shaders will be processed and saved into `${CMAKE_BINARY_DIR}/runtime/axslc/custom` as `MyEffect_fs` and `MyEffect_vs`.  To load them from code, you would use the following:
 
-```
-auto* program = ProgramManager::getInstance()->loadProgram('custom/MyEffect_vs`, 'custom/MyEffect_fs`);
+```cpp
+auto* program = ProgramManager::getInstance()->loadProgram("custom/MyEffect_vs", "custom/MyEffect_fs");
 auto* programState = new ProgramState(program);
 return programState;
 ```
 
 Remember, the `custom/` prefix **only** applies to custom shaders.  For shaders included in the Axmol engine source, you would simply reference them by their name, such as:
 
-`auto* program = ProgramManager::getInstance()->loadProgram('positionColor_vs`, 'positionColor_fs`);`
+`auto* program = ProgramManager::getInstance()->loadProgram("positionColor_vs", "positionColor_fs");`
 
 The filenames of shaders included with Axmol are listed in the file [Shaders.cpp](https://github.com/axmolengine/axmol/blob/dev/core/renderer/Shaders.cpp)/[Shaders.h](https://github.com/axmolengine/axmol/blob/dev/core/renderer/Shaders.h), for easier referencing in your code.  Using the above example with the built-in `positionColor` vert and frag shaders, you could also load them via the following:
 
