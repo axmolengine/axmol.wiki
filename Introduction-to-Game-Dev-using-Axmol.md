@@ -19,7 +19,6 @@
 
 > [DrawNodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#DrawNodes)
 > > [Drawing primitives](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#drawing-primitives)    
-> > [DrawNode Tricks 'n' Tips](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#drawnode-tricks-n-tips)
 
 > [Actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions)
 > > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
@@ -219,28 +218,30 @@ Sprites would typically use image files in the PNG and JPG formats.  If you requ
 
  The simplest way to create a sprite based on a simple image is to call the following:
  
-`auto sprite = Sprite::create("image.png"); // Load an image file named "image.png", and create a sprite from it`
+`auto mySprite = Sprite::create("image.png");`
 
-We are not actually doing anything with the sprite at the moment, since we're just creating it.  To actually display it on the screen, you would need to add this sprite object to your scene, and then set its position.  For example:
+This loads an image file named "image.png", and creates a sprite from it. We are not actually doing anything with the sprite at the moment, since we're just creating it. To actually display it on the screen, you would need to add this sprite object to your scene, setting its position. For example:
 
 ```
-auto sprite = Sprite::create("image.png");
-scene->addChild(sprite);
-sprite->setPosition(Vec2(100, 100)); // add the sprite at x,y coordinate of 100, 100
+auto mySprite = Sprite::create("image.png");
+scene->addChild(mySprite);
+mySprite->setPosition(Vec2(100, 100)); // Add the sprite at x,y coordinate of 100, 100
 ```
+Note that it's possible to set the position before or after adding the sprite to the scene.
+
 ### Sprite sheets
 
 Sprites may also be created from a small slice of a larger image, which we refer to as a [sprite sheet or texture atlas](https://en.wikipedia.org/wiki/Texture_atlas).  This larger image contains many individual images on it, and there are several benefits to using this method of creating sprites.  Without getting into too much detail, some of the benefits include improved performance by reducing the work required to draw graphics on the screen, as well as saving memory.  If you are interested in learning more about this topic, please check [this wiki entry]( https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Tools-and-Formats).
 
 ### Modifying sprites
 
-Of course, once you place a sprite on the screen, you might want to make it bigger or smaller, give it an angle, or adjust its transparency. It doesn't matter if you modify the sprite before or after adding it to the scene.
+Of course, once you place a sprite on the screen, you might want to make it bigger or smaller, give it an angle, or adjust its transparency. Again, it doesn't matter if you modify the sprite before or after adding it to the scene.
 
 ```
-sprite->setScale(0.5);    // scales the sprite to half the size
-sprite->setOpacity(128);  // set the opacity of the sprite, 0 is transparent, 255 is opaque
-sprite->setRotation(90);  // rotates the sprite 90 degrees
-// etc
+mySprite->setScale(0.5);    // Scales the sprite to half the size
+mySprite->setOpacity(128);  // Set the opacity of the sprite, 0 is transparent, 255 is opaque
+mySprite->setRotation(90);  // Rotates the sprite 90 degrees
+// Etc
 ```
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/da/d34/classax_1_1_sprite.html).
 
@@ -267,42 +268,34 @@ Here a list of some primitives you can use:
 - `drawCircle`: draws a circle     
 - `drawTriangle`: draws a triangle     
 - `drawPolygon`: draws a polygon     
-- ...
     
 Filled:
 - `drawSolidRect`: draws a solid rectangle
 - `drawSolidCircle`: draws a solid circle     
 - `drawSolidTriangle`: draws a solid triangle          
 - `drawSolidPolygon`: draws a solid polygon
-- ...
 
 Paths: 
 - `drawQuadBezier`: draws a quad bezier path. 
 - `drawCubicBezier`: draws a cubic bezier path
 - `drawCardinalSpline`: draws a cardinal spline path
 - `drawCatmullRom`: draws a catmul rom path
-- ...
 
 Forms:
 - `drawPie`: draws a pie/arc
 - `drawStar`: draws a star
 - `drawSolidStar`: draws a solid star
-- ...
 
-A full list can be found in the [API documentation](https://axmol.dev/manual/latest/dc/da6/classax_1_1_draw_node.html).
-
-### DrawNode Tricks 'n' Tips
-- ...
-
+The full list can be found in the [API documentation](https://axmol.dev/manual/latest/dc/da6/classax_1_1_draw_node.html).
 
 ## Actions
 
-Games needs movement to express situations, or just to add some flavor. In order to move sprites around, Axmol uses actions
+Games needs movement to express situations, or just to add some flavor. In order to move sprites around, Axmol uses **Actions**.
 
-Let's say we want to move the sprite we created before from its original position `(100, 100)` to a new position, `(300, 300)`. This is how we do it.
+Let's say we want to move `mySprite` from its original position `(100, 100)` to a new position, `(300, 300)`. This is how we do it:
 ```
 auto moveSprite = MoveTo::create(1.0f, Vec2(300, 300));
-sprite->runAction(moveSprite);
+mySprite->runAction(moveSprite);
 ```
 After `MoveTo::create` we have two elements. The first one is the duration (in the example, 1 second), and the second is the position where the sprite will move. After executing this code, the sprite will move in straight line from its original position to the new position. Again, actions can be created before or after adding the sprite to the scene.
 
@@ -311,7 +304,7 @@ There are lots of actions available. Here are some of them:
 auto scaleSprite = ScaleTo::create(1.0f, 2.0f);  // Modifies scale (duration, final scale)
 auto fade = FadeTo::create(0.5f, 0);             // Modifies opacity (duration, final opacity)
 auto wait = DelayTime::create(1.0f);             // Adds a delay (duration) 
-// etc
+// Etc
 ```
 A full list can be found in the [API documentation](https://axmol.dev/manual/latest/dd/d0d/group__actions.html).
 
