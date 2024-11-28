@@ -26,7 +26,9 @@
    
 > [UI Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#ui-nodes)        
 > > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)   
-> > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)       
+> > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)  
+
+[**User input**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#user-input)      
 
 *NOTE: This is a work in progress*
 
@@ -388,5 +390,7 @@ myButton->setCapInsets(Rect(7.0, 7.0, 1.0, 1.0));
 // Alternatively, setInsetLeft, setInsetRight, setInsetTop, setInsetBottom
 ```
 You can change the content size dynamically, and the Scale9Sprite will adjust automatically.
+
+# User input
 
 **To-be-continued**
