@@ -371,7 +371,7 @@ A full list can be found in the [API documentation](https://axmol.dev/manual/lat
 
 ### Scale9Sprite
 
-The UI node **Scale9Sprite** allows you to stretch the inner part of a sprite while keeping its four corners intact, without distorting them. This feature is very useful for creating custom buttons.
+The UI node **Scale9Sprite** allows you to stretch the inner part of a sprite while keeping its four corners intact, this is, without distorting them. This feature is very useful for creating custom buttons.
 ```
 auto myButton = ui::Scale9Sprite::create("myUIElement.png);
 
