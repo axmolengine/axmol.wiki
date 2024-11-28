@@ -341,7 +341,6 @@ if (someCondition == true)
     actions.pushBack(action3);
 }
 auto simultaneousActions = Spawn::create(actions);
-
 ```
 Additionally, you can repeat the same action (or group of actions) a specific number of times using `Repeat`, or indefinitely using `RepeatForever`.
 ```
