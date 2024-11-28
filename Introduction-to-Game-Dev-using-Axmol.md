@@ -29,7 +29,8 @@
 > > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)      
 > > [Other UI nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-ui-nodes)       
 
-[**Managing user input**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#managing-user-input)      
+[**Event System**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#event-system)  
+> [Types of event listeners](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#types-of-event-listeners)             
 
 *NOTE: This is a work in progress*
 
