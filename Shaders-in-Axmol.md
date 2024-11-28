@@ -14,7 +14,7 @@ For example, if the shaders are named `MyEffect.fsh` and `MyEffect.vsh`, then th
 
 
 Example vertex shader:
-```
+```glsl
 #version 310 es
 
 layout(location = 0) in vec4 a_position;
