@@ -331,7 +331,7 @@ can also be written as:
 ax::Vector<FiniteTimeAction*> actions = { action1, action2, action3 };
 auto simultaneousActions = Spawn::create(actions);
 ```
-This is particularly useful if the number of actions is decided at runtime, so actions can be added to the list. For example:
+This is particularly useful if the number of actions is decided at runtime, so actions can be added to the list based on some condition. For example:
 ```
 ax::Vector<FiniteTimeAction*> actions;
 actions.pushBack(action1);
