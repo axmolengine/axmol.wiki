@@ -351,7 +351,9 @@ The sprite will start accelerating, then it will move quickly toward its destina
 
 ### Label
 
-The **Label** node is part of the UI nodes. As its name suggests, it is used to display text on the screen. The process of creating and working with it is similar to that of a Sprite node, with the key difference being that you can specify how to create the label. For example, let's create a label using a `.ttf` font:
+The **Label** node is part of the UI nodes. As its name suggests, it is used to display text on the screen. The process of creating and working with it is similar to that of a Sprite node, with the key difference being that you can specify how to create the label.
+
+First, let's create a label using a `.ttf` font:
 ```
 Label* myLabel = Label::createWithTTF("My text", "myFont.ttf", 20); // Text, font, font size in pixels
 
@@ -359,7 +361,7 @@ myLabel->setPosition(Vec2(100, 100);
 
 scene->addChild(myLabel);
 ```
-It's also possible to create labels with the system font using `Label::createWithSystemFont`, or use bitmap fonts using `Label::createWithBMFont` (it will require a `.fnt` file).
+But it's also possible to create labels with the system font using `Label::createWithSystemFont`, or use bitmap fonts using `Label::createWithBMFont` (it will require a `.fnt` file).
 
 Here are some modifiers for the Label node:
 ```
