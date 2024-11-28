@@ -310,7 +310,27 @@ A full list can be found in the [API documentation](https://axmol.dev/manual/lat
 
 ### Grouping actions
 
-`Spawn`, `Sequence` and `Repeat`, `RepeatForever`. Also `CallFunc`. (WIP)
+In Axmol, it's possible to group actions together. For instance, you can spawn several actions simultaneously or create a sequence of actions to execute one after another. This is achieved using `Spawn` and `Sequence`. Here are two examples.
+```
+auto simultaneousActions = Spawn::create(action1, action2, action3, nullptr);
+
+auto mySequence = Sequence::create(action1, action2, action3, nullptr);
+```
+Please note it must be ended with a `nullptr` to indicate the end of the list.
+
+Additionally, you can repeat the same action (or group of actions) a specific number of times using `Repeat`, or indefinitely using `RepeatForever`.
+```
+Repeat::create(actionToRepeat, numberOfTimes);
+
+RepeatForever::create(actionToRepeatForever);
+```
+We can also mention here `CallFunc`. This action executes the code provided within its brackets when called. It functions as a customizable action, making it very flexible. For typical use, the following expression should work:
+```
+auto myCustomAction = CallFunc::create([=]() {
+   // Write your code here
+});
+```
+If you encounter issues using it, keep in mind that it relies on a lambda expression, which can be challenging for beginners to understand. Please refer to this [link](https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/) to learn more.
 
 ### Easings
 
