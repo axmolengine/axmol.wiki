@@ -320,7 +320,7 @@ auto simultaneousActions = Spawn::create(action1, action2, action3, nullptr);
 
 auto mySequence = Sequence::create(action1, action2, action3, nullptr);
 ```
-Please note it must be ended with a `nullptr` to indicate the end of the list.
+Please note it must be ended with a `nullptr` to indicate the end of the list.  Alternatively, you can also pass a list of action pointers by using `ax::Vector` (similar to `std::vector`), and pass that list to the relevant `create` method, such as `Sequence::create(const Vector<FiniteTimeAction*>& arrayOfActions)` and `Spawn::create(const Vector<FiniteTimeAction*>& arrayOfActions)`.  If using `ax::Vector`, do not include a `nullptr` entry at the end of the list, since it is not required, and would result in an error.
 
 Additionally, you can repeat the same action (or group of actions) a specific number of times using `Repeat`, or indefinitely using `RepeatForever`.
 ```
