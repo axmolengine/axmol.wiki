@@ -416,6 +416,102 @@ You can change the content size dynamically, and the Scale9Sprite will adjust au
 
 Other UI items are `Button`, `Menu`, `TextField` or `LoadingBar`.
 
-# Managing user input
+# Event System
 
+Axmol supports an event system, which is a way of communicating state changes and actions in a synchronous manner.  Events are dispatched (broadcast), and they are received by event listeners, which are registered with the event system.  The event listeners check the identity of the event, and process the event data if the identity matches what event the listener is interested in.
+
+This event system is synchronous, so when an event is dispatched, it is also processed at the time that it is received.  So, if the event processing takes too long in one of the receivers, it could affect the performance of your application.  Keep event listeners lightweight, doing minimal processing, but if you do find that you require more intensive processing, then there are several ways to handle this, such as by using threads, or better yet the `JobSystem` implementation in Axmol, which uses threads internally.  The `JobSystem` will be covered in a later section.
+
+So, the individual parts of the event system can be broken down into the following:
+
+* Event Dispatcher - Responsible for broadcasting the event
+* Event Listener - Responsible for receiving and processing the event data
+* Event Data - The data passed along with the broadcast event
+
+## Dispatching a custom event
+
+To dispatch an event, we would need to use `EventDispatcher::dispatchCustomEvent(...)`.  There is a single instance of the event dispatcher, which you can access via `Director::getInstance()->getEventDispatcher()`.
+
+`EventDispatcher::dispatchCustomEvent` has the following signature:
+`void EventDispatcher::dispatchCustomEvent(std::string_view eventName, void* optionalUserData, bool forced)`
+
+* `eventName` - the unique ID of the event which the listeners will check for
+* `optionalUserData` - a pointer to data that is to be passed with the event, which defaults to `nullptr`
+* `forced` - used to indicate if the event should be sent out regardless of enabled state. This defaults to `false`, and you should not set it to `true` unless you have a very specific need to do so.
+
+An example of sending out a custom event:
+```
+
+struct MyEventData
+{
+    std::string name;
+};
+auto eventDispatcher = Director::getInstance()->getEventDispatcher();
+
+MyEventData myEventData;
+myEventData.name = "Bob";
+
+// Send out event with ID "PRINT_NAME", passing a custom event data structure with a name field
+eventDispatcher->dispatchCustomEvent("PRINT_NAME", &myEventData); 
+```
+
+To receive the event, we would have already registered the listener using:
+`EventListenerCustom* addCustomEventListener(std::string_view eventName, const std::function<void(EventCustom*)>& callback);`
+
+So, for this example:
+
+```
+EventListenerCustom* eventListener = ax::Director::getInstance()->getEventDispatcher()->addCustomEventListener("PRINT_NAME",
+    [this](ax::EventCustom* ev) {
+        if (ev == nullptr)
+        {
+            return;
+        }
+        // access the optional user data by calling ax::EventCustom::getUserData()
+        auto* myEventData = static_cast<MyEventData*>(ev->getUserData());
+        if (myEventData != nullptr)
+        {
+            // Do something with the "name" field in the data. For example:
+            this->nameLabel->setString(myEventData->name);
+        }
+    });
+```
+
+Note that you do not need to create a custom structure to pass event data.  You can simply pass the data as-is, as long as you cast it correctly in the event listener. For the example above, let's say we just want to pass the text without the `MyEventData` structure:
+
+```
+std::string name = "Bob";
+eventDispatcher->dispatchCustomEvent("PRINT_NAME", &name);
+```
+and in the listener:
+```
+auto* name = static_cast<std::string*>(ev->getUserData());
+if (name != nullptr)
+{
+    // Do something with the "name" field in the data. For example:
+    this->nameLabel->setString(*name);
+}
+```
+
+## Types of event listeners
+
+As you may have noticed in the previous section regarding custom events, the type of event listener used is `EventListenerCustom`.  This is just one of the types of available event listeners that exist within Axmol. 
+
+List of event listeners:
+* `EventListenerTouch` - used to handle touch events
+* `EventListenerKeyboard` - used to handle keyboard events
+* `EventListenMouse` - used to handle mouse events
+* `EventListenerAcceleration` - responds to accelerometer events
+* `EventListenerCustom` - used to handle custom events
+
+Each of the event listeners listed above have different requirements, which make sense only within the context of that type of event.  We will cover the most commonly used events in the following sections.
+
+## Handling touch-screen events
+WIP
+## Handling keyboard events
+WIP
+## Handling mouse events
+WIP
+## Handling accelerometer events
+WIP
 **To-be-continued**
