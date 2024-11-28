@@ -316,7 +316,7 @@ A full list can be found in the [API documentation](https://axmol.dev/manual/lat
 
 ### Grouping actions
 
-In Axmol, it's possible to group actions together. For instance, you can spawn several actions simultaneously or create a sequence of actions to execute one after another. This is achieved using `Spawn` and `Sequence`. Here are two examples.
+In Axmol, it's possible to group actions together. For instance, you may want to spawn several actions simultaneously, or create a sequence of actions to execute one after another. This is achieved using the actions `Spawn` and `Sequence` respectively: `Spawn` for setting up simultaneous actions, and `Sequence` for setting actions to execute one after another. Here are two examples.
 ```
 auto simultaneousActions = Spawn::create(action1, action2, action3, nullptr);
 
