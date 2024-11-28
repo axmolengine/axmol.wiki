@@ -30,6 +30,7 @@
 > > [Other UI nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-ui-nodes)       
 
 [**Event System**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#event-system)  
+> [Dispatching a custom event](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#dispatching-a-custom-event)       
 > [Types of event listeners](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#types-of-event-listeners)             
 
 *NOTE: This is a work in progress*
