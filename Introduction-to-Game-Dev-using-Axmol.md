@@ -210,7 +210,7 @@ Finally, imagine that each piece of paper represents a different sprite on your 
 
 ## Sprites
 
-The ubiquitous objects that are the core of every game.  As we touched on earlier, a Sprite is a game object that allows you to display an image, but as you may have guessed, that isn't all we can do with it.  What it also allows you to do is to adjust certain properties of that object, such as the position, rotation, scale, color tint, etc... You can also have that sprite animate, in the simplest form by simply providing the sprite with a sequence of images (frames) that it loops through.
+The ubiquitous objects that are the core of every game.  As we touched on earlier, a **Sprite** is a game object that allows you to display an image, but as you may have guessed, that isn't all we can do with it.  What it also allows you to do is to adjust certain properties of that object, such as the position, rotation, scale, color tint, etc... You can also have that sprite animate, in the simplest form by simply providing the sprite with a sequence of images (frames) that it loops through.
 
 Sprites would typically use image files in the PNG and JPG formats.  If you require transparency in your images, then you would use PNG, since the JPG format does not support transparency.
 
