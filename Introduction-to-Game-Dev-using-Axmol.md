@@ -490,7 +490,7 @@ and in the listener:
 auto* name = static_cast<std::string*>(ev->getUserData());
 if (name != nullptr)
 {
-    // Do something with the "name" field in the data. For example:
+    // Do something with the std::string data passed in as a pointer. For example:
     this->nameLabel->setString(*name);
 }
 ```
