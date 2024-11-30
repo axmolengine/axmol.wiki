@@ -440,7 +440,7 @@ myEmitter->setPosition(Vec2(100, 100));
 
 scene->addChild(myEmitter);
 ```
-Please remember the emitter node doesn't disappear even if the particle effect itself has finished. Please make sure you remove the node with `myEmitter->removeFromParent();` after using it.
+Please remember the emitter node doesn't disappear even if the particle effect itself has finished. Please make sure you remove the node with `myEmitter->removeFromParent()` after using it.
 
 A full list of the available options can be found in the [API documentation](https://axmol.dev/manual/latest/da/dbd/classax_1_1_particle_system_quad.html).
 
