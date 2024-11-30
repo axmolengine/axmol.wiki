@@ -561,6 +561,13 @@ auto musicPlayer = AudioEngine::play2d("mySong.mp3", true, 1, nullptr);
 ``` 
 You can stop the music by using `AudioEngine::stop(musicPlayer)`.
 
+Sound files are heavy. You can preload them by using the following:
+```
+AudioEngine::preload("sound.wav", [](bool success){
+   AXLOG("Audio preloaded");
+});
+```
+
 A full list of the available options can be found in the [API documentation](https://axmol.dev/manual/latest/d4/d5d/classax_1_1_audio_engine.html).
 
 **To-be-continued**
