@@ -17,7 +17,8 @@ External tutorials:
 ## Advanced tutorials
 
 - [Memory Management in Axmol](https://github.com/axmolengine/axmol/wiki/Memory-Management)
-- [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)
+- [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)    
+- [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)
 
 ## Axmol cpp-tests
 
