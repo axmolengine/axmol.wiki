@@ -47,4 +47,4 @@ If you need to use common extensions, such as Spine, Live2D, FairyGUI, Effekseer
 
 ## Shaders
 
-Axmol 2.x now utilizes [glslcc](https://github.com/septag/glslcc) to compile shaders for each renderer backend (OpenGL, Metal etc.). Use the existing [Axmol shaders](https://github.com/axmolengine/axmol/tree/dev/core/renderer/shaders) as a reference in case you need to update your own shaders to the new format. The changes are describe in issue [1279](https://github.com/axmolengine/axmol/issues/1279).
+Axmol 2.x now utilizes [glslcc](https://github.com/septag/glslcc) to compile shaders for each renderer backend (OpenGL, Metal etc.). Please check the wiki page [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol) for more detailed information. The changes were originally described in issue [1279](https://github.com/axmolengine/axmol/issues/1279).
