@@ -410,7 +410,7 @@ The UI node **Scale9Sprite** allows you to stretch the inner part of a sprite wh
 auto myButton = ui::Scale9Sprite::create("myUIElement.png);
 
 myButton->setContentSize(Size(sizeX, sizeY)); // Set the desired size of the sprite
-myButton->setPosition(Vec2(100, 100);
+myButton->setPosition(Vec2(100, 100));
 
 scene->addChild(myButton);
 ```
@@ -436,7 +436,7 @@ For adding a particle emitter from a given `.plist` file:
 auto myEmitter = ParticleSystemQuad::create("myEmitterFile.plist");
 
 myEmitter->setTexture(Director::getInstance()->getTextureCache()->addImage("myParticleImage.png"));
-myEmitter->setPosition(position);
+myEmitter->setPosition(Vec2(100, 100));
 
 scene->addChild(myEmitter);
 ```
