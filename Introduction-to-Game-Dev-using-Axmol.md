@@ -27,11 +27,18 @@
 > [UI Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#ui-nodes)        
 > > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)   
 > > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)      
-> > [Other UI nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-ui-nodes)       
+> > [Other UI nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-ui-nodes)     
+
+> [Other Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-nodes)   
+> > [Particles](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#particles)        
 
 [**Event System**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#event-system)  
 > [Dispatching a custom event](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#dispatching-a-custom-event)       
 > [Types of event listeners](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#types-of-event-listeners)             
+
+[**Adding audio**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#adding-audio)       
+> [AudioEngine](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#audioengine)     
+
 
 *NOTE: This is a work in progress*
 
@@ -418,6 +425,25 @@ You can change the content size dynamically, and the Scale9Sprite will adjust au
 
 Other UI items are `Button`, `Menu`, `TextField` or `LoadingBar`.
 
+## Other nodes
+
+### Particles
+
+A particle system allows you to add complex effects (like explosions, fire, sparks or snow) in an easy and performant way. Axmol requires an external tool to create a `.plist` file that contains all the elements needed to describe the effect.
+
+For adding a particle emitter from a given `.plist` file:
+```
+auto myEmitter = ParticleSystemQuad::create("myEmitterFile.plist");
+
+myEmitter->setTexture(Director::getInstance()->getTextureCache()->addImage("myParticleImage.png"));
+myEmitter->setPosition(position);
+
+scene->addChild(myEmitter);
+```
+Please remember the emitter node doesn't disappear even if the particle effect itself has finished. Please make sure you remove the node with `myEmitter->removeFromParent();` after using it.
+
+A full list of the available options can be found in the [API documentation](https://axmol.dev/manual/latest/da/dbd/classax_1_1_particle_system_quad.html).
+
 # Event System
 
 Axmol supports an event system, which is a way of communicating state changes and actions in a synchronous manner.  Events are dispatched (broadcast), and they are received by event listeners, which are registered with the event system.  The event listeners check the identity of the event, and process the event data if the identity matches what event the listener is interested in.
@@ -516,4 +542,25 @@ WIP
 WIP
 ## Handling accelerometer events
 WIP
+
+# Adding audio
+
+Games needs sound to give feedback to actions and situations, but also creates and atmosphere of the game and even adds to the storytelling. It's a fundamental part in the creation of a game.
+
+## AudioEngine
+
+Axmol Engine has `AudioEngine` as the main way to add sounds to a game. Sounds can be in `.mp3` and `.wav` formats. This is an example for a sound effect:
+```
+AudioEngine::play2d("mySound.mp3", false, 1, nullptr);
+// Path, loop to false, volume and profile
+``` 
+For adding music to the game, it's recommended to loop the sound:
+```
+auto musicPlayer = AudioEngine::play2d("mySong.mp3", true, 1, nullptr);
+// Path, loop to true, volume and profile
+``` 
+You can stop the music by using `AudioEngine::stop(musicPlayer)`.
+
+A full list of the available options can be found in the [API documentation](https://axmol.dev/manual/latest/d4/d5d/classax_1_1_audio_engine.html).
+
 **To-be-continued**
