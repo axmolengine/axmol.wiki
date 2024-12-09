@@ -108,9 +108,7 @@ For working examples of the new shader format, review the Axmol built-in shaders
 
 To use your own custom shaders in your project, you simply need to place the shaders into `{project_root}/Source/shaders/`.
 
-Once you build your project, the shaders will processed and placed into `${CMAKE_BINARY_DIR}/runtime/axslc/custom`.  The entire contents of the `${CMAKE_BINARY_DIR}/runtime/axslc/` folder are copied to `app_res_root/axslc`.  
-
-In code, you reference the custom shaders by prefixing the filename with `custom/`. 
+Once the project is built, the shaders are compiled into the correct output format and placed into the build folder.  In your code, you reference the custom shaders by prefixing the filename with `custom/`. 
 
 For example, if your shaders are `{project_root}/Source/shaders/MyEffect.fsh` and `{project_root}/Source/shaders/MyEffect.vsh`, then the shaders will be processed and saved into `${CMAKE_BINARY_DIR}/runtime/axslc/custom` as `MyEffect_fs` and `MyEffect_vs`.  To load them from code, you would use the following:
 
