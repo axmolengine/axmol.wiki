@@ -110,7 +110,9 @@ To use your own custom shaders in your project, you simply need to place the sha
 
 Once the project is built, the shaders are compiled into the correct output format and placed into the build folder.  In your code, you reference the custom shaders by prefixing the filename with `custom/`. 
 
-For example, if your shaders are `{project_root}/Source/shaders/MyEffect.fsh` and `{project_root}/Source/shaders/MyEffect.vsh`, then the shaders will be processed and saved into `${CMAKE_BINARY_DIR}/runtime/axslc/custom` as `MyEffect_fs` and `MyEffect_vs`.  To load them from code, you would use the following:
+For example, if your shaders are `{project_root}/Source/shaders/MyEffect.fsh` and `{project_root}/Source/shaders/MyEffect.vsh`, then the shaders will be processed and saved into `${CMAKE_BINARY_DIR}/runtime/axslc/custom` as `MyEffect_fs` and `MyEffect_vs`.  Note that you should not manually modify the contents of the `${CMAKE_BINARY_DIR}/runtime/axslc/` folder.
+
+To load them from code, you would use the following:
 
 ```cpp
 auto* program = ProgramManager::getInstance()->loadProgram("custom/MyEffect_vs", "custom/MyEffect_fs");
