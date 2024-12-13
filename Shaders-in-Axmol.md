@@ -4,7 +4,7 @@ The workflow for shaders has changed in version 2 of Axmol.
 
 The language of the shader file being written needs to be in ESSL v310 or GLSL v450.
 
-Axmol now automatically processors shaders at build time using [glscc](https://github.com/axmolengine/glslcc), which outputs new shaders that are suitable for the target platforms, such as Desktop GL(GLSL330), GLES3(ESSL300), GLES2(GLSL100), Apple Metal(MSL).  Supported file extensions for shaders are (.vert, .vsh) for vertex and (.frag, .fsh) for fragment.
+Axmol now automatically processors shaders at build time using [axslcc](https://github.com/axmolengine/axslcc) fork of `glslcc`, which outputs new shaders that are suitable for the target platforms, such as Desktop GL(GLSL330), GLES3(ESSL300), GLES2(GLSL100), Apple Metal(MSL).  Supported file extensions for shaders are (.vert, .vsh) for vertex and (.frag, .fsh) for fragment.
 
 The generated shader files will be located in `${CMAKE_BINARY_DIR}/runtime/axslc`.  The `axslc` contents will then be copied to the target `app_res_root/axslc`. Do not change the content of this generated folder, since it is included into the final package (APK etc.).  Axmol will automatically add the `axslc` path to the engine search path via `FileUtils`.
 
