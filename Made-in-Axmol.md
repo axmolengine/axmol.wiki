@@ -38,6 +38,7 @@ Videos:
 * [Axmol GAF Player](https://github.com/rh101/AxmolGAFPlayer): library for playing Adobe Flash animations in Axmol Engine through [GAF](http://gafmedia.com/).     
 * [EasyJNI for Axmol](https://github.com/danialias/EasyJNI-Axmol)
 * [Game Controller Test](https://github.com/aismann/game-controller-test)
+* [Gesture Recognizers](https://github.com/danialias/axmol-gesture-recognizers): add swipe, long press, pinch, pan and tap.        
 * [HeightMap](https://github.com/solan-solan/HeightMap/tree/smooth_lod_passing)
 * [Infinite Scroll](https://github.com/danialias/InfiniteScrollNode)
 * [LocalizedString](https://github.com/danialias/LocalizedString)
