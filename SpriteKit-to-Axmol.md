@@ -96,9 +96,17 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - For concatenating strings, `fmt::format` is the most similar to `NSString stringWithFormat`.
 
-- `NSLocalizedString` doesn’t exist in Axmol. You can program your own solution, but checking our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) for user created solutions may be a good idea. It may help for rendering Arabic text as well, for example.
+## Extensions
 
-- If you are converting your app to Android, in order to access the device capabilities and libraries you will have to use [JNI](https://en.wikipedia.org/wiki/Java_Native_Interface). This includes vibration, in-app purchases and any other library specific for Android. Again, [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) may help.
+There are several elements of Apple's frameworks that doesn't exists in Axmol. You can program your own solutions, but some of them are available as extensions in our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol). For example,
+
+- For gestures as swipe or long press, [Axmol Engine Gesture Recognizers](https://github.com/danialias/axmol-gesture-recognizers).
+
+- For `NSLocalizedString`, [LocalizedString for Axmol Engine](https://github.com/danialias/LocalizedString).
+
+- For avoiding crashes when a image is missing and replicate SpriteKit behaviour, you can use [SafeSprite for Axmol](https://github.com/danialias/SafeSprite).
+
+- If you are converting your app to Android, in order to access the device capabilities and libraries you will have to use [JNI](https://en.wikipedia.org/wiki/Java_Native_Interface). This includes vibration, in-app purchases and any other library specific for Android. The extension [EasyJNI for Axmol Engine](https://github.com/danialias/EasyJNI-Axmol) may help.
 
 
 ## Memory management
