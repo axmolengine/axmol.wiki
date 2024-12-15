@@ -66,7 +66,7 @@ Let's say the sprite is created like this (this isn't how you typically create a
 
 ```cpp
 _mySprite = new Sprite(); // _referenceCount = 1
-this->addChild(_mySprite); // _referenceCount = 2, since `addChild` explicitly calls `retain()` on the object
+this->addChild(_mySprite); // _referenceCount = 2, since `addChild()` will call `retain()` on the object
 ```
 
 In this case, a `retain`/`release` combination is *not* required, since the number of objects holding a reference to our sprite is the same as the reference count.  One reference held in `MyScene` in `_mySprite`, and another held by the adding that sprite to the child nodes of that scene. All up that equals 2.
