@@ -10,12 +10,12 @@ When cocos2d-iphone was ported over to C++ and became Cocos2d-x, the same memory
 
 ## The basics (retain and release)
 
-The majority of classes in Axmol inherit from `ax::Ref`, which handles the reference counting for the instances created from those classes. Reference counting is a way to track how many explicit links there are to a specific resource, which in this case is an object of a class based on `ax::Ref` (such as Node, Sprite etc. etc.).
+The majority of classes in Axmol inherit from `ax::Object`, which handles the reference counting for the instances created from those classes. Reference counting is a way to track how many explicit links there are to a specific resource, which in this case is an object of a class based on `ax::Object` (such as Node, Sprite etc. etc.).
 
-If you create an object with the `new` operator, then that object will instantly have a reference count of 1. You can see this in the constructor of `Ref` (see `Ref.cpp`):
+If you create an object with the `new` operator, then that object will instantly have a reference count of 1. You can see this in the constructor of `ax::Object` (see `Object.cpp`):
 ```cpp
-Ref::Ref()
-    : _referenceCount(1)  // when the Ref is created, the reference count of it is 1
+Object::Object()
+    : _referenceCount(1)  // when the Object is created, the reference count of it is 1
     //...
 {
 //...
@@ -24,13 +24,13 @@ Ref::Ref()
 
 If an object is explicitly freed via `delete`, then memory associated with it will be freed, but if areas of the code hold references to this object, then this will result in undefined behaviour (crashes etc.).  The reason is that there is no way to notify the holders of those references that the memory associated with that object is no longer valid.  So, how do we avoid this situation? 
 
-The solution is to use the `Ref::retain()`/`Ref::release()` methods.
+The solution is to use the `Object::retain()`/`Object::release()` methods.
 
 Calling `retain()` on an object will *increase* its reference count by 1.
-Calling `release()` on an object will *decrease* its reference count by 1. If at any point the reference count becomes 0, the object automatically frees itself, via the `delete` operator.  Refer to the code in `void Ref::release()` (see `Ref.cpp`):
+Calling `release()` on an object will *decrease* its reference count by 1. If at any point the reference count becomes 0, the object automatically frees itself, via the `delete` operator.  Refer to the code in `void Object::release()` (see `Object.cpp`):
 
 ```cpp
-void Ref::release()
+void Object::release()
 {
     AXASSERT(_referenceCount > 0, "reference count should be greater than 0");
     --_referenceCount;
@@ -47,7 +47,7 @@ One very important rule to follow is this: A `retain()` must always be matched w
 
 So, if you explicitly call `retain()` on an object, then you must, at some point, also call `release()` on that same object (when you no longer require it).  
 
-You should not explicitly free an object (which inherits from `Ref`) via `delete`; if the object is no longer required, then simply call `release()` on it.  If no other objects are holding references to it, meaning reference count becomes 0, then that object will free itself.
+You should not explicitly free an object (which inherits from `ax::Object`) via `delete`; if the object is no longer required, then simply call `release()` on it.  If no other objects are holding references to it, meaning reference count becomes 0, then that object will free itself.
 
 
 As an example, you have an object of type `Scene`, and you need to hold a reference to a sprite in this scene:
@@ -88,12 +88,12 @@ this->addChild(sprite); // _referenceCount = 2, since `addChild` explicitly call
 
 We now have a problem. As noted earlier, when the destructor of the scene is called, `release()` is called on all child nodes of the scene.  So, in this case, our example sprite has a reference count of 2, so when `release` is called, it deducts 1 from the count, so `2 - 1 = 1`; the final reference count is 1.  The sprite does not delete itself from memory, since its reference count is not yet 0.  Nothing else holds a reference to that sprite, so now we've lost all links to that sprite and the memory associated with it.  We have no way to delete it from memory, so we've just lost that bit of memory.  This is the start of a very nasty memory leak; the more objects we create via `new`, and don't explicitly delete them, the more memory we lose, until eventually we run out of memory.
 
-So, what is the solution to this?  Do we need to hold references and call `delete` on each and every object we create via `new`? .... do we really want to add so much more code that required to track each and every object of type `Ref`, and then figure out if that object reference count is equal to 1 in order to explicitly call `delete`... that's just nasty.  So, no, there is another bit to this puzzle, a method called `autorelease()` (in `Ref.cpp`).
+So, what is the solution to this?  Do we need to hold references and call `delete` on each and every object we create via `new`? .... do we really want to add so much more code that required to track each and every object of type `ax::Object`, and then figure out if that object reference count is equal to 1 in order to explicitly call `delete`... that's just nasty.  So, no, there is another bit to this puzzle, a method called `autorelease()` (in `Object.cpp`).
 
 
 ## `autorelease()` to the rescue
 
-The purpose of this call is to add an object (of type `Ref`) to a list, and at the *end* of the current main loop cycle, `release()` is explicitly called on each and every item in that list.  This only happens once, since the after these objects are released, the list is cleared, so they no longer exist in that list.
+The purpose of this call is to add an object (of type `ax::Object`) to a list, and at the *end* of the current main loop cycle, `release()` is explicitly called on each and every item in that list.  This only happens once, since the after these objects are released, the list is cleared, so they no longer exist in that list.
 
 Why would we want to do this?  The best way is to show you an example, so let us use the same sprite code as earlier:
 ```cpp
@@ -115,10 +115,10 @@ We know the sprite now has a reference count of 1.  As we mentioned earlier, if 
 
 So, what do know this far:
 
-- If an object of type `Ref` is created via the `new` operator, then it must be freed by a call to `delete`. We do not want to manage this manually, so...
+- If an object of type `ax::Object` is created via the `new` operator, then it must be freed by a call to `delete`. We do not want to manage this manually, so...
 - In order to avoid managing the lifetime of objects manually, we add newly created objects to the auto-release pool via a call to `autorelease()`, to automatically call `release` on objects at the end of our current main loop cycle . This will ensure that the object is freed correctly if nothing is holding a reference to it (so reference count is 0).
 
-By convention, you would typically see static methods named `create****` in all classes inheriting from `Ref`.  These are convenience methods that create a new instance of that class, and automatically call `autorelease()` on that new instance, reducing the amount of code we need to write, and saving us from being forgetting to call `autorelease()` ourselves; basically, less boilerplate and error-prone code.
+By convention, you would typically see static methods named `create****` in all classes inheriting from `ax::Object`.  These are convenience methods that create a new instance of that class, and automatically call `autorelease()` on that new instance, reducing the amount of code we need to write, and saving us from being forgetting to call `autorelease()` ourselves; basically, less boilerplate and error-prone code.
 
 Now, just so you are aware, in certain cases we may not want to call `autorelease()` on objects, but that's because we know that we only need a single reference to that object, and we are well aware of needing to free that object when it is no longer required.  Only do this if you know what you're doing, and if you have a specific reason to be doing this.
 
@@ -126,7 +126,7 @@ NOTE: If for some reason you need to call `autorelease` more than once in the *S
 
 For example:
 
-We know that a `new` on an object of type `Ref` always has an initial reference count of 1.  We can call `autorelease()` on this.
+We know that a `new` on an object of type `ax::Object` always has an initial reference count of 1.  We can call `autorelease()` on this.
 If we want to call `autorelease()` again, then we would need to call `retain()` to increase the reference count by 1 as well.
 
 ```cpp
@@ -152,9 +152,9 @@ Once again, there should be no reason at all to add it to the auto-release pool 
 
 In summary:
 
-- Use the static `create` methods to create new instances of classes inheriting from `Ref`. In your own sub-classes of Axmol `Ref` objects (Node, Sprite etc), ensure that you implement these `create` methods too.  The create method should (almost always) have a call to `autorelease()` on that new object.
+- Use the static `create` methods to create new instances of classes inheriting from `ax::Object`. In your own sub-classes of Axmol `ax::Object` objects (Node, Sprite etc), ensure that you implement these `create` methods too.  The create method should (almost always) have a call to `autorelease()` on that new object.
 - All sub-classes of Node will automatically call `retain()` and `release()` on child nodes (added via `addChild()` etc.). We do not need to explicitly retain or release these objects.
-- If we need to hold a reference to a `Ref` object for some particular reason, then we must call `retain()` when we store the reference, and `release()` when we no longer require it. For example:
+- If we need to hold a reference to a `ax::Object` object for some particular reason, then we must call `retain()` when we store the reference, and `release()` when we no longer require it. For example:
 
 ```cpp
 class MyNode : public ax::Node
@@ -200,7 +200,7 @@ More macros can be found in `PlatformMacros.h`.
 
 ## Detecting memory leaks and dangling references
 
-Diagnostic functionality exists that you can enable during development to help with detecting memory leaks and dangling references of `Ref` objects. This comes in the form of the `AX_REF_LEAK_DETECTION` preprocessor define (see `Ref.h`):
+Diagnostic functionality exists that you can enable during development to help with detecting memory leaks and dangling references of `ax::Object` objects. This comes in the form of the `AX_REF_LEAK_DETECTION` preprocessor define (see `Object.h`):
 
 ``` cpp
 #define AX_REF_LEAK_DETECTION 0
@@ -210,14 +210,24 @@ When `AX_REF_LEAK_DETECTION` is set to 1, all Axmol object references will be tr
 
 ### Catching memory leaks
 
-The reference count is tracked, so at any point, you may call the static method `Ref::printLeaks()` to print out a list of all objects remaining in the tracking list.  An object would only be in the list if its reference count is greater than 0, meaning it has not yet been freed.  The `Ref::printLeaks()` method can be called at any time, but that wouldn't be really useful.  Where you want to call this is as close to the last object to be destroyed when closing the application.  For example, from `AppDelegate::~AppDelegate()`:
+The reference count is tracked, so at any point, you may call the static method `Object::printLeaks()` to print out a list of all objects remaining in the tracking list.  An object would only be in the list if its reference count is greater than 0, meaning it has not yet been freed.  The `Object::printLeaks()` method can be called at any time, but that wouldn't be really useful.  Where you want to call this is as close to the last object to be destroyed when closing the application.  For example, for Windows, MacOS and Linux builds, it would be after the application instance has been freed:
 
 ```cpp
-AppDelegate::~AppDelegate() 
-{
-#if AX_REF_LEAK_DETECTION
-    ax::Ref::printLeaks();
+int axmol_main() {
+    // create the application instance
+    AppDelegate app;
+    int ret = Application::getInstance()->run();
+    return ret;
+}
+
+int main(int, char**) {
+    auto result = axmol_main();
+
+#if AX_OBJECT_LEAK_DETECTION
+    Object::printLeaks();
 #endif
+
+    return result;
 }
 ```
 
@@ -225,11 +235,11 @@ On application exit, you will get a list of objects that have not yet been freed
 
 ### Dangling references
 
-When memory is being freed for a `Ref` object, the reference count is checked to ensure it is equal to 0, since nothing should be holding onto a reference to this object (for example, a pointer to it). 
+When memory is being freed for a `ax::Object` object, the reference count is checked to ensure it is equal to 0, since nothing should be holding onto a reference to this object (for example, a pointer to it). 
 
 If the reference count is not equal to zero, then something is still be holding a reference to this object. What this means is that when the memory is freed, any reference to that object will now no longer be pointing to valid content, and any attempt to use that reference will result in undefined behaviour (such as a crash of the app).
 
-This situation is usually caused by either accidentally using the `delete` operator on a `Ref` object, or calling `release()` without a prior matching `retain()`.
+This situation is usually caused by either accidentally using the `delete` operator on a `ax::Object` object, or calling `release()` without a prior matching `retain()`.
 
 NOTE: If required, `AX_REF_LEAK_DETECTION` may be enabled in a release build, but only do this if and only if you absolutely need to, and disable it when you no longer need it.
 
@@ -283,12 +293,12 @@ If you're thinking, "Why isn't this used throughout the Axmol engine code?", wel
 
 ## Custom Axmol containers with built-in reference management 
 
-There are several containers implemented in Axmol which serve to hold Axmol objects (sub-classes of `Ref`).  These containers will automatically call `retain()` and `release()` on object insertion and removal respectively.
+There are several containers implemented in Axmol which serve to hold Axmol objects (sub-classes of `ax::Object`).  These containers will automatically call `retain()` and `release()` on object insertion and removal respectively.
 
 They are:
 
-- `ax::Vector<Ref*>` (see `Vector.h`): Holds a lit of items, similar to `std::vector`
-- `ax::Map<Key, Ref*>` (see `Map.h`): Holds key/value pairs, similar to `std::unordered_map`.  The Axmol object must be stored in the value field, not the key field.
+- `ax::Vector<ax::Object*>` (see `Vector.h`): Holds a lit of items, similar to `std::vector`
+- `ax::Map<Key, ax::Object*>` (see `Map.h`): Holds key/value pairs, similar to `std::unordered_map`.  The Axmol object must be stored in the value field, not the key field.
 
 If you need to store a list of objects, for example, a bunch of sprites, in order to quickly access them later without having to search the child nodes of their parent object, then you may want to store them in a container.  Let's say that you want to use a key/value store, so a map of items.  If you attempted to use `std::vector`, and to ensure there are no dangling references, you would write code similar to this:
 
