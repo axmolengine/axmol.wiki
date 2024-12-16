@@ -10,7 +10,7 @@ When cocos2d-iphone was ported over to C++ and became Cocos2d-x, the same memory
 
 ## The basics (retain and release)
 
-The majority of classes in Axmol inherit from `ax::Object`, which handles the reference counting for the instances created from those classes. Reference counting is a way to track how many explicit links there are to a specific resource, which in this case is an object of a class based on `ax::Object` (such as Node, Sprite etc. etc.).
+The majority of classes in Axmol inherit from `ax::Object`, which handles the reference counting for the instances created from those classes. Reference counting is a way to track how many references there are to a specific resource, which in this case is an object of a class based on `ax::Object` (such as Node, Sprite etc. etc.).
 
 If you create an object with the `new` operator, then that object will instantly have a reference count of 1. You can see this in the constructor of `ax::Object` (see `Object.cpp`):
 ```cpp
@@ -22,7 +22,7 @@ Object::Object()
 }
 ```
 
-If an object is explicitly freed via `delete`, then memory associated with it will be freed, but if areas of the code hold references to this object, then this will result in undefined behaviour (crashes etc.).  The reason is that there is no way to notify the holders of those references that the memory associated with that object is no longer valid.  So, how do we avoid this situation? 
+If an object is freed via a call to `delete`, then memory associated with it will be freed, but if areas of the code hold references to this object, then this will result in undefined behaviour (crashes etc.).  The reason is that there is no way to notify the holders of those references that the memory associated with that object is no longer valid.  So, how do we avoid this situation? 
 
 The solution is to use the `Object::retain()`/`Object::release()` methods.
 
@@ -83,7 +83,7 @@ At this point the sprite still exists, and has not been freed, because the refer
 Let's say we do this:
 ```cpp
 Sprite* sprite = new Sprite(); // _referenceCount = 1
-this->addChild(sprite); // _referenceCount = 2, since `addChild` explicitly calls `retain()` on the object
+this->addChild(sprite); // _referenceCount = 2, since `addChild` calls `retain()` on the object
 ```
 
 We now have a problem. As noted earlier, when the destructor of the scene is called, `release()` is called on all child nodes of the scene.  So, in this case, our example sprite has a reference count of 2, so when `release` is called, it deducts 1 from the count, so `2 - 1 = 1`; the final reference count is 1.  The sprite does not delete itself from memory, since its reference count is not yet 0.  Nothing else holds a reference to that sprite, so now we've lost all links to that sprite and the memory associated with it.  We have no way to delete it from memory, so we've just lost that bit of memory.  This is the start of a very nasty memory leak; the more objects we create via `new`, and don't explicitly delete them, the more memory we lose, until eventually we run out of memory.
@@ -93,13 +93,13 @@ So, what is the solution to this?  Do we need to hold references and call `delet
 
 ## `autorelease()` to the rescue
 
-The purpose of this call is to add an object (of type `ax::Object`) to a list, and at the *end* of the current main loop cycle, `release()` is explicitly called on each and every item in that list.  This only happens once, since the after these objects are released, the list is cleared, so they no longer exist in that list.
+The purpose of this call is to add an object (of type `ax::Object`) to a list, and at the *end* of the current main loop cycle, `release()` is called on each and every item in that list.  This only happens once, since the after these objects are released, the list is cleared, so they no longer exist in that list.
 
 Why would we want to do this?  The best way is to show you an example, so let us use the same sprite code as earlier:
 ```cpp
 Sprite* sprite = new Sprite(); // _referenceCount = 1
 sprite->autorelease(); // adds this object to the auto-release pool (the list of objects to be released on the next cycle of the main loop)
-this->addChild(sprite); // _referenceCount = 2, since `addChild` explicitly calls `retain()` on the object
+this->addChild(sprite); // _referenceCount = 2, since `addChild` calls `retain()` on the object
 ```
 
 As you can see, all we have done is added the call to `sprite->autorelease();` after we created a new instance of the sprite via `new`.  So, what does this actually do?
@@ -186,7 +186,7 @@ MyNode::~MyNode() // Destructor
 }
 ```
 
-On the next main loop cycle, the auto-release pool is processed, so 1 is deducted from all objects in that pool.  After this, `_mySprite` will now have a reference count of 2, which is correct, since it's added as a child of `MyNode`, and we also hold an explicit reference to it in `_mySprite`; a total of 2 references. These match with the 2 `release()` calls that will occur, one if that child is removed from the list of children in `MyNode` (such as `MyNode::removeAllChildren()` etc.), and another when we explicitly call `_mySprite->release()` if the `MyNode` destructor is called.
+On the next main loop cycle, the auto-release pool is processed, so 1 is deducted from all objects in that pool.  After this, `_mySprite` will now have a reference count of 2, which is correct, since it's added as a child of `MyNode`, and we also hold an explicit reference to it in `_mySprite`; a total of 2 references. These match with the 2 `release()` calls that will occur, one if that child is removed from the list of children in `MyNode` (such as `MyNode::removeAllChildren()` etc.), and another when we call `_mySprite->release()` if the `MyNode` destructor is called.
 
 ## Convenience Macros
 
