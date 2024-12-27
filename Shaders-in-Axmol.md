@@ -127,3 +127,23 @@ Remember, the `custom/` prefix **only** applies to custom shaders.  For shaders 
 The filenames of shaders included with Axmol are listed in the file [Shaders.cpp](https://github.com/axmolengine/axmol/blob/dev/core/renderer/Shaders.cpp)/[Shaders.h](https://github.com/axmolengine/axmol/blob/dev/core/renderer/Shaders.h), for easier referencing in your code.  Using the above example with the built-in `positionColor` vert and frag shaders, you could also load them via the following:
 
 `auto* program = ProgramManager::getInstance()->loadProgram(ax::positionColor_vert, ax::positionColor_frag);`
+
+## Sprite batching when using custom shaders
+
+By default, sprites with custom shaders applied are not automatically batched, meaning that the sprite will take up an extra draw call.  It is possible to enable batching, and it is completely under the control of the developer to enable it for the sprites using the same custom shader and uniform data.
+
+The reason batching is disabled by default for custom shaders is because there is no way to know if the uniform data passed to the shader is exactly the same between instances of a `ProgramState`.  The data must be exactly the same to allow for batching, and from this data a unique hash is calculated, which is stored in `ProgramState::_batchId`.  If the `_batchId` value is equal between multiple instances of the same `Program` and `ProgramState`, then it is possible to batch these instances into a single draw call.
+
+Calculating the hash that represents the batch ID of the uniform data is an expensive process, so it is left up to the developer to decide when and where this occurs in their code.
+
+To calculate and update the batch ID of a `ProgramState` instance, simply call `ProgramState::updateBatchId()`.  This will calculate and store the value in `ProgramState::_batchId`.  This would need to be done on each and every unique instance of `ProgramState`, with one exception, if and only if the `ProgramState` instances are all cloned from the same `ProgramState` instance *after* the batch ID is updated, *and* the uniform data of all the clones does not change.
+
+An example of this is in `cpp-tests` > `Renderer` > `RendererUniformBatch`, where 3 different shaders are used for the drawn sprites.  Two of the shaders are custom, and the third is a built-in shader.  The UI takes up 6 draw calls, so any draw calls over that value would be as a result of the sprites being drawn.  As you can see from the following screenshot, the total number of draw calls is 9, so 3 extra draw calls, one for each shader program being used:
+
+![image](https://github.com/user-attachments/assets/0c426792-9ff3-47e5-8e44-63262a8e059a)
+
+Refer to the code in the `cpp-tests` project, `RendererUniformBatch::RendererUniformBatch()`, for how it is implemented.
+
+Batching is affected by the order of the sprites being rendered, so if at any point a sprite or other object is drawn that uses a different shader program, then that will break the current batch, and result in an additional draw call.  This isn't specific to custom shaders, but rather how the rendering works.  An example of this would be test `cpp-tests` > `Renderer` > `RendererUniformBatch 2`, which draws the sprites while applying a random shader program to each, and because of this, the number of draw calls varies due to the order they are drawn, as you can see in the following screenshot (84 draw calls):
+
+![image](https://github.com/user-attachments/assets/c4f6d206-49ea-45df-9f98-635d62286ce3)
