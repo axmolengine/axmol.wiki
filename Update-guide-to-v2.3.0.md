@@ -1,4 +1,4 @@
-For v2.3.0+ of Axmol, the project template has changed, so any projects being moved to that version need to be updated. Most of the changes are in the `proj.android` folder, such as `app/build.gradle`. Also, a file named `.axproj` now exists in the root of the project, which is where all the configuration goes (such as the NDK version, min SDK etc for Android).
+For v2.3.0+ of Axmol, the project template has changed, so any projects being moved to that version need to be updated. Most of the changes are in the `proj.android` folder, such as `app/build.gradle`. Also, a file named `.axproj` now exists in the root of the project, which is where all the configuration goes (such as the NDK version, min SDK, etc. for Android).
 
 Please take in account the following indications:
 
