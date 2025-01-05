@@ -19,11 +19,7 @@
 
 > [DrawNodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#DrawNodes)
 > > [Drawing primitives](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#drawing-primitives)    
-
-> [Actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions)
-> > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
-> > [Easings](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#easings)   
-   
+ 
 > [UI Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#ui-nodes)        
 > > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)   
 > > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)      
@@ -32,6 +28,10 @@
 > [Other Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-nodes)   
 > > [Particles](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#particles)        
 
+[**Actions: ading movement**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions-adding-movement)
+> [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
+> [Easings](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#easings)   
+  
 [**Event System**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#event-system)  
 > [Dispatching a custom event](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#dispatching-a-custom-event)       
 > [Types of event listeners](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#types-of-event-listeners)             
@@ -301,83 +301,6 @@ Forms:
 
 The full list can be found in the [API documentation](https://axmol.dev/manual/latest/dc/da6/classax_1_1_draw_node.html).
 
-## Actions
-
-Games needs movement to express situations, or just to add some flavor. In order to move sprites around, Axmol uses **Actions**.
-
-Let's say we want to move `mySprite` from its original position `(100, 100)` to a new position, `(300, 300)`. This is how we do it:
-```
-auto moveSprite = MoveTo::create(1.0f, Vec2(300, 300));
-mySprite->runAction(moveSprite);
-```
-After `MoveTo::create` we have two elements. The first one is the duration (in the example, 1 second), and the second is the position where the sprite will move. After executing this code, the sprite will move in straight line from its original position to the new position. Again, actions can be created before or after adding the sprite to the scene.
-
-There are lots of actions available. Here are some of them:
-```
-auto scaleSprite = ScaleTo::create(1.0f, 2.0f);  // Modifies scale (duration, final scale)
-auto fade = FadeTo::create(0.5f, 0);             // Modifies opacity (duration, final opacity)
-auto wait = DelayTime::create(1.0f);             // Adds a delay (duration) 
-// Etc
-```
-A full list can be found in the [API documentation](https://axmol.dev/manual/latest/dd/d0d/group__actions.html).
-
-### Grouping actions
-
-In Axmol, it's possible to group actions together. For instance, you may want to spawn several actions simultaneously, or create a sequence of actions to execute one after another. This is achieved using the actions `Spawn` and `Sequence` respectively: `Spawn` for setting up simultaneous actions, and `Sequence` for setting actions to execute one after another. Here are two examples:
-```
-auto simultaneousActions = Spawn::create(action1, action2, action3, nullptr);
-
-auto mySequence = Sequence::create(action1, action2, action3, nullptr);
-```
-Please note it must be ended with a `nullptr` to indicate the end of the list.  Alternatively, you can also pass a list of action pointers by using `ax::Vector` (similar to `std::vector`), and pass that list to the relevant `create` method, such as `Sequence::create(const Vector<FiniteTimeAction*>& arrayOfActions)` and `Spawn::create(const Vector<FiniteTimeAction*>& arrayOfActions)`.  If using `ax::Vector`, do not include a `nullptr` entry at the end of the list, since it is not required, and would result in an error.  
-
-For example:
-```
-auto simultaneousActions = Spawn::create(action1, action2, action3, nullptr);
-```
-can also be written as:
-```
-ax::Vector<FiniteTimeAction*> actions = { action1, action2, action3 };
-auto simultaneousActions = Spawn::create(actions);
-```
-This is particularly useful if the number of actions is decided at runtime, so actions can be added to the list based on some condition. For example:
-```
-ax::Vector<FiniteTimeAction*> actions;
-actions.pushBack(action1);
-actions.pushBack(action2);
-if (someCondition == true)
-{
-    actions.pushBack(action3);
-}
-auto simultaneousActions = Spawn::create(actions);
-```
-Additionally, you can repeat the same action (or group of actions) a specific number of times using `Repeat`, or indefinitely using `RepeatForever`.
-```
-Repeat::create(actionToRepeat, numberOfTimes);
-
-RepeatForever::create(actionToRepeatForever);
-```
-We can also mention here `CallFunc`. This action executes the code provided within its brackets when called. It functions as a customizable action, making it very flexible. For typical use, the following expression should work:
-```
-auto myCustomAction = CallFunc::create([=]() {
-   // Write your code here
-});
-```
-If you encounter issues using it, keep in mind that it relies on a lambda expression, which can be challenging for beginners to understand. Please refer to [this link](https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/) to learn more.
-
-### Easings
-
-Sometimes, we need more control over how an action's movement is executed. For example, we might want it to start slowly and accelerate toward the endpoint, start fast and decelerate as it reaches the endpoint, or start slow, accelerate, and then decelerate as it approaches the endpoint. These types of functions, which control the speed of animations, are called **Easings**.
-
-Axmol provides `EaseIn`, `EaseOut`, and `EaseInOut` for the examples mentioned above. They act as actions that modify existing actions, similar to grouping or repeating actions. Here is an example of `EaseInOut` modifying the action `moveSprite` we created before:
-```
-auto moveSprite = MoveTo::create(1.0f, Vec2(300, 300)); 
-
-auto easeMoveSprite = EaseInOut::create(moveSprite, 3.0f);
-
-mySprite->runAction(easeMoveSprite);
-```
-The sprite will start accelerating, then it will move quickly toward its destination and finally decelerate gradually, arriving at the endpoint slowly. This will result in a less jarring, more natural animation.
 
 ## UI Nodes
 
@@ -443,6 +366,85 @@ scene->addChild(myEmitter);
 Please remember the emitter node doesn't disappear even if the particle effect itself has finished. Please make sure you remove the node with `myEmitter->removeFromParent()` after using it.
 
 A full list of the available options can be found in the [API documentation](https://axmol.dev/manual/latest/da/dbd/classax_1_1_particle_system_quad.html).
+
+# Actions: adding movement
+
+Games needs movement to express situations, or just to add some flavor. In order to move sprites around, Axmol uses **Actions**.
+
+Let's say we want to move `mySprite` from its original position `(100, 100)` to a new position, `(300, 300)`. This is how we do it:
+```
+auto moveSprite = MoveTo::create(1.0f, Vec2(300, 300));
+mySprite->runAction(moveSprite);
+```
+After `MoveTo::create` we have two elements. The first one is the duration (in the example, 1 second), and the second is the position where the sprite will move. After executing this code, the sprite will move in straight line from its original position to the new position. Again, actions can be created before or after adding the sprite to the scene.
+
+There are lots of actions available. Here are some of them:
+```
+auto scaleSprite = ScaleTo::create(1.0f, 2.0f);  // Modifies scale (duration, final scale)
+auto fade = FadeTo::create(0.5f, 0);             // Modifies opacity (duration, final opacity)
+auto wait = DelayTime::create(1.0f);             // Adds a delay (duration) 
+// Etc
+```
+A full list can be found in the [API documentation](https://axmol.dev/manual/latest/dd/d0d/group__actions.html).
+
+## Grouping actions
+
+In Axmol, it's possible to group actions together. For instance, you may want to spawn several actions simultaneously, or create a sequence of actions to execute one after another. This is achieved using the actions `Spawn` and `Sequence` respectively: `Spawn` for setting up simultaneous actions, and `Sequence` for setting actions to execute one after another. Here are two examples:
+```
+auto simultaneousActions = Spawn::create(action1, action2, action3, nullptr);
+
+auto mySequence = Sequence::create(action1, action2, action3, nullptr);
+```
+Please note it must be ended with a `nullptr` to indicate the end of the list.  Alternatively, you can also pass a list of action pointers by using `ax::Vector` (similar to `std::vector`), and pass that list to the relevant `create` method, such as `Sequence::create(const Vector<FiniteTimeAction*>& arrayOfActions)` and `Spawn::create(const Vector<FiniteTimeAction*>& arrayOfActions)`.  If using `ax::Vector`, do not include a `nullptr` entry at the end of the list, since it is not required, and would result in an error.  
+
+For example:
+```
+auto simultaneousActions = Spawn::create(action1, action2, action3, nullptr);
+```
+can also be written as:
+```
+ax::Vector<FiniteTimeAction*> actions = { action1, action2, action3 };
+auto simultaneousActions = Spawn::create(actions);
+```
+This is particularly useful if the number of actions is decided at runtime, so actions can be added to the list based on some condition. For example:
+```
+ax::Vector<FiniteTimeAction*> actions;
+actions.pushBack(action1);
+actions.pushBack(action2);
+if (someCondition == true)
+{
+    actions.pushBack(action3);
+}
+auto simultaneousActions = Spawn::create(actions);
+```
+Additionally, you can repeat the same action (or group of actions) a specific number of times using `Repeat`, or indefinitely using `RepeatForever`.
+```
+Repeat::create(actionToRepeat, numberOfTimes);
+
+RepeatForever::create(actionToRepeatForever);
+```
+We can also mention here `CallFunc`. This action executes the code provided within its brackets when called. It functions as a customizable action, making it very flexible. For typical use, the following expression should work:
+```
+auto myCustomAction = CallFunc::create([=]() {
+   // Write your code here
+});
+```
+If you encounter issues using it, keep in mind that it relies on a lambda expression, which can be challenging for beginners to understand. Please refer to [this link](https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/) to learn more.
+
+## Easings
+
+Sometimes, we need more control over how an action's movement is executed. For example, we might want it to start slowly and accelerate toward the endpoint, start fast and decelerate as it reaches the endpoint, or start slow, accelerate, and then decelerate as it approaches the endpoint. These types of functions, which control the speed of animations, are called **Easings**.
+
+Axmol provides `EaseIn`, `EaseOut`, and `EaseInOut` for the examples mentioned above. They act as actions that modify existing actions, similar to grouping or repeating actions. Here is an example of `EaseInOut` modifying the action `moveSprite` we created before:
+```
+auto moveSprite = MoveTo::create(1.0f, Vec2(300, 300)); 
+
+auto easeMoveSprite = EaseInOut::create(moveSprite, 3.0f);
+
+mySprite->runAction(easeMoveSprite);
+```
+The sprite will start accelerating, then it will move quickly toward its destination and finally decelerate gradually, arriving at the endpoint slowly. This will result in a less jarring, more natural animation.
+
 
 # Event System
 
