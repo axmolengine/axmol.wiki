@@ -108,7 +108,7 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 #### Q. I'm experimenting some sprite jittering issues, what can I do?
 
-A. You can try to turn on vsync (off by default). 
+A. You can try to turn on `vsync` (`OFF` by default up to v2.1.5, `ON` by default fom 2.2.0 onwards). 
 
 ```
 void AppDelegate::initGLContextAttrs()
