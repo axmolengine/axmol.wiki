@@ -34,9 +34,9 @@ Run it, see how things work, and then read the code to figure out how things are
 
 # Migrations and updates
 
-- [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)     
+- [Cocos2d-x to Axmol Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)     
 - [SpriteKit to Axmol Engine](https://github.com/axmolengine/axmol/wiki/SpriteKit-to-Axmol)    
-- [Update Guide to 2.3.0+ for Android](https://github.com/axmolengine/axmol/wiki/Update-guide-to-v2.3.0-for-Android)    
+- [Update Guide from older versions to 2.3.0+ for Android](https://github.com/axmolengine/axmol/wiki/Update-guide-to-v2.3.0-for-Android)    
 
 # Cocos2d-x tutorials
 
