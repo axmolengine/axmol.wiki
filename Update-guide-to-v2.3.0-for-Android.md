@@ -2,7 +2,7 @@ For v2.3.0+ of Axmol, the project template has changed, so any projects being mo
 
 Please take in account the following indications:
 
-- For Android, the `org.axmol` namespace has changed to `dev.axmol`. In `CMakeLists.txt`:      
+The `org.axmol` namespace has changed to `dev.axmol`. In `CMakeLists.txt`:      
 ```
 config_android_shared_libs("org.axmol.lib" "${CMAKE_CURRENT_SOURCE_DIR}/proj.android/app/src")
 ```    
