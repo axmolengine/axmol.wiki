@@ -7,6 +7,8 @@
 * [Tutorials page](https://github.com/axmolengine/axmol/wiki/Tutorials)
 * [Showcase: Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol) 
 * [Axmol vs Cocos2d-x](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) 
+
+### MIGRATIONS & UPDATES
 * [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)
 * [SpriteKit to Axmol Engine](https://github.com/axmolengine/axmol/wiki/SpriteKit-to-Axmol)     
 * [Update Guide to 2.3.0+ for Android](https://github.com/axmolengine/axmol/wiki/Update-guide-to-v2.3.0-for-Android)
