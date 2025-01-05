@@ -32,6 +32,12 @@ For compiling, open a terminal, navigate to the `tests/cpp-tests` folder, and us
 
 Run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
+# Migrations and updates
+
+- [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)     
+- [SpriteKit to Axmol Engine](https://github.com/axmolengine/axmol/wiki/SpriteKit-to-Axmol)    
+- [Update Guide to 2.3.0+ for Android](https://github.com/axmolengine/axmol/wiki/Update-guide-to-v2.3.0-for-Android)    
+
 # Cocos2d-x tutorials
 
 Having a lot of Cocos2d-x tutorials around the internet may be of a great help, but also can bring confusion. Please be aware there is a lot of deprecations for older Cocos2d-x versions. Only v3 and v4 may be relevant for Axmol Engine. For extra help about deprecated methods, please check [Migration Guide - Renamed Types](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
