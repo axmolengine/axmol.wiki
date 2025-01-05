@@ -58,7 +58,7 @@ A. You can use `UserDefaults` for that task, as is the easiest solution availabl
 
 #### Q. How can I print to console? `printf` and `log` doesn't work.
 
-A. **UP TO Axmol v2.1.2**: Please use `AXLOG`. It works in a similar way than `printf`. You will need to convert any `std::string` with `.c_str()` for using them with `AXLOG`. 
+A. **UP TO Axmol v2.1.2**: Please use `AXLOG`. It works in a similar way than `printf`. You will need to convert any `std::string` with `.c_str()` and any `std::string_view` with `.data()` for using them with `AXLOG`. 
 
 **FOR Axmol v2.1.3 onwards**: Please use `AXLOGD / AXLOGI / AXLOGW / AXLOGE`. Their format is in the same style than `fmtlib` or C++20 `std::format`, and no longer requires converting `std::string` with `.c_str()` or `std::string_view` with `.data()`.
 
