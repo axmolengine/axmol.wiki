@@ -28,7 +28,7 @@
 > [Other Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-nodes)   
 > > [Particles](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#particles)        
 
-[**Actions: ading movement**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions-adding-movement)
+[**Actions: adding movement**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions-adding-movement)
 > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
 > [Easings](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#easings)   
   
