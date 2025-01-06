@@ -1,5 +1,12 @@
 For v2.3.0+ of Axmol, the project template has changed, so any projects being moved to that version need to be updated. Most of the changes are in the `proj.android` folder, such as `app/build.gradle`. Also, a file named `.axproj` now exists in the root of the project, which is where all the configuration goes (such as the NDK version, min SDK, etc. for Android).
 
+If you see the error, `java.lang.Exception: No installed ndk found, required 23.3.*`, then it means that you need to install NDK r23d (23.3.12186248) or higher. The Android Studio SDK Manager does *not* have this version listed, so you cannot install it from there.  Running the following command from inside the Axmol root folder will install NDK r23d:
+```
+./setup.ps1 -p android
+```
+
+Alternatively, you can read the information below on how to set the NDK version in your own project.
+
 Please take in account the following indications:
 
 The `org.axmol` namespace has changed to `dev.axmol`. In `CMakeLists.txt`:      
