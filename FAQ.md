@@ -32,7 +32,7 @@ A. They have been deprecated. Please use the Standard Template Library (STL) ins
 
 #### Q. Where are the tutorials for Axmol Engine?
 
-A. We have prepared a comprehensive list in this same wiki: [Tutorials](https://github.com/axmolengine/axmol/wiki/Tutorials).
+A. We have prepared a comprehensive list in this same Wiki: [Tutorials](https://github.com/axmolengine/axmol/wiki/Tutorials).
 
 ***
 
@@ -90,7 +90,7 @@ A. Axmol Engine include many extensions, like Spine2D or Live2D. Please check ou
 
 #### Q. How can I add external libraries or frameworks to my project?
 
-A. Please check our [Adding External Libraries and Frameworks page](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks).
+A. Please check our [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks) page.
 
 ***
 
