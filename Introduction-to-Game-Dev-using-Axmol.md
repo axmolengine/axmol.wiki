@@ -302,6 +302,34 @@ Forms:
 The full list can be found in the [API documentation](https://axmol.dev/manual/latest/dc/da6/classax_1_1_draw_node.html).
 
 
+### Tricks 'n' Tips for DrawNode
+
+#### Using different thickness on the same DrawNode object:
+You have to change the "draw behaviour" to  drawing all with polygons and scale the thickness also:
+ 
+Using `mydraw->properties.setDrawOrder(true)` draws all as polygons (also thickness = 1) but it's slower!
+
+Here are an example:
+```
+mydraw->properties.setDrawOrder(true);  // drawing all with polygons
+float _scaleFactor = Director::getInstance()->getContentScaleFactor() * 2;
+mydraw->drawLine(Vec2(200,200), Vec2(400,200), Color4B::RED, 1.0f / _scaleFactor);
+mydraw->drawLine(Vec2(200,300), Vec2(400,300), Color4B::RED, 2.0f / _scaleFactor);
+```
+A faster way is using a defined thickness array:
+```
+mydraw->properties.setDrawOrder(true);  // drawing all with polygons
+float myScaleFactor = AX_CONTENT_SCALE_FACTOR();
+float thickness[10];  /// max thickness is 9
+for (int i = 0; i < 10; i++)
+{
+    thickness[i] = (float) i / (myScaleFactor * 2);
+}
+mydraw->drawLine(Vec2(200,200), Vec2(400,200), Color4B::RED, thickness[1]);
+mydraw->drawLine(Vec2(200,300), Vec2(400,300), Color4B::RED, thickness[2]);
+```
+
+
 ## UI Nodes
 
 ### Label
