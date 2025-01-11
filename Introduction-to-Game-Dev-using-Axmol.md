@@ -305,9 +305,10 @@ The full list can be found in the [API documentation](https://axmol.dev/manual/l
 ### Tricks 'n' Tips for DrawNode
 
 #### Using different thickness on the same DrawNode object:
-You have to change the "draw behaviour" to  drawing all with polygons and scale the thickness also:
+You have to change the "draw behaviour" to  drawing all with polygons and YOU may have to scale the thickness also:
  
 Using `mydraw->properties.setDrawOrder(true)` draws all as polygons (also thickness = 1) but it's slower!
+
 
 Here are an example:
 ```
