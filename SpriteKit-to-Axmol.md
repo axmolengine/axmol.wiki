@@ -96,6 +96,8 @@ For the main part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - For concatenating strings, `fmt::format` is the most similar to `NSString stringWithFormat`.
 
+- You can add physics to your scene using `initPhysicsWorld()` and set the gravity with `getPhysicsWorld()->setGravity()`. The name `PhysicsBody` is shared in SpriteKit and Axmol, but the general values affects differently in both versions. Bodies in SpriteKit are much "lighter" by default (around 4 times), so you will have to readjust the gravity, density, friction and other values to get the same approximate results.
+
 ## Extensions
 
 There are several elements of Apple's frameworks that doesn't exists in Axmol. You can program your own solutions, but some of them are available as extensions in our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol). For example,
