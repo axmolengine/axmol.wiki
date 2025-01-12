@@ -9,7 +9,7 @@
   
   
 - **Axmol 2D physics integration API** (Cpp-Tests: Node: Physics)
-  - It using Chipmunk2D as internal 2D physics engine
+  - Axmol is using Chipmunk2D as internal 2D physics engine by default.
   - Tricks 'n' Tips 
     - Problems with `setContentSize()` see also Issue #1573
       
