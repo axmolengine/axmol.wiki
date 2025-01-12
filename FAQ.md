@@ -125,6 +125,12 @@ For desktop apps, it can be an option for the user to turn on or off at runtime.
 
 ***
 
+#### Q. When implementing normal mapping with the default shader, it doesn't work with models imported from Blender. What can I do?
+
+A. When exporting the `.fbx` file in Blender, please select the checkbox that says "Bitangent".
+
+***
+
 #### Q. How to add Axmol as a git submodule?
 
 A. After creating a new project, run the following commands:
