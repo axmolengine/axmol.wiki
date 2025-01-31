@@ -125,9 +125,15 @@ For desktop apps, it can be an option for the user to turn on or off at runtime.
 
 ***
 
-#### Q. When implementing normal mapping with the default shader, it doesn't work with models imported from Blender. What can I do?
+#### Q. (3D) When implementing normal mapping with the default shader, it doesn't work with models imported from Blender. What can I do?
 
 A. When exporting the `.fbx` file in Blender, please select the checkbox that says "Bitangent".
+
+***
+
+#### Q. (3D) Reflections looks odd when creating physically based rendering materials. What can I do?
+
+A. When creating a cubemap in Axmol, the faces automatically are converted to `RGBA8`. In order to use the radiance and irradiance cubemaps for reflections, they must be in the format `GL_RGB16F`.
 
 ***
 
