@@ -46,7 +46,7 @@ For adding extra folders inside the "Content" folder, you can write the full pat
 
 #### Q. How can I play sounds and music inside my game?
 
-A. Axmol Engine have AudioEngine as an audio player. Please include `"audio/AudioEngine.h"` in your files.
+A. Axmol Engine has AudioEngine as an audio player. Please include `"audio/AudioEngine.h"` in your files.
 
 ***
 
