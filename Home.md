@@ -1,4 +1,4 @@
-<p align="left"><a href="https://axmolengine.github.io/axmol" target="_blank" rel="noopener noreferrer"><img width="160" src="https://axmolengine.github.io/logo.png" alt="axmol logo"></a></p>
+<p align="left"><a href="https://axmol.dev/" target="_blank" rel="noopener noreferrer"><img width="160" src="https://axmol.dev/logo.png" alt="axmol logo"></a></p>
 
 # What is Axmol Engine
 
