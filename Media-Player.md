@@ -1,6 +1,6 @@
 # New MediaPlayer
 
-The new `ui::MediaPlayer`(renamed from `ui::VideoPlayer`) render video as Texture2D with designed cross-platform MediaEngine, the MediaEngine inspired from Microsoft Media Foundation `IMFMediaEngine`, the `MediaPlayer` support all native platforms.
+The new `ui::MediaPlayer`(renamed from `ui::VideoPlayer`) render video as Texture2D with designed cross-platform `MediaEngine`, the `MediaEngine` inspired from Microsoft Media Foundation `IMFMediaEngine`, the `MediaPlayer` support all native platforms.
 
 |  Target Platform      | Video Compress Format | Video Pixel Format   | Container Format | Backend            |
 |-----------------------|-----------------------|----------------------|----------------- |--------------------|
