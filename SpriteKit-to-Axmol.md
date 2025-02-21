@@ -98,6 +98,8 @@ For the most part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - You can add physics to your scene using `initPhysicsWorld()` and set the gravity with `getPhysicsWorld()->setGravity()`. The name `SKPhysicsBody` becomes `PhysicsBody` in Axmol, and although having a very similar way of setting them up, the general values affects differently in both versions. Bodies in SpriteKit are much "lighter" by default (around 4 times), so you will have to readjust the gravity, density, friction and other values to get the same approximate results.
 
+- Only `.mp3`, `.ogg` and `.wav` audio files are allowed in Axmol Engine, so you'll need to convert your `.m4a` and `.caf` files to `.ogg` or `.mp3` (we do not recommend `.wav`). Be aware sometimes some old conversion software (i.e. old versions of Audacity) may introduce sound artifacts (clicks or stutters) in your `.mp3` files.
+
 ## Extensions
 
 There are several elements of Apple's frameworks that doesn't exists in Axmol. You can program your own solutions, but some of them are available as extensions in our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol). For example,
