@@ -35,6 +35,7 @@ Videos:
 * [Arabic Text Renderer](https://github.com/DelinWorks/arabic-text-renderer-cpp-axmol)
 * [Axmol Examples](https://github.com/aismann/axmol_examples): examples of applications made with Axmol
 * [Axmol Extensions](https://github.com/paulocoutinhox/axmol-extensions): a project that aim to compile all the extensions for Axmol
+* [Axmol's Sprite Editor](https://github.com/aismann/AxmolSpriteEditor): The world's first(*) "live" Scene Editor
 * [Axmol GAF Player](https://github.com/rh101/AxmolGAFPlayer): library for playing Adobe Flash animations in Axmol Engine through [GAF](http://gafmedia.com/).     
 * [EasyJNI for Axmol](https://github.com/danialias/EasyJNI-Axmol)
 * [Game Controller Test](https://github.com/aismann/game-controller-test)
