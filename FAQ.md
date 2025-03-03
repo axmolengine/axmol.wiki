@@ -191,6 +191,15 @@ A. The ndk-r23c version of the Android NDK is the last one that can build Androi
 
 ***
 
+#### Q. How to build singed release apk or aab with axmol command line?
+
+A. 
+
+- apk: `axmol -p android -xc "-PKEY_STORE_FILE=path/to/store_file,-PKEY_STORE_PASSWORD=your_store_pass,-PKEY_ALIAS=your_key_alias,-PKEY_PASSWORD=your_key_pass"`
+- aab: `axmol -p android -aab -xc "-PKEY_STORE_FILE=path/to/store_file,-PKEY_STORE_PASSWORD=your_store_pass,-PKEY_ALIAS=your_key_alias,-PKEY_PASSWORD=your_key_pass"`
+
+***
+
 #### Q. What does the name `Axmol` stands for?
 
 A. The Axmol word structure is as follows:   
