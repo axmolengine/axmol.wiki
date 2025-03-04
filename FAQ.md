@@ -187,7 +187,7 @@ A. Create an empty file with `1k/.gitee`
 
 A. The ndk-r23c version of the Android NDK is the last one that can build Android apps that can run on devices with Android 4.2 and later. The update to the latest version may happen be when we start using the C++23 standard (expected 2026~2029+).     
 
-**UPDATE**: the branch `wip-v3` already set default ndk version to r27c and android minSDK to `21`
+**UPDATE**: the branch `wip-v3` already set default ndk version to r27c and android minSDK to `21`  
 **UPDATE**: since Axmol v2.3.0 the default NDK version is r23d, which for build 16KB page size support apps can run on new Android 15 devices.
 
 ***
