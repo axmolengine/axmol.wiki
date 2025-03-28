@@ -3,7 +3,7 @@
 ## Basic tutorials
 
 If you're a true beginner, please check the following link first! 
-* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol) _(work in progress)_
+* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol)
 
 
 External tutorials:
