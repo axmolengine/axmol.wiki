@@ -563,7 +563,7 @@ List of event listeners:
 * `EventListenerAcceleration` - responds to accelerometer events
 * `EventListenerCustom` - used to handle custom events
 
-Each of the event listeners listed above have different requirements, which make sense only within the context of that type of event.  In the future, we will cover the most commonly used events in the following sections (WIP).
+Each of the event listeners listed above have different requirements, which make sense only within the context of that type of event.  In the future, we will cover the most commonly used events in the following sections (WIP):
 
 * Handling touch-screen events       
 * Handling keyboard events       
