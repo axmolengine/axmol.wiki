@@ -1,5 +1,7 @@
 # Index
 
+*NOTE: This is a work in progress*      
+
 [**Introduction: So, you want to make a game?**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#so-you-want-to-make-a-game)   
 > [What makes up a game](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#what-makes-up-a-game)   
 > [What is the Axmol game engine?](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#what-is-the-axmol-game-engine)   
@@ -39,8 +41,6 @@
 [**Adding audio**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#adding-audio)       
 > [AudioEngine](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#audioengine)     
 
-
-*NOTE: This is a work in progress*
 
 # So, you want to make a game?
 
@@ -563,16 +563,12 @@ List of event listeners:
 * `EventListenerAcceleration` - responds to accelerometer events
 * `EventListenerCustom` - used to handle custom events
 
-Each of the event listeners listed above have different requirements, which make sense only within the context of that type of event.  We will cover the most commonly used events in the following sections.
+Each of the event listeners listed above have different requirements, which make sense only within the context of that type of event.  In the future, we will cover the most commonly used events in the following sections (WIP).
 
-## Handling touch-screen events
-WIP
-## Handling keyboard events
-WIP
-## Handling mouse events
-WIP
-## Handling accelerometer events
-WIP
+* Handling touch-screen events       
+* Handling keyboard events       
+* Handling mouse events       
+* Handling accelerometer events       
 
 # Adding audio
 
