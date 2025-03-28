@@ -20,6 +20,9 @@ External tutorials:
 - [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)    
 - [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)
 
+External tutorials:
+- [How to implement SteamInput with Axmol](https://github.com/rudiHammad/AxmolSteamInput) by RudiHammad.
+
 ## Axmol cpp-tests
 
 `cpp-tests` may be the best tutorial for Axmol Engine users. It's a demonstration of all the functionalities of the engine, all included in the source code. Please check it here:
