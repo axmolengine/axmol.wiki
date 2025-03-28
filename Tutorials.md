@@ -19,6 +19,7 @@ External tutorials:
 - [Memory Management in Axmol](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 - [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)    
 - [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)
+- [Android: Handling EGL context loss](https://github.com/axmolengine/axmol/wiki/Options-for-handling-EGL-Context-loss-on-Android)
 
 External tutorials:
 - [How to implement SteamInput with Axmol](https://github.com/rudiHammad/AxmolSteamInput) by RudiHammad.
