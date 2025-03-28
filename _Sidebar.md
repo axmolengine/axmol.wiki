@@ -20,7 +20,7 @@
 * [Sprite Sheets Tools and Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Tools-and-Formats)   
 
 ### BASIC TUTORIALS
-* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol) (WIP)
+* [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol)
 
 ### ADVANCED TUTORIALS  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
