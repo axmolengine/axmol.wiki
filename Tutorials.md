@@ -23,6 +23,7 @@ External tutorials:
 
 External tutorials:
 - [How to implement SteamInput with Axmol](https://github.com/rudiHammad/AxmolSteamInput) by RudiHammad.
+- [Setting up Axmol - Prebuild engine, VSCode and LUA debugging](https://github.com/axmolengine/axmol/discussions/1989) by Grif_on.
 
 ## Axmol cpp-tests
 
