@@ -24,6 +24,12 @@ A. We've prepared a [SpriteKit to Axmol Engine](https://github.com/axmolengine/a
 
 ***
 
+#### Q. When executing axmol Powershell scripts (e.g. `setup.ps1`) in Windows, I’m getting the error "`setup.ps1 cannot be loaded because running scripts is disabled on this system.`"
+
+A. If you downloaded and installed Axmol from a ZIP file archive, then Windows systems will place restrictions on the content of that archive. In this case, Powershell scripts that exist in the archive are not trusted by Windows, unless you set the Powershell ExecutionPolicy to allow for this, which you can read about in the [DevSetup](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md) guide.  To avoid this issue, it may be more convenient to use git and clone the axmol repository instead, since Windows will not have the same restriction on files created locally, as is the case with the git clone command. You will still need to set the Powershell ExecutionPolicy to `RemoteSigned`, which will allow Windows to run the Powershell scripts, but this policy is more secure than the one required to run scripts from the ZIP archive.
+
+***
+
 #### Q. Where are `CCString`, `CCDictonary` and many other nodes I can't find?
 
 A. They have been deprecated. Please use the Standard Template Library (STL) instead. For more deprecated nodes, please check the [Migration Guide - Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
