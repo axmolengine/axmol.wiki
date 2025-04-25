@@ -88,7 +88,7 @@ For the most part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 ## Data & others
 
-- `enumerateChildren` behavior is different to SpriteKit's `enumerateChildNodesWithName`. To make operations over groups of children, it's recommended to get them in a `std::vector` with `utils::findChildren` and then do the operations.
+- `enumerateChildren` behaviour is different to SpriteKit's `enumerateChildNodesWithName`. To make operations over groups of children, it's recommended to get them in a `std::vector` with `utils::findChildren` and then do the operations.
 
 - `UserDefaults` is almost identical to `NSUserDefaults`, but it's updated with `flush()`.
 
