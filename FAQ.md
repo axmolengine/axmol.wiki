@@ -135,6 +135,10 @@ For desktop apps, it can be an option for the user to turn on or off at runtime.
 
 A. Sometimes, when coming back to the app from the menu, the OS swaps the values for the screen height and width. 
 
+![size-issue-1](https://github.com/user-attachments/assets/5ceb1228-3999-448e-809e-bc97942a93db)      
+       
+![size-issue-2](https://github.com/user-attachments/assets/8c98156b-8fa1-4888-bb29-0516063baf8d)       
+
 To reproduce the issue, please follow these steps:
 
 Using `android:screenOrientation="sensorLandscape"` in the `AndroidManifest`, connect an Android device to your computer, and make sure the screen is locked. Run the app from Android Studio while the screen is locked on the phone. When you see that it has started in Android Studio, unlock your device, and you should see the problem. 
