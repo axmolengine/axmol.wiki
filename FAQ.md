@@ -143,7 +143,7 @@ _Actual (incorrect) output_
 
 To reproduce the issue, please follow these steps:
 
-Using `android:screenOrientation="sensorLandscape"` in the `AndroidManifest`, connect an Android device to your computer, and make sure the screen is locked. Run the app from Android Studio while the screen is locked on the phone. When you see that it has started in Android Studio, unlock your device, and you should see the problem. 
+- Using `android:screenOrientation="sensorLandscape"` in the `AndroidManifest`, connect an Android device to your computer, and make sure the screen is locked. Run the app from Android Studio while the screen is locked on the phone. When you see that it has started in Android Studio, unlock your device, and you should see the problem. 
 
 This is an issue we'll try to compensate at the engine level, but for the time being, something similar to the following code will return the view to the correct width and height. Please modify the necessary elements to adapt it based on how you handle the resolution policy.
 
