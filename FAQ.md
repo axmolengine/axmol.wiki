@@ -135,9 +135,11 @@ For desktop apps, it can be an option for the user to turn on or off at runtime.
 
 A. Sometimes, when coming back to the app from the menu, the OS swaps the values for the screen height and width. 
 
-![size-issue-1](https://github.com/user-attachments/assets/5ceb1228-3999-448e-809e-bc97942a93db)      
-       
-![size-issue-2](https://github.com/user-attachments/assets/8c98156b-8fa1-4888-bb29-0516063baf8d)       
+_Expected (correct) output_             
+![size-issue-1s](https://github.com/user-attachments/assets/f7dfd93e-00da-45ef-ae9b-a30828cfad02)      
+         
+_Actual (incorrect) output _     
+![size-issue-2s](https://github.com/user-attachments/assets/c19ff948-182e-4bab-bd3d-054992e165cc)
 
 To reproduce the issue, please follow these steps:
 
