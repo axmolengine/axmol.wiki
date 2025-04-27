@@ -131,6 +131,32 @@ For desktop apps, it can be an option for the user to turn on or off at runtime.
 
 ***
 
+#### Q. In my landscape app for Android, sometimes after coming back from the OS menu (portrait), the image is shifted to the top left. Is there something we can do?
+
+A. Sometimes, when coming back to the app from the menu, the OS swaps the values for the screen height and width. This is a problem we are trying to compensate at the engine level, but for the time being, the following code will return the view to the correct width and height.
+
+```
+void AppDelegate::applicationScreenSizeChanged(int newWidth, int newHeight) 
+{
+    if (newWidth > 0 && newHeight > 0) {
+        auto director = Director::getInstance();
+        auto glView = director->getGLView();
+        if (glView) 
+        {
+            Size frameSize = glView->getFrameSize();
+            if (!frameSize.equals(Size(newWidth, newHeight))) 
+            {
+                glView->setFrameSize(newWidth, newHeight);
+                glView->setDesignResolutionSize(designResolutionSize.width, designResolutionSize.height,
+                                                ResolutionPolicy::SHOW_ALL);
+            }
+        }
+    }
+}
+```      
+
+***
+
 #### Q. (3D) When implementing normal mapping with the default shader, it doesn't work with models imported from Blender. What can I do?
 
 A. When exporting the `.fbx` file in Blender, please select the checkbox that says "Bitangent".
