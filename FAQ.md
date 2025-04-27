@@ -131,9 +131,15 @@ For desktop apps, it can be an option for the user to turn on or off at runtime.
 
 ***
 
-#### Q. In my landscape app for Android, sometimes after coming back from the OS menu (portrait), the image is shifted to the top left. Is there something we can do?
+#### Q. In my landscape app for Android, after coming back from the background to the foreground, sometimes the image is shifted to the top left. Is there something I can do to avoid it?
 
-A. Sometimes, when coming back to the app from the menu, the OS swaps the values for the screen height and width. This is a problem we are trying to compensate at the engine level, but for the time being, the following code will return the view to the correct width and height.
+A. Sometimes, when coming back to the app from the menu, the OS swaps the values for the screen height and width. 
+
+To reproduce the issue, please follow these steps:
+
+Using `android:screenOrientation="sensorLandscape"` in the `AndroidManifest`, connect an Android device to your computer, and make sure the screen is locked. Run the app from Android Studio while the screen is locked on the phone. When you see that it has started in Android Studio, unlock your device, and you should see the problem. 
+
+This is an issue we'll try to compensate at the engine level, but for the time being, something similar to the following code will return the view to the correct width and height. Please modify the necessary elements to adapt it based on how you handle the resolution policy.
 
 ```
 void AppDelegate::applicationScreenSizeChanged(int newWidth, int newHeight) 
@@ -147,8 +153,8 @@ void AppDelegate::applicationScreenSizeChanged(int newWidth, int newHeight)
             if (!frameSize.equals(Size(newWidth, newHeight))) 
             {
                 glView->setFrameSize(newWidth, newHeight);
-                glView->setDesignResolutionSize(designResolutionSize.width, designResolutionSize.height,
-                                                ResolutionPolicy::SHOW_ALL);
+                glView->setDesignResolutionSize(designResolutionSize.width, designResolutionSize.height, 
+                                                glView->getResolutionPolicy());
             }
         }
     }
@@ -224,7 +230,7 @@ A. The ndk-r23c version of the Android NDK is the last one that can build Androi
 
 ***
 
-#### Q. How to build a release signed apk or aab using Axmol command line?
+#### Q. How to build a release signed `apk` or `aab` using Axmol command line?
 
 A. Please use the following:
 
