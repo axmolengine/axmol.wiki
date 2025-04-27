@@ -138,7 +138,7 @@ A. Sometimes, when coming back to the app from the menu, the OS swaps the values
 _Expected (correct) output_             
 ![size-issue-1s](https://github.com/user-attachments/assets/f7dfd93e-00da-45ef-ae9b-a30828cfad02)      
          
-_Actual (incorrect) output _     
+_Actual (incorrect) output_     
 ![size-issue-2s](https://github.com/user-attachments/assets/c19ff948-182e-4bab-bd3d-054992e165cc)
 
 To reproduce the issue, please follow these steps:
