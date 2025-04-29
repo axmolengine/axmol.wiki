@@ -375,7 +375,7 @@ You can change the content size dynamically, and the Scale9Sprite will adjust au
 
 ### Other UI nodes
 
-Other UI items are `Button`, `Menu`, `TextField` or `LoadingBar`.
+Other UI items are `ui::Button`, `ui::Menu`, `ui::EditBox` or `ui::LoadingBar`.
 
 ## Other nodes
 
