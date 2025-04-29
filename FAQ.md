@@ -169,6 +169,12 @@ void AppDelegate::applicationScreenSizeChanged(int newWidth, int newHeight)
 
 ***
 
+#### Q. What kind of UI node should I use for user input of important information (e.g. user and password)?
+
+A. In this case, `ui::EditBox` should be used instead of `ui::TextField` (or `ui::TextFieldEx`). Both nodes have the same function, but `ui::EditBox` is the one that has closer access to the OS and to the keyboard functions (avoiding suggestions in password inputs, for example). Maybe in the future `ui::TextFieldEx` will be updated, but so far we recommend `ui::EditBox` if you need more control.
+
+***
+
 #### Q. (3D) When implementing normal mapping with the default shader, it doesn't work with models imported from Blender. What can I do?
 
 A. When exporting the `.fbx` file in Blender, please select the checkbox that says "Bitangent".
