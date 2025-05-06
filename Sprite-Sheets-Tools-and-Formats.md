@@ -5,6 +5,7 @@ A sprite sheet (also called a "texture atlas") is a method of combining multiple
 The easier way to create sprite sheets is using tools:
 
 ### Free tools
+- [spright](https://github.com/houmain/spright). Open source, with lots of options.
 - [SpriteSheet Packer](http://amakaseev.github.io/sprite-sheet-packer/). Open source, it supports polygon packing.
 - [Free Texture Packer](http://free-tex-packer.com/app/). Web based.
 - [Free Sprite Sheet Packer](https://www.codeandweb.com/free-sprite-sheet-packer). Web based.
