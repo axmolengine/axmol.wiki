@@ -100,7 +100,7 @@ For the most part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - `UserDefaults` is almost identical to `NSUserDefaults`, but it's updated with `flush()`.
 
-- Reading .plist files is not officially supported by Axmol Engine, but you can do it anyways with `FileUtils` and `getValueMapFromFile`.
+- Reading `.plist` files is not officially supported by Axmol Engine, but you can do it anyways with `FileUtils` and `getValueMapFromFile`.
 
 - For concatenating strings, `fmt::format` is the most similar to `NSString stringWithFormat`.
 
