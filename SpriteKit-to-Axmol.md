@@ -42,7 +42,7 @@ For the most part, SpriteKit and Axmol Engine are almost identical, so a game co
       auto speedMoveSprite = Speed::create(moveSprite, 1.0f);  // Setting the base value
       speedMoveSprite->setSpeed(0.2f); // Setting the speed to a 20% of the original
 
-- In order to search for actions, you can use `setTag()` with a number. It doesn't accept a string, like SpriteKit does. If you need something easier to read, you can `#define` any number as a text, e.g. `#define MY_TAG 1`.
+- In order to search for actions, you can use `setTag()` with a number, and then `getActionByTag()`. Tags don't accept a string, like in SpriteKit. If you need something easier to read, you can `#define` any number as a text, e.g. `#define MY_TAG 1`.
 
 - The equivalent SpriteKit `runBlock` action in Axmol is `CallFunc`:
 
