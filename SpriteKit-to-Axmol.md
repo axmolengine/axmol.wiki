@@ -44,7 +44,7 @@ For the most part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - In order to search for actions, you can use `setTag()` with a number, and then `getActionByTag()`. Tags don't accept a string, like in SpriteKit. If you need something easier to read, you can `#define` any number as a text, e.g. `#define MY_TAG 1`.
 
-- The equivalent SpriteKit `runBlock` action in Axmol is `CallFunc`:
+- The equivalent too SpriteKit's `runBlock` action in Axmol is `CallFunc`:
 
       auto runBlockEquivalent = CallFunc::create([=](){
 		// Do something
