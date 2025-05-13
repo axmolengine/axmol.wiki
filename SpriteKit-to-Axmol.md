@@ -36,6 +36,14 @@ For the most part, SpriteKit and Axmol Engine are almost identical, so a game co
       auto rotateLeft = RotateTo::create(6.0f, 25.0f);  // Action to ease
       auto easeRotateLeft = EaseInOut::create(rotateLeft, 3.0f);  // Easing
 
+- In Axmol there is no `speed` modifier. Similarly to easings, if you want to modify the speed of a node, you have to wrap your original action in a `Speed` action.
+
+      auto moveSprite = MoveTo::create(2.0f, Vec2(100, 100));  // Original action
+      auto speedMoveSprite = Speed::create(moveSprite, 1.0f);  // Setting the base value
+      speedMoveSprite->setSpeed(0.2f); // Setting the speed to a 20% of the original (e.g. for a slow motion effect)
+
+- In order to search for actions, you can use `setTag()` with a number. It doesn't accepts a string, like SpriteKit does. For a more easy to read approach, you can `#define` any number as a text in your header, e.g. `#define MY_TAG 1`.
+
 - The equivalent SpriteKit `runBlock` action in Axmol is `CallFunc`:
 
       auto runBlockEquivalent = CallFunc::create([=](){
