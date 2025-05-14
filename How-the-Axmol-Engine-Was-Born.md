@@ -10,7 +10,7 @@ After three years of intensive development and collaboration with many dedicated
 - **C++ Standard:** Updated from `C++11` to `C++17`.  
 - **Platform Support:** Added Windows x64 support and modernized GL loading via glad.  
 - **Graphics Improvements:** Expanded ASTC block size options, added ETC2 support, and integrated Google ANGLE as a GLES backend for broader Windows device compatibility.  
-- **Extension Support:** Included frameworks such as FairyGUI and Live2D.  
+- **Extension Support:** Included frameworks such as FairyGUI, Live2D, ImGui and more.  
 - **Audio Unification:** Standardized the audio library across platforms using OpenAL.  
 
 Overall, about 170 modifications were implemented. Initially, I maintained the engine in an almost amateur capacity, never expecting the vast attention it would garner. As more developers joined and contributed persistently—three to five passionate contributors remain active today—the project not only thrived but also pushed past numerous challenges and moments of doubt.
