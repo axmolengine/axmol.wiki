@@ -3,7 +3,7 @@
 As the initiator of the Axmol engine, I was recently asked by the community to share the story behind its creation. Although Axmol began as a fork of cocos2d-x-4.0 and remains closely tied to its legacy, its evolution is marked by personal growth, technical innovation, and the power of community collaboration.
 
 **2019 – The Birth of Axmol**  
-In 2019, inspired by our work on Red Alert, my team and I decided to open source some of the project’s core ideas. Amidst a shifting focus by the official cocos team toward Cocos Creator, I resolved that if they stepped back, I would continue to maintain our engine. Initially dubbed engine-v5—as a continuation of cocos2d-x-4.0—only a handful of contributors (including myself) were involved. I clearly remember the excitement of adding ASTC support and resolving the purple rendering issue in the simulator. Over time, the engine’s name evolved—from engine-x to cocos-re, then ENGX, axis, axys, adxe, and finally, Axmol. After much community discussion, Axmol was cemented as the official name.
+In 2019, inspired by our work on Red Alert, my team and I decided to open source some of the project’s core ideas. Amidst a shifting focus by the official cocos team toward Cocos Creator, I resolved that if they stepped back, I would continue to maintain our engine. Initially dubbed engine-v5 as a continuation of cocos2d-x-4.0 only a handful of contributors (including myself) were involved. I clearly remember the excitement of adding ASTC support and resolving the purple rendering issue in the simulator. Over time, the engine’s name evolved from engine-x to cocos-re, then ENGX, axis, axys, adxe, and finally, Axmol. After much community discussion, Axmol was cemented as the official name.
 
 **2023 – The Milestone Release of Axmol 1.0.0**  
 After three years of intensive development and collaboration with many dedicated developers, Axmol 1.0.0 was finally released in 2023. This milestone upgrade brought significant enhancements:
@@ -12,6 +12,7 @@ After three years of intensive development and collaboration with many dedicated
 - **Graphics Improvements:** Expanded ASTC block size options, added ETC2 support, and integrated Google ANGLE as a GLES backend for broader Windows device compatibility.  
 - **Extension Support:** Included frameworks such as FairyGUI, Live2D, ImGui and more.  
 - **Audio Unification:** Standardized the audio library across platforms using OpenAL.  
+- **CICD:** Complete github actions for ci checks to ensure code quality.
 
 Overall, about 170 modifications were implemented. Initially, I maintained the engine in an almost amateur capacity, never expecting the vast attention it would garner. As more developers joined and contributed persistently—three to five passionate contributors remain active today—the project not only thrived but also pushed past numerous challenges and moments of doubt.
 
