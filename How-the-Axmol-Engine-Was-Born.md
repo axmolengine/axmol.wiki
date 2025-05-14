@@ -2,18 +2,6 @@
 
 As the initiator of the Axmol engine, I was recently asked by the community to share the story behind its creation. Although Axmol began as a fork of cocos2d-x-4.0 and remains closely tied to its legacy, its evolution is marked by personal growth, technical innovation, and the power of community collaboration.
 
-**2013 – The Early Days**  
-My journey in the game industry began in 2013 with cocos2d-x (then in its 2.x stage). With no dedicated UI editor available, I took it upon myself to develop one using WinForms—an editor that would generate C++ code for our project. Despite the project's eventual failure and my subsequent move to another company, this experience laid the technical foundation for what was to come.
-
-**2014 – A Spark of Innovation**  
-In 2014, even though my company had shifted to its own in-house engine, I still kept a close eye on cocos2d-x developments, including the new cocosstudio editor. Finding its UI editing experience unsatisfactory, I resolved to create a better alternative. Thus, in October 2014, I started developing my own UI editor in spare time—naming it x-studio365 to reflect continuous development and iteration. After many late nights, I released its first version on October 27, 2014, and continued to refine it over the following year, even as my career took me on new paths.
-
-**2015 – Facing New Challenges and Opportunities**  
-By 2015, after several interviews (and a few criticisms for not using Lua), I joined a startup as a technical partner. There, I led a small team from scratch to develop and launch game products using cocos2d-x-3.9 with Lua. Although the product was not ultimately successful, this period was pivotal. It led to the creation of my cross-platform network library yasio (now is a thredparty of Axmol), and allowed me to integrate Lua debugging into x-studio365—an improvement over existing tools like LuaStudio and the sluggish BabeLua. After nearly two years, I made the difficult decision to move on.
-
-**2017 – A Turning Point with Red Alert OL**  
-In 2017, I joined a company that would reshape my career by developing Red Alert OL—another project built on cocos2d-x, albeit using version 2.x with numerous custom modifications. I further enhanced the project by integrating my network library and continuing to advance x-studio365 (which, due to business pressures, saw its development split between work and personal time). When Red Alert launched successfully in 2018, x-studio365 became a commercial product under the new name "x-studio."
-
 **2019 – The Birth of Axmol**  
 In 2019, inspired by our work on Red Alert, my team and I decided to open source some of the project’s core ideas. Amidst a shifting focus by the official cocos team toward Cocos Creator, I resolved that if they stepped back, I would continue to maintain our engine. Initially dubbed engine-v5—as a continuation of cocos2d-x-4.0—only a handful of contributors (including myself) were involved. I clearly remember the excitement of adding ASTC support and resolving the purple rendering issue in the simulator. Over time, the engine’s name evolved—from engine-x to cocos-re, then ENGX, axis, axys, adxe, and finally, Axmol. After much community discussion, Axmol was cemented as the official name.
 
@@ -27,7 +15,7 @@ After three years of intensive development and collaboration with many dedicated
 
 Overall, about 170 modifications were implemented. Initially, I maintained the engine in an almost amateur capacity, never expecting the vast attention it would garner. As more developers joined and contributed persistently—three to five passionate contributors remain active today—the project not only thrived but also pushed past numerous challenges and moments of doubt.
 
-**Key Community Milestones:**  
+**Key Community Events:**  
 - **October 1, 2022:** The engine was officially renamed to Axmol, a name it proudly retains today.  
 - **April 23, 2023:** The Axmol Discord community was established by iAndy_HD3.  
 - **December 7, 2023:** Danialias joined as the publicity committee member on a voluntary basis.  
