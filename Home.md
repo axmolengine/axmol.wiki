@@ -55,6 +55,7 @@ Games and external extensions showcase:
  * Well maintained, with an active community of contributors.
  * Abundant documentation and tutorials available online, as much of the existing Cocos2d-x documentation is applicable to Axmol Engine with minimal modifications.
  * High performance, featuring GLES2.0+(included 3.0)/OpenGL3.3 and Metal support.
+* Powerful cross-platform build system!
 
 # Axmol Engine community
 
