@@ -1,4 +1,4 @@
-**How the Axmol Engine Was Born (WIP)**
+**A message from the initiator of Axmol (WIP)**
 
 As the initiator of the Axmol engine, I was recently asked by the community to share the story behind its creation. Although Axmol began as a fork of cocos2d-x-4.0 and remains closely tied to its legacy, its evolution is marked by personal growth, technical innovation, and the power of community collaboration.
 
