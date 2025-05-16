@@ -33,7 +33,8 @@ Overall, about 170 modifications were implemented. Initially, I maintained the e
 - **Feb 10, 2023:** codeandweb (Famous for TexturePacker) add some tutorials for Axmol: https://www.codeandweb.com/texturepacker/tutorials/axmol.
 - **April 23, 2023:** The Axmol Discord community was created by iAndy_HD3.  
 - **Jun 12, 2023:** Spine official add Axmol as 3rd party runtime to it's main website: https://esotericsoftware.com/spine-runtimes#Axmol
-- **December 7, 2023:** Danialias joined as the publicity committee member on a voluntary basis.  
+- **Sep 21, 2023:** The Axmol Reddit community was created halx99(deal211) and mantained by @danialias and @halx99
+- **December 7, 2023:** @danialias joined as the publicity committee member on a voluntary basis.  
 - **Sep 28, 2023:** Axmol was added to the runtime list of FairyGUI, see: https://github.com/axmolengine/axmol/discussions/1359
 - **January 5, 2024:** At the community’s request, a sponsorship channel was launched, despite my initial hesitations.  
 - **May 18, 2024:** @iAndyHD3 Add axmol to awsome-cpp, see: https://github.com/fffaraz/awesome-cpp?tab=readme-ov-file#game-engine
