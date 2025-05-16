@@ -3,7 +3,7 @@
 As the initiator of the Axmol engine, I was recently asked by the community to share the story behind its creation. Although Axmol began as a fork of cocos2d-x-4.0 and remains closely tied to its legacy, its evolution is marked by personal growth, technical innovation, and the power of community collaboration.
 
 2013 – The Early Days
-My journey in the game industry began in 2013 with cocos2d-x (then in its 2.x stage). With no dedicated UI editor available, I took it upon myself to develop a UI editor using c# win forms which would generate C++ code to directly. Despite the project's eventual failure and my subsequent move to another company, this experience laid the technical foundation for what was to come.
+My journey in the game industry began in 2013 with cocos2d-x (then in its 2.x stage). With no dedicated UI editor available, I developed a UI editor using c# win forms which would generate C++ code to directly. Despite the project's eventual failure and my subsequent move to another company, this experience laid the technical foundation for what was to come.
 
 2014 – A Spark of Innovation
 In 2014, even though my company had shifted to its own in-house engine, I still kept a close eye on cocos2d-x developments, including the new cocosstudio editor. Finding its UI editing experience unsatisfactory, I resolved to create a better alternative. Thus, in October 2014, I started developing my own UI editor in spare time—naming it x-studio365 to reflect continuous development and iteration. After many late nights, I released its first version on October 27, 2014, and continued to refine it over the following year, even as my career took me on new paths.
