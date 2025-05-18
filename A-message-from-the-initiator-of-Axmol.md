@@ -45,3 +45,9 @@ Overall, about 170 modifications were implemented. Initially, I maintained the e
 Now, the Axmol engine and its community have continued to grow steadily. New versions are released every one to two months, often featuring major functional updates and optimizations that enhance the engine’s capabilities.
 
 Each phase of Axmol’s journey reflects the passion, resilience, and unwavering commitment of its community. I am deeply grateful for every contribution, and I look forward to the exciting developments that the future holds.
+
+**Abount x-studio**
+
+In fact, during the development of x-studio, I used cocos2d-x as the UI editor rendering engine, and made corresponding engine-level modifications to cocos2d-x. Until Axmol was born, x-studio has been using the latest version of Axmol, including the unreleased Axmol-3.0. Therefore, the early birth of Axmol is inseparable from my experience in developing x-studio
+
+Currently, I don’t have much time to maintain Axmol and x-studio at the same time. I spend more spare time on the maintenance of the Axmol engine. Maybe when I make my next career change, I will restart the x-studio project and make it more powerful to achieve my life goals.
