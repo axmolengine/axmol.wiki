@@ -29,18 +29,18 @@ After three years of intensive development and collaboration with many dedicated
 Overall, about 170 modifications were implemented. Initially, I maintained the engine in an almost amateur capacity, never expecting the vast attention it would garner. As more developers joined and contributed persistently—three to five passionate contributors remain active today—the project not only thrived but also pushed past numerous challenges and moments of doubt.
 
 **Key Community Events:**  
-- **October 1, 2022:** The engine was officially renamed to Axmol, a name it proudly retains today.  
+- **Oct 1, 2022:** The engine was officially renamed to Axmol, a name it proudly retains today.  
 - **Feb 10, 2023:** codeandweb (Famous for TexturePacker) add some tutorials for Axmol: https://www.codeandweb.com/texturepacker/tutorials/axmol.
-- **April 23, 2023:** The Axmol Discord community was created by iAndy_HD3.  
+- **Apr 23, 2023:** The Axmol Discord community was created by iAndy_HD3.  
 - **Jun 12, 2023:** Spine official add Axmol as 3rd party runtime to it's main website: https://esotericsoftware.com/spine-runtimes#Axmol
 - **Sep 21, 2023:** The Axmol Reddit community was created halx99(deal211) and mantained by @danialias and @halx99
-- **December 7, 2023:** @danialias joined as the publicity committee member on a voluntary basis.  
+- **Dec 7, 2023:** @danialias joined as the publicity committee member on a voluntary basis.  
 - **Sep 28, 2023:** Axmol was added to the runtime list of FairyGUI, see: https://github.com/axmolengine/axmol/discussions/1359
-- **January 5, 2024:** At the community’s request, a sponsorship channel was launched, despite my initial hesitations.  
+- **Jan 5, 2024:** At the community’s request, a sponsorship channel was launched, despite my initial hesitations.  
 - **May 18, 2024:** @iAndyHD3 Add axmol to awsome-cpp, see: https://github.com/fffaraz/awesome-cpp?tab=readme-ov-file#game-engine
 - **Jan 25, 2025:** `Scorewarrior Limited` has become a new monthly platinum financial contributor to Axmol: $3000/month, No words can describe my excitement. This will be a huge assistant for the development of the axmol community.
 - **May 2, 2025:** Axmol received sponsorships totaling US$10,000 across 66 transactions, all directed solely toward essential expenditures such as purchasing the domain (axmol.dev). I even began contemplating rewarding the top 10–20 code contributors, although the funds are currently managed by the Open Source Collective.  
-- **March 16, 2025:** Noticing that the Open Source Collective's platform imposed fees as high as 10% (resulting in a \$432.30 loss on \$3000 in donations), due to my experience in developing online payment for the x-studio software, I developed an alternative PayPal sponsorship channel ([https://axmol.dev/donate/](https://axmol.dev/donate/)) with a much lower fee of only 3.43%. I sincerely hope that financial supporters will consider switching to this channel to maximize the impact of their contributions.
+- **Mar 16, 2025:** Noticing that the Open Source Collective's platform imposed fees as high as 10% (resulting in a \$432.30 loss on \$3000 in donations), due to my experience in developing online payment for the x-studio software, I developed an alternative PayPal sponsorship channel ([https://axmol.dev/donate/](https://axmol.dev/donate/)) with a much lower fee of only 3.43%. I sincerely hope that financial supporters will consider switching to this channel to maximize the impact of their contributions.
 
 Now, the Axmol engine and its community have continued to grow steadily. New versions are released every one to two months, often featuring major functional updates and optimizations that enhance the engine’s capabilities.
 
