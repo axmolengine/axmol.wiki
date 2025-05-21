@@ -26,7 +26,7 @@ A. We've prepared a [SpriteKit to Axmol Engine](https://github.com/axmolengine/a
 
 #### Q. Can I use my favorite IDE for Axmol, or I have to use Xcode / Android Studio?
 
-A. As long as your IDE supports CMake (or has extension for it), you can build and develop your Axmol game in it.
+A. As long as your IDE supports CMake (or has an extension for it), you can develop and build your Axmol game in it.
 
 ***
 
