@@ -1,5 +1,16 @@
 # Frequently Asked Questions
 
+## Index
+
+- About Axmol      
+- Installation and first steps      
+- Extensions and libraries  
+- Known issues     
+- Other general questions          
+
+
+## About Axmol
+
 #### Q. Why Axmol was born? Why a fork of Cocos2d-x? And, is it different from Cocos Creator?
 
 A. [Cocos2d-x](https://www.cocos.com/en/cocos2d-x) has not received updates since 2019, and it has been confirmed that it will no longer receive further updates, as all Cocos resources have been directed to Cocos Creator (a different engine with a visual interface, similar to Unity or Godot). Axmol serves as the solution for those who wish to continue working with Cocos2d-x in an updated manner, compatible with newer hardware, while keeping it open-source.
@@ -24,11 +35,31 @@ A. We've prepared a [SpriteKit to Axmol Engine](https://github.com/axmolengine/a
 
 ***
 
+#### Q. Where are the tutorials for Axmol Engine?
+
+A. We have prepared a comprehensive list in this same Wiki: [Tutorials](https://github.com/axmolengine/axmol/wiki/Tutorials).
+
+***
+
 #### Q. Can I use my favourite IDE for Axmol, or I have to use Xcode / Android Studio?
 
 A. As long as your IDE supports CMake (or has an extension for it), you can develop and build your Axmol game in it.
 
 ***
+
+#### Q. What kind of memory management uses Axmol?
+
+A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is a comprehensive [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management) available for reference. As of now, there are no current plans to adopt smart pointers, but we are open to proposals.
+
+***
+
+#### Q. Axmol is a C++ engine, so why there is a Lua option?
+
+A. You can choose between C++ and Lua when creating a [new project](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
+
+***
+
+## Installation and first steps
 
 #### Q. When executing axmol Powershell scripts (e.g. `setup.ps1`) in Windows, I’m getting the error "`setup.ps1 cannot be loaded because running scripts is disabled on this system.`"
 
@@ -36,15 +67,9 @@ A. If you downloaded and installed Axmol from a ZIP file archive, then Windows s
 
 ***
 
-#### Q. Where are `CCString`, `CCDictonary` and many other nodes I can't find?
+#### Q. Where are `CCString`, `CCDictonary` and many other Cocos2d-x nodes I can't find?
 
 A. They have been deprecated. Please use the Standard Template Library (STL) instead. For more deprecated nodes, please check the [Migration Guide - Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
-
-***
-
-#### Q. Where are the tutorials for Axmol Engine?
-
-A. We have prepared a comprehensive list in this same Wiki: [Tutorials](https://github.com/axmolengine/axmol/wiki/Tutorials).
 
 ***
 
@@ -101,6 +126,8 @@ Using Windows as an example, to ensure that the Visual Studio project is regener
 
 ***
 
+## Extensions and libraries
+
 #### Q. What extensions are included with Axmol, and how can I disable the ones I don't need?
 
 A. Axmol Engine include many extensions, like Spine2D or Live2D. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
@@ -113,17 +140,7 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 
 ***
 
-#### Q. What kind of memory management uses Axmol?
-
-A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is a comprehensive [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management) available for reference. As of now, there are no current plans to adopt smart pointers, but we are open to proposals.
-
-***
-
-#### Q. Axmol is a C++ engine, so why there is a Lua option?
-
-A. You can choose between C++ and Lua when creating a [new project](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
-
-***
+## Known issues
 
 #### Q. I'm experimenting some sprite jittering issues, what can I do?
 
@@ -188,17 +205,21 @@ A. In this case, `ui::EditBox` should be used instead of `ui::TextField` (or `ui
 
 ***
 
-#### Q. (3D) When implementing normal mapping with the default shader, it doesn't work with models imported from Blender. What can I do?
+## 3D related
+
+#### Q. When implementing normal mapping with the default shader, it doesn't work with models imported from Blender. What can I do?
 
 A. When exporting the `.fbx` file in Blender, please select the checkbox that says "Bitangent".
 
 ***
 
-#### Q. (3D) Reflections looks odd when creating physically based rendering materials. What can I do?
+#### Q. Reflections looks odd when creating physically based rendering materials. What can I do?
 
 A. When creating a cubemap in Axmol, the faces automatically are converted to `RGBA8`. In order to use the radiance and irradiance cubemaps for reflections, they must be in the format `GL_RGB16F`.
 
 ***
+
+## Other general questions
 
 #### Q. How to add Axmol as a git submodule?
 
