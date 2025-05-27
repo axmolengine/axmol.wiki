@@ -2,12 +2,14 @@
 
 ## Index
 
-- About Axmol      
-- Installation and first steps      
-- Extensions and libraries  
-- Known issues     
-- Other general questions          
+- [About Axmol](https://github.com/axmolengine/axmol/wiki/FAQ#about-axmol)      
+- [Installation and first steps](https://github.com/axmolengine/axmol/wiki/FAQ#installation-and-first-steps)      
+- [Extensions and libraries](https://github.com/axmolengine/axmol/wiki/FAQ#extensions-and-libraries)  
+- [Known issues](https://github.com/axmolengine/axmol/wiki/FAQ#known-issues)
+- [3D related](https://github.com/axmolengine/axmol/wiki/FAQ#3d-related)           
+- [Other general questions](https://github.com/axmolengine/axmol/wiki/FAQ#other-general-questions)              
 
+***
 
 ## About Axmol
 
@@ -199,7 +201,7 @@ void AppDelegate::applicationScreenSizeChanged(int newWidth, int newHeight)
 
 ***
 
-#### Q. What kind of UI node should I use for user input of important information (e.g. user and password)?
+#### Q. When using a `ui::TextField` for the user to input important information (e.g. user and password), the suggestion bar of the keyboard shows what the user is writing. What can I do to avoid it?
 
 A. In this case, `ui::EditBox` should be used instead of `ui::TextField` (or `ui::TextFieldEx`). Both nodes have the same function, but `ui::EditBox` is the one that has closer access to the OS and to the keyboard functions (avoiding suggestions in password inputs, for example). Maybe in the future `ui::TextFieldEx` will be updated, but so far we recommend `ui::EditBox` if you need more control.
 
