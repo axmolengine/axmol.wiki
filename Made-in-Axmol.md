@@ -43,7 +43,7 @@ Videos:
 * [Gesture Recognizers](https://github.com/danialias/axmol-gesture-recognizers): add swipe, long press, pinch, pan and tap.        
 * [HeightMap](https://github.com/solan-solan/HeightMap/tree/smooth_lod_passing)
 * [Infinite Scroll](https://github.com/danialias/InfiniteScrollNode)
-* [Live::Editor](https://github.com/aismann/LiveEditor): A scene editor for Axmol
+* [Live::Editor](https://github.com/aismann/LiveEditor): a live scene editor for Axmol
 * [LocalizedString](https://github.com/danialias/LocalizedString)
 * [SpriterPro4Axmol](https://github.com/aismann/SpriterPro4axmol)
 * [WASM Support](https://github.com/nowasm/axmol): already merged with the main repo, but this is the original.
