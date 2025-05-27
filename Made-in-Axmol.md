@@ -15,15 +15,17 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 
 ## Games and other products
 
+* [Craig of the Creek](https://play.google.com/store/apps/details?id=com.globalfun.craig.google)
 * [Flappy Bird Axmol](https://github.com/OscarLeif/FlappyBird-Axmol)
 * [Game Mania World](https://paulocoutinho.pages.dev/gamemania/home/)
 * [Grow Square](https://paulocoutinho.pages.dev/games/)
 * [Open Geometry Dash (OpenGD)](https://github.com/Open-GD/OpenGD)
+* [Powerpuff Girls: Mojo Madness](https://play.google.com/store/apps/details?id=com.globalfun.powerpuff.google.free)
+* [Puzzle of Mystralia](https://frankensoft.itch.io/puzzle-of-mystralia)
 * [Rebound](https://github.com/DelinWorks/Rebound)
 * [Simple Snake](https://github.com/aismann/SimpleSnake)
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
 * [Vigilante](https://github.com/aesophor/vigilante)
-* [Puzzle of Mystralia](https://frankensoft.itch.io/puzzle-of-mystralia)
 
 Videos:
 
@@ -35,13 +37,13 @@ Videos:
 * [Arabic Text Renderer](https://github.com/DelinWorks/arabic-text-renderer-cpp-axmol)
 * [Axmol Examples](https://github.com/aismann/axmol_examples): examples of applications made with Axmol
 * [Axmol Extensions](https://github.com/paulocoutinhox/axmol-extensions): a project that aim to compile all the extensions for Axmol
-* [Live::Editor](https://github.com/aismann/LiveEditor): The world's first(*) "live" Scene Editor
 * [Axmol GAF Player](https://github.com/rh101/AxmolGAFPlayer): library for playing Adobe Flash animations in Axmol Engine through [GAF](http://gafmedia.com/).     
 * [EasyJNI for Axmol](https://github.com/danialias/EasyJNI-Axmol)
 * [Game Controller Test](https://github.com/aismann/game-controller-test)
 * [Gesture Recognizers](https://github.com/danialias/axmol-gesture-recognizers): add swipe, long press, pinch, pan and tap.        
 * [HeightMap](https://github.com/solan-solan/HeightMap/tree/smooth_lod_passing)
 * [Infinite Scroll](https://github.com/danialias/InfiniteScrollNode)
+* [Live::Editor](https://github.com/aismann/LiveEditor): A scene editor for Axmol
 * [LocalizedString](https://github.com/danialias/LocalizedString)
 * [SpriterPro4Axmol](https://github.com/aismann/SpriterPro4axmol)
 * [WASM Support](https://github.com/nowasm/axmol): already merged with the main repo, but this is the original.
