@@ -85,12 +85,19 @@ freopen("CONIN$", "r", stdin);
 freopen("CONOUT$", "w", stdout);
 freopen("CONOUT$", "w", stderr);
 
-// since axmol-2.1.3 just use follow code instead above 4 lines, it will create a RAII object of `EmbedConsole` at current function execution line
+/* since axmol-2.1.3 just use follow code instead above 4 lines, it will create a RAII object 
+of `EmbedConsole` at current function execution line.*/
 #include "platform/win32/EmbedConsole.h"
 ```
 `AllocConsole` will create a console window every time you launch your game's executable, `freopen` directs the `stdin`, `stdout`, and `strerr` to the same console window.
 
-[//]: # (This is a markdown comment. For adding new questions, please do it from here.)
+***
+
+#### Q. How can I add new cpp classes to my project? Do I have to add them to `CMakeLists.txt`?
+
+A. The default `CMakeLists.txt` that is generated from the template project utilizes GLOB/GLOB_RECURSE, so you don't need to add a reference to the files manually in the `CMakeLists.txt`. 
+
+Using Windows as an example, to ensure that the Visual Studio project is regenerated with the references to those new source files, then you need to run the `axmol build` command you initially ran to generate the project, but this time with the `-f` parameter.  For example: `axmol build -p win32 -c -f` or `axmol -p win32 -c -f` (since build is the default command). If you don't use GLOB in your `CMakeLists.txt` ([possible reasons](https://stackoverflow.com/questions/1027247/is-it-better-to-specify-source-files-with-glob-or-each-file-individually-in-cmak)), and you add references to the source files to `CMakeLists.txt`, then you use the `axmol build` command without the `-f`: `axmol build -p win32 -c`.
 
 ***
 
