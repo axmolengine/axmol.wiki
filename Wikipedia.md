@@ -14,39 +14,6 @@ Website	[axmol.dev](https://axmol.dev)
 
 It was launched in November 2019 as a fork of [Cocos2d-x](https://en.wikipedia.org/wiki/Cocos2d) v4.0. As a result, Axmol Engine is a full [C++](https://en.wikipedia.org/wiki/C%2B%2B) engine that supports [Lua](https://en.wikipedia.org/wiki/Lua_(programming_language)) as a [scripting language](https://en.wikipedia.org/wiki/Scripting_language), and it's under [MIT License](https://en.wikipedia.org/wiki/MIT_License).
 
-# Technologies
-
-Supported platforms:
-
-- Mobile: iOS, Android
-- Desktop: Windows, Linux, macOS, tvOS
-- Console: Xbox (Universal Windows Platform)
-- Web: WebAssembly
-
-Languages:
-
-- C++
-- Lua
-
-Renderer backends:
-
-- Metal for macOS, iOS and tvOS
-- OpenGL 3.3+ for Linux, macOS and Win32
-- OpenGL ES 2.0+ for Android
-- OpenGL ES 3.0+ for iOS and tvOS
-- ANGLE GLES 3.0+ for Win32 and UWP
-- WebGL 2.0 (OpenGL ES 3.0): WASM
-
-Architectures:
-
-- iOS/tvOS (x64, arm64)
-- Android (x86, x64, armv7, arm64)
-- Windows (x86, x64)
-- Linux (x64)
-- OSX (x64, arm64)
-- UWP (x64, arm64)
-- Wasm32
-
 # Features
 
 Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
@@ -58,6 +25,37 @@ Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 - Universal Windows Platform (UWP) support for Xbox consoles.
 - Support for extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://www.live2d.jp/en/), or [FairyGUI](https://www.fairygui.com/) out of the box.
 - MediaPlayer and Windows video player support.
+
+## Supported platforms
+
+- Mobile: iOS, Android
+- Desktop: Windows, Linux, macOS, tvOS
+- Console: Xbox (Universal Windows Platform)
+- Web: WebAssembly
+
+## Languages
+
+- C++
+- Lua
+
+## Renderer backends
+
+- Metal for macOS, iOS and tvOS
+- OpenGL 3.3+ for Linux, macOS and Win32
+- OpenGL ES 2.0+ for Android
+- OpenGL ES 3.0+ for iOS and tvOS
+- ANGLE GLES 3.0+ for Win32 and UWP
+- WebGL 2.0 (OpenGL ES 3.0): WASM
+
+## Architectures
+
+- iOS/tvOS (x64, arm64)
+- Android (x86, x64, armv7, arm64)
+- Windows (x86, x64)
+- Linux (x64)
+- OSX (x64, arm64)
+- UWP (x64, arm64)
+- Wasm32
 
 # History
 
@@ -86,7 +84,7 @@ Some games made with Axmol Engine are:
 - [Powerpuff Girls: Mojo Madness](https://play.google.com/store/apps/details?id=com.globalfun.powerpuff.google.free)
 - [Total Battle](https://totalbattle.com/en/)
 
-# Sponsors
+## Sponsors
 
 - [Scorewarrior](https://scorewarrior.com/company)
 
