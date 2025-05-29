@@ -57,20 +57,20 @@ Renderer backends:
 
 # History
 
-Cocos2d-x latest version, v4.0, was released in 2019 [1][2], and since then, Cocos recommend to start new projects in their newest engine [3], called [Cocos Creator](https://www.cocos.com/en/creator). Axmol Engine was then forked from the original Cocos2d-x v4.0 by [halx99](https://github.com/halx99), a developer who has been making games in Cocos2d-x since 2013. By his words, "amidst a shifting focus by the official Cocos team towards Cocos Creator, I resolved that if they stepped back, I would continue to maintain the engine"[4]. The objective was to keep the original project updated and compatible with newer devices and technologies.
+Cocos2d-x's latest version, v4.0, was released in 2019 [1][2], and since then, Cocos recommends to start new projects in their newest engine [3], called [Cocos Creator](https://www.cocos.com/en/creator). Axmol Engine was then forked from the original Cocos2d-x v4.0 by [halx99](https://github.com/halx99), a developer who has been making games in Cocos2d-x since 2013. In his words, "amidst a shifting focus by the official Cocos team towards Cocos Creator, I resolved that if they stepped back, I would continue to maintain the engine"[4]. The objective was to keep the original project updated and compatible with newer devices and technologies.
 
-The name of the first version was "engine-v5" (as a continuation from Cocos2d-x V4.0), and ASTC support was added. Later, the name was changed to "cocos-re", then "ENGX", "axis", "axys", "adxe", and finally, "Axmol" was set as the definitive name in October 1st, 2022 [4].
+The name of the first version was "engine-v5" (as a continuation from Cocos2d-x v4.0), and ASTC support was added. Later, the name was changed to "cocos-re", then "ENGX", "axis", "axys", "adxe", and finally, "Axmol" was set as the definitive name in October 1st, 2022 [4].
 
-The official release 1.0.0. of Axmol Engine was in July 19, 2023, with the following enhancements over Cocos2d-x:
+The official release of version 1.0.0 of the Axmol Engine was on July 19, 2023, with the following enhancements over Cocos2d-x:
 
-- C++ Standard: Updated from C++11 to C++17.
-- Platform Support: Added Windows x64 support and modernized GL loading via glad.
-- Graphics Improvements: Expanded ASTC block size options, added ETC2 support, and integrated Google ANGLE as a GLES backend for broader Windows device compatibility.
-- Extension Support: Included frameworks such as FairyGUI, Live2D, ImGui and more.
-- Audio Unification: Standardized the audio library across platforms using OpenAL.
-- CICD: Complete github actions for ci checks to ensure code quality.
+- C++ standard: Updated from C++11 to C++17.
+- Platform support: Added Windows x64 support and modernized GL loading via glad.
+- Graphics improvements: Expanded ASTC block size options, added ETC2 support, and integrated Google ANGLE as a GLES backend for broader Windows device compatibility.
+- Extension support: Included frameworks such as FairyGUI, Live2D, ImGui and more.
+- Audio unification: Standardized the audio library across platforms using OpenAL.
+- CI/CD: Complete GitHub Actions for CI checks to ensure code quality.
 
-Since then, the engine evolved adding many improvements. The complete list is in the engine's [GitHub page](https://github.com/axmolengine/axmol).
+Since then, the engine has continued to evolve, adding many improvements. The complete list is available on the engine's [GitHub page](https://github.com/axmolengine/axmol).
 
 Now, Axmol Engine is regarded by some media as the future of Cocos2d-x [5][6].
 
