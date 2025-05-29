@@ -56,7 +56,7 @@ Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 - Windows x64 build support.
 - WebAssembly support for web applications.
 - Universal Windows Platform (UWP) support for Xbox consoles.
-- Supports extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://www.live2d.jp/en/), or [FairyGUI](https://www.fairygui.com/) out of the box.
+- Support for extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://www.live2d.jp/en/), or [FairyGUI](https://www.fairygui.com/) out of the box.
 - MediaPlayer and Windows video player support.
 
 # History
