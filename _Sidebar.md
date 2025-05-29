@@ -30,3 +30,4 @@
 
 ### ABOUT  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
+* [A message from the initiator of Axmol](https://github.com/axmolengine/axmol/wiki/A-message-from-the-initiator-of-Axmol)
