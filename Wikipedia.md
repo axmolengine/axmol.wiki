@@ -59,7 +59,7 @@ Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 
 # History
 
-Cocos2d-x latest version, v4.0, was released in 2019 [1][2], and since then, Cocos recommend to start new projects in their newest engine [3], called [Cocos Creator](https://www.cocos.com/en/creator). Axmol Engine was then forked from the original Cocos2d-x v4.0 by halx99. By his words, "amidst a shifting focus by the official Cocos team toward Cocos Creator, I resolved that if they stepped back, I would continue to maintain the engine"[4]. The objective was to keep the original project updated and compatible with newer devices and technologies.
+Cocos2d-x latest version, v4.0, was released in 2019 [1][2], and since then, Cocos recommend to start new projects in their newest engine [3], called [Cocos Creator](https://www.cocos.com/en/creator). Axmol Engine was then forked from the original Cocos2d-x v4.0 by [halx99](https://github.com/halx99), a Cocos2d-x developer since 2012. By his words, "amidst a shifting focus by the official Cocos team towards Cocos Creator, I resolved that if they stepped back, I would continue to maintain the engine"[4]. The objective was to keep the original project updated and compatible with newer devices and technologies.
 
 The name of the first version was "engine-v5" (as a continuation from Cocos2d-x V4.0), and ASTC support was added. Later, the name was changed to "cocos-re", then "ENGX", "axis", "axys", "adxe", and finally, "Axmol" was set as the definitive name in October 1st, 2022 [4].
 
