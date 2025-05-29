@@ -26,7 +26,7 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Simple Snake](https://github.com/aismann/SimpleSnake)
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
 * [Total Battle](https://totalbattle.com/en/)
-* [Vigilante](https://github.com/aesophor/vigilante)
+* [Requiem](https://github.com/aesophor/requiem)
 
 Videos:
 
