@@ -92,7 +92,7 @@ Some games made with Axmol Engine are:
 2. Cocos2d-x Wikipedia https://en.wikipedia.org/wiki/Cocos2d
 3. Cocos2d-x gitHub page https://github.com/cocos2d/cocos2d-x#embrace-the-future-switch-to-cocos-creator-for-a-better-experience
 4. A message from the initiator of Axmol https://github.com/axmolengine/axmol/wiki/A-message-from-the-initiator-of-Axmol
-5. C++ Game Engines in 2025, GameFromScratch https://youtu.be/IFe8oIf4bz4?si=W6jRXljFt9xDNbU-&t=1657
+5. C++ Game Engines in 2025, GameFromScratch https://youtu.be/IFe8oIf4bz4
 6. Code & Web https://www.codeandweb.com/texturepacker/knowledgebase/is-cocos2d-x-dead
 
 # External links
