@@ -26,7 +26,7 @@ After three years of intensive development and collaboration with many dedicated
 - **Audio Unification:** Standardized the audio library across platforms using OpenAL.  
 - **CICD:** Complete github actions for ci checks to ensure code quality.
 
-Overall, about 170 modifications were implemented. Initially, I maintained the engine in an almost amateur capacity, never expecting the vast attention it would garner. As more developers joined and contributed persistently—three to five passionate contributors remain active today—the project not only thrived but also pushed past numerous challenges and moments of doubt.
+Overall, about 170 modifications were implemented. Initially, I maintained the engine in an almost amateur capacity, never expecting the vast attention it would garner. As more developers joined and contributed persistently —three to five passionate contributors remain active today— the project not only thrived but also pushed past numerous challenges and moments of doubt.
 
 **Key Community Events:**       
 - **Oct 1, 2022:** The engine was officially renamed to Axmol, a name it proudly retains today.  
