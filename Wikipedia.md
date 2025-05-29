@@ -19,7 +19,7 @@ It was launched in November 2019 as a fork of [Cocos2d-x](https://en.wikipedia.o
 Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 
 - [C++20](https://en.wikipedia.org/wiki/C%2B%2B20) support.
-- Apple M1 and Android x64 support.
+- Apple Silicon and Android x64 support.
 - Windows x64 build support.
 - [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) support for web applications.
 - [Universal Windows Platform](https://en.wikipedia.org/wiki/Universal_Windows_Platform) (UWP) support for Xbox consoles.
