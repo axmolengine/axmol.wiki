@@ -23,10 +23,10 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Powerpuff Girls: Mojo Madness](https://play.google.com/store/apps/details?id=com.globalfun.powerpuff.google.free)
 * [Puzzle of Mystralia](https://frankensoft.itch.io/puzzle-of-mystralia)
 * [Rebound](https://github.com/DelinWorks/Rebound)
+* [Requiem](https://github.com/aesophor/requiem)
 * [Simple Snake](https://github.com/aismann/SimpleSnake)
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
 * [Total Battle](https://totalbattle.com/en/)
-* [Requiem](https://github.com/aesophor/requiem)
 
 Videos:
 
