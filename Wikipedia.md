@@ -23,8 +23,10 @@ Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 - Windows x64 build support.
 - [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) support for web applications.
 - [Universal Windows Platform](https://en.wikipedia.org/wiki/Universal_Windows_Platform) (UWP) support for Xbox consoles.
-- Support for extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://en.wikipedia.org/wiki/Live2D), or [FairyGUI](https://www.fairygui.com/) (among others) out of the box.
+- Support for extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://en.wikipedia.org/wiki/Live2D), or [FairyGUI](https://www.fairygui.com/) ([among others](https://github.com/axmolengine/axmol/wiki/Extensions)) out of the box.
 - MediaPlayer and Windows video player support.
+
+Some details that differentiate Axmol Engine from other engines are that it doesn't have an official visual editor. The elements are organized in "scenes" and "nodes", and they are moved through "actions", in the same way than Cocos2d-x or [SpriteKit](https://en.wikipedia.org/wiki/SceneKit). The memory management is done by [Reference Counting](https://en.wikipedia.org/wiki/Reference_counting), since the engine origins come directly from Cocos2d, written in Objective-C for iOS devices back in 2008.
 
 ## Supported platforms
 
