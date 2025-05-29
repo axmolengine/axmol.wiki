@@ -18,7 +18,7 @@ In 2017, I joined a company that would reshape my career by developing a game pr
 During 2017~2019, although our game project was based on Cocos2d-x v2.x, I always paid attention to the updates and features of Cocos2d-x on 3.x and the later release of Cocos2d-x v4.0. Amidst a shifting focus by the official Cocos team towards Cocos Creator, I resolved that if they stepped back, I would continue to maintain our engine, so I created a fork of Cocos2d-x v4.0. Initially dubbed engine-v5 as a continuation of Cocos2d-x v4.0, only a handful of contributors (including myself) were involved. I clearly remember the excitement of adding ASTC support and resolving the purple rendering issue in the simulator. Over time, the engine’s name evolved from engine-x to cocos-re, then ENGX, axis, axys, adxe, and finally, Axmol. After much community discussion, Axmol was cemented as the official name.
 
 **2023 – The Milestone Release of Axmol 1.0.0**       
-After three years of intensive development and collaboration with many dedicated developers, Axmol 1.0.0 was finally released in 2023. This milestone upgrade brought significant enhancements:
+After three years of intensive development and collaboration with many dedicated developers, Axmol 1.0.0 was finally released in July 19, 2023. This milestone upgrade brought significant enhancements:
 - **C++ Standard:** Updated from `C++11` to `C++17`.  
 - **Platform Support:** Added Windows x64 support and modernized GL loading via glad.  
 - **Graphics Improvements:** Expanded ASTC block size options, added ETC2 support, and integrated Google ANGLE as a GLES backend for broader Windows device compatibility.  
