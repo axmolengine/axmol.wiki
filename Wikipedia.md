@@ -61,7 +61,7 @@ Cocos2d-x latest version, v4.0, was released in 2019 [1][2], and since then, Coc
 
 The name of the first version was "engine-v5" (as a continuation from Cocos2d-x V4.0), and ASTC support was added. Later, the name was changed to "cocos-re", then "ENGX", "axis", "axys", "adxe", and finally, "Axmol" was set as the definitive name in October 1st, 2022 [4].
 
-The official release 1.0.0. of Axmol Engine was in 2023, with the following enhancements over Cocos2d-x:
+The official release 1.0.0. of Axmol Engine was in July 19, 2023, with the following enhancements over Cocos2d-x:
 
 - C++ Standard: Updated from C++11 to C++17.
 - Platform Support: Added Windows x64 support and modernized GL loading via glad.
