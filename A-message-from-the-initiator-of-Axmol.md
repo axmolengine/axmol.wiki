@@ -1,6 +1,8 @@
-**A message from the initiator of Axmol (WIP)**
+**A message from the initiator of Axmol**
 
-As the initiator of the Axmol engine, I was recently asked by the community to share the story behind its creation. Although Axmol began as a fork of cocos2d-x-4.0 and remains closely tied to its legacy, its evolution is marked by personal growth, technical innovation, and the power of community collaboration.
+As the initiator of the Axmol engine, I was recently asked by the community to share the story behind its creation. Although Axmol began as a fork of Cocos2d-x v4.0 and remains closely tied to its legacy, its evolution is marked by personal growth, technical innovation, and the power of community collaboration.
+
+***
 
 2013 – The Early Days
 My journey in the game industry began in 2013 with cocos2d-x-2.x (Amazing, 10+ years ago), With no dedicated UI editor available, I developed a UI editor using c# win forms which would generate C++ code to directly. Despite the project's eventual failure and my subsequent move to another company, this experience laid the technical foundation for what was to come.
@@ -12,10 +14,10 @@ In 2014, even though my company had shifted to its own in-house engine, I still 
 By 2015, after several interviews (and a few criticisms for not using Lua), I joined a startup as a technical partner. There, I led a small team from scratch to develop and launch game products using cocos2d-x-3.9 with Lua. Although the product was not ultimately successful, this period was pivotal. It led to the creation of my cross-platform network library yasio (now is a thredparty of Axmol), and allowed me to integrate Lua debugging into x-studio365—an improvement over existing tools like LuaStudio and the sluggish BabeLua. After nearly two years, I made the difficult decision to move on.
 
 2017 – A Turning Point with Red Alert OL
-In 2017, I joined a company that would reshape my career by developing a game project naming `Red Alert OL` built on cocos2d-x, albeit using version 2.x with numerous custom modifications. I further enhanced the project by integrating my network library and continuing to advance x-studio365 (which, due to business pressures, saw its development split between work and personal time). When `Red Alert OL` launched successfully in 2018, x-studio365 became a commercial product under the new name "x-studio."
+In 2017, I joined a company that would reshape my career by developing a game project naming `Red Alert OL` built on Cocos2d-x, albeit using version 2.x with numerous custom modifications. I further enhanced the project by integrating my network library and continuing to advance x-studio365 (which, due to business pressures, saw its development split between work and personal time). When `Red Alert OL` launched successfully in 2018, x-studio365 became a commercial product under the new name "x-studio."
 
 **2019 – The Birth of Axmol**  
-During 2017~2019, although our game project was based on cocos2d-x-2.x, I always paid attention to the updates and features of cocos2d-x on 3.x and the later release of cocos2d-x-4.0. Amidst a shifting focus by the official cocos team toward Cocos Creator, I resolved that if they stepped back, I would continue to maintain our engine, so I create a fork of cocos2d-x-4.0, Initially dubbed engine-v5 as a continuation of cocos2d-x-4.0 only a handful of contributors (including myself) were involved. I clearly remember the excitement of adding ASTC support and resolving the purple rendering issue in the simulator. Over time, the engine’s name evolved from engine-x to cocos-re, then ENGX, axis, axys, adxe, and finally, Axmol. After much community discussion, Axmol was cemented as the official name.
+During 2017~2019, although our game project was based on Cocos2d-x v2.x, I always paid attention to the updates and features of Cocos2d-x on 3.x and the later release of Cocos2d-x v4.0. Amidst a shifting focus by the official Cocos team towards Cocos Creator, I resolved that if they stepped back, I would continue to maintain our engine, so I created a fork of Cocos2d-x v4.0. Initially dubbed engine-v5 as a continuation of Cocos2d-x v4.0, only a handful of contributors (including myself) were involved. I clearly remember the excitement of adding ASTC support and resolving the purple rendering issue in the simulator. Over time, the engine’s name evolved from engine-x to cocos-re, then ENGX, axis, axys, adxe, and finally, Axmol. After much community discussion, Axmol was cemented as the official name.
 
 **2023 – The Milestone Release of Axmol 1.0.0**  
 After three years of intensive development and collaboration with many dedicated developers, Axmol 1.0.0 was finally released in 2023. This milestone upgrade brought significant enhancements:
@@ -46,7 +48,7 @@ Now, the Axmol engine and its community have continued to grow steadily. New ver
 
 Each phase of Axmol’s journey reflects the passion, resilience, and unwavering commitment of its community. I am deeply grateful for every contribution, and I look forward to the exciting developments that the future holds.
 
-**Abount x-studio**
+**About x-studio**
 
-During the development of x-studio, I leveraged cocos2d-x as the UI rendering engine and implemented several engine-level modifications to enhance its capabilities. Up until Axmol's inception, x-studio consistently employed the latest versions of Axmol, even integrating the unreleased Axmol-3.0. In many ways, my experience with x-studio laid the groundwork for Axmol's early evolution.
-Due to time constraints, I now focus most of my spare time on maintaining the Axmol engine, which makes it challenging to work on both projects simultaneously. Nonetheless, continuing to develop x-studio and Axmol engines are what I really like to do. 
+During the development of x-studio, I leveraged Cocos2d-x as the UI rendering engine and implemented several engine-level modifications to enhance its capabilities. Up until Axmol's inception, x-studio consistently employed the latest versions of Axmol, even integrating the unreleased Axmol-3.0. In many ways, my experience with x-studio laid the groundwork for Axmol's early evolution.
+Due to time constraints, I now focus most of my spare time on maintaining the Axmol engine, which makes it challenging to work on both projects simultaneously. Nonetheless, continuing to develop x-studio and Axmol Engine are what I really like to do. 
