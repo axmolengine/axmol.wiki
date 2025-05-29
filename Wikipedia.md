@@ -18,12 +18,12 @@ It was launched in November 2019 as a fork of [Cocos2d-x](https://en.wikipedia.o
 
 Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 
-- C++20 support.
+- [C++20](https://en.wikipedia.org/wiki/C%2B%2B20) support.
 - Apple M1 and Android x64 support.
 - Windows x64 build support.
-- WebAssembly support for web applications.
-- Universal Windows Platform (UWP) support for Xbox consoles.
-- Support for extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://www.live2d.jp/en/), or [FairyGUI](https://www.fairygui.com/) out of the box.
+- [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) support for web applications.
+- [Universal Windows Platform](https://en.wikipedia.org/wiki/Universal_Windows_Platform) (UWP) support for Xbox consoles.
+- Support for extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://en.wikipedia.org/wiki/Live2D), or [FairyGUI](https://www.fairygui.com/) out of the box.
 - MediaPlayer and Windows video player support.
 
 ## Supported platforms
@@ -33,21 +33,7 @@ Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 - Console: Xbox (Universal Windows Platform)
 - Web: WebAssembly
 
-## Languages
-
-- C++
-- Lua
-
-## Renderer backends
-
-- Metal for macOS, iOS and tvOS
-- OpenGL 3.3+ for Linux, macOS and Win32
-- OpenGL ES 2.0+ for Android
-- OpenGL ES 3.0+ for iOS and tvOS
-- ANGLE GLES 3.0+ for Win32 and UWP
-- WebGL 2.0 (OpenGL ES 3.0): WASM
-
-## Architectures
+Architectures:
 
 - iOS/tvOS (x64, arm64)
 - Android (x86, x64, armv7, arm64)
@@ -56,6 +42,16 @@ Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 - OSX (x64, arm64)
 - UWP (x64, arm64)
 - Wasm32
+
+Renderer backends:
+
+- Metal for macOS, iOS and tvOS
+- OpenGL 3.3+ for Linux, macOS and Win32
+- OpenGL ES 2.0+ for Android
+- OpenGL ES 3.0+ for iOS and tvOS
+- ANGLE GLES 3.0+ for Win32 and UWP
+- WebGL 2.0 (OpenGL ES 3.0): WASM
+
 
 # History
 
