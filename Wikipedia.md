@@ -49,20 +49,34 @@ Architectures:
 
 # Features
 
-Some improvements over Cocos2d-x are:
+Some of the features that Axmol Engine added over Cocos2d-x v4.0 are:
 
-- New MediaPlayer and Windows video player support.
-- WebAssembly support.
-- Universal Windows Platform (UWP) support for Xbox consoles.
+- C++20 support.
 - Apple M1 and Android x64 support.
 - Windows x64 build support.
-
+- WebAssembly support for web applications.
+- Universal Windows Platform (UWP) support for Xbox consoles.
+- Supports extensions like [Spine](http://esotericsoftware.com/), [Live2D](https://www.live2d.jp/en/), or [FairyGUI](https://www.fairygui.com/) out of the box.
+- MediaPlayer and Windows video player support.
 
 # History
 
-Cocos2d-x latest version, v4.0, was released in 2019 [1][2], and since then, Cocos recommend to start new projects in their newest engine [3], called [Cocos Creator](https://www.cocos.com/en/creator). Axmol Engine was forked from the original Cocos2d-x v4.0 by halx99, with the objective to keep the original project updated and compatible with newer devices and technologies.
+Cocos2d-x latest version, v4.0, was released in 2019 [1][2], and since then, Cocos recommend to start new projects in their newest engine [3], called [Cocos Creator](https://www.cocos.com/en/creator). Axmol Engine was then forked from the original Cocos2d-x v4.0 by halx99. By his words, "amidst a shifting focus by the official Cocos team toward Cocos Creator, I resolved that if they stepped back, I would continue to maintain the engine"[4]. The objective was to keep the original project updated and compatible with newer devices and technologies.
 
-Now, Axmol Engine is regarded by some media as the future of Cocos2d-x [4][5].
+The name of the first version was "engine-v5" (as a continuation from Cocos2d-x V4.0), and ASTC support was added. Later, the name was changed to "cocos-re", then "ENGX", "axis", "axys", "adxe", and finally, "Axmol" was set as the definitive name in October 1st, 2022 [4].
+
+The official release 1.0.0. of Axmol Engine was in 2023, with the following enhancements over Cocos2d-x:
+
+- C++ Standard: Updated from C++11 to C++17.
+- Platform Support: Added Windows x64 support and modernized GL loading via glad.
+- Graphics Improvements: Expanded ASTC block size options, added ETC2 support, and integrated Google ANGLE as a GLES backend for broader Windows device compatibility.
+- Extension Support: Included frameworks such as FairyGUI, Live2D, ImGui and more.
+- Audio Unification: Standardized the audio library across platforms using OpenAL.
+- CICD: Complete github actions for ci checks to ensure code quality.
+
+Since then, the engine evolved adding many improvements. The complete list is in the engine's [GitHub page](https://github.com/axmolengine/axmol).
+
+Now, Axmol Engine is regarded by some media as the future of Cocos2d-x [5][6].
 
 # Notable games
 
@@ -72,15 +86,14 @@ Some games made with Axmol Engine are:
 - [Powerpuff Girls: Mojo Madness](https://play.google.com/store/apps/details?id=com.globalfun.powerpuff.google.free)
 - [Total Battle](https://totalbattle.com/en/)
 
-
 # References
 
 1. Cocos2d-x website https://www.cocos.com/en/cocos2dx-download
 2. Cocos2d-x Wikipedia https://en.wikipedia.org/wiki/Cocos2d
 3. Cocos2d-x gitHub page https://github.com/cocos2d/cocos2d-x#embrace-the-future-switch-to-cocos-creator-for-a-better-experience
-4. C++ Game Engines in 2025, GameFromScratch https://youtu.be/IFe8oIf4bz4?si=W6jRXljFt9xDNbU-&t=1657
-5. Code & Web https://www.codeandweb.com/texturepacker/knowledgebase/is-cocos2d-x-dead
-6. [A message from the initiator of Axmol](https://github.com/axmolengine/axmol/wiki/A-message-from-the-initiator-of-Axmol)
+4. A message from the initiator of Axmol https://github.com/axmolengine/axmol/wiki/A-message-from-the-initiator-of-Axmol
+5. C++ Game Engines in 2025, GameFromScratch https://youtu.be/IFe8oIf4bz4?si=W6jRXljFt9xDNbU-&t=1657
+6. Code & Web https://www.codeandweb.com/texturepacker/knowledgebase/is-cocos2d-x-dead
 
 # External links
 
