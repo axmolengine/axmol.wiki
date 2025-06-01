@@ -1,6 +1,6 @@
 # Sprite Sheets (Texture Atlas)
 
-A sprite sheet (also called a "texture atlas") is a method of combining multiple images into a single file to improve performance and, in some cases, save memory and disk space. The key components are the combined image containing all the assets, and a text file that indicates the position of each asset (along with some additional information).   
+A [sprite sheet](https://en.wikipedia.org/wiki/Texture_atlas) (also called a "texture atlas") is a method of combining multiple images into a single file to improve performance and, in some cases, save memory and disk space. The key components are the combined image containing all the assets, and a text file that indicates the position of each asset (along with some additional information).   
 
 The easier way to create sprite sheets is using tools:
 
