@@ -17,7 +17,8 @@
 * [Extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
 * [2D Physics Engines Info](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information) 
 * [New MediaPlayer](https://github.com/axmolengine/axmol/wiki/Media-Player) 
-* [Sprite Sheets Tools and Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Tools-and-Formats)   
+* [Sprite Sheets Tools and Formats](https://github.com/axmolengine/axmol/wiki/Sprite-Sheets-Tools-and-Formats) 
+* [Particle System](https://github.com/axmolengine/axmol/wiki/Particle-System) 
 
 ### BASIC TUTORIALS
 * [Introduction to Game Dev using Axmol](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol)
