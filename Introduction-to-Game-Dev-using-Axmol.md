@@ -381,20 +381,7 @@ Other UI items are `ui::Button`, `ui::Menu`, `ui::EditBox` or `ui::LoadingBar`.
 
 ### Particles
 
-A particle system allows you to add complex effects (like explosions, fire, sparks or snow) in an easy and performant way. Axmol requires an external tool to create a `.plist` file that contains all the elements needed to describe the effect.
-
-For adding a particle emitter from a given `.plist` file:
-```
-auto myEmitter = ParticleSystemQuad::create("myEmitterFile.plist");
-
-myEmitter->setTexture(Director::getInstance()->getTextureCache()->addImage("myParticleImage.png"));
-myEmitter->setPosition(Vec2(100, 100));
-
-scene->addChild(myEmitter);
-```
-Please remember the emitter node doesn't disappear even if the particle effect itself has finished. Please make sure you remove the node with `myEmitter->removeFromParent()` after using it.
-
-A full list of the available options can be found in the [API documentation](https://axmol.dev/manual/latest/da/dbd/classax_1_1_particle_system_quad.html).
+A particle system allows you to add complex effects (like explosions, fire, sparks or snow) in an easy and performant way. If you are interested in learning more about this topic, please check [this wiki entry](https://github.com/axmolengine/axmol/wiki/Particle-System).
 
 # Actions: adding movement
 
