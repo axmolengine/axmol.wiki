@@ -9,10 +9,15 @@ Axmol has some built-in particle effects: `ParticleFire`, `ParticleFireworks`, `
 If those are not enough and you want a more tailored solutions, there are available online and native tools, both free and paid, that you can use for generate a `.plist` file to use in your game or application with `ParticleSystemQuad`:
 
 ```
-auto explosionEmitter = ParticleSystemQuad::create("MyParticle.plist");
+auto myEmitter = ParticleSystemQuad::create("myEmitterFile.plist");
+
+myEmitter->setTexture(Director::getInstance()->getTextureCache()->addImage("myParticleImage.png"));
+myEmitter->setPosition(Vec2(100, 100));
+
+scene->addChild(myEmitter);
 ```
 
-**IMPORTANT:** particle nodes don't remove themselves after the effect is finished. You'll have to do it manually.
+Please remember the emitter node doesn't disappear even if the particle effect itself has finished. Please make sure you remove the node with `myEmitter->removeFromParent()` after using it.
 
 ### Free tools
 
