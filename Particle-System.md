@@ -6,7 +6,7 @@ Axmol includes a [particle system](https://en.wikipedia.org/wiki/Particle_system
 
 Axmol has some built-in particle effects: `ParticleFire`, `ParticleFireworks`, `ParticleGalaxy`, `ParticleExplosion`, `ParticleRain` and many others. You'll find all the built-in effects in [the documentation](https://axmol.dev/manual/latest/d5/dac/classax_1_1_particle_fire.html). You can modify them in order to get the desired effect.
 
-If those are not enough and you want a more tailored solutions, there are available online and native tools, both free and paid, that you can use for generate a `.plist` file to use in your game or application with `ParticleSystemQuad`:
+If those are not enough and you want a more tailored solutions, there are available online and native tools, both free and paid, that you can use to generate a `.plist` file to use in your game or application with `ParticleSystemQuad`:
 
 ```
 auto myEmitter = ParticleSystemQuad::create("myEmitterFile.plist");
