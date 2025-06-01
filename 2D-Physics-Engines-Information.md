@@ -1,6 +1,6 @@
 # Available 2D Physics Engines
 
-- **Chipmunk2D** (DEPRECATED, will removed in axmol-v3)
+- **Chipmunk2D** (DEPRECATED. It will be removed in Axmol v3)
   - Use the class `PhysicsSpriteChipmunk2D`    
   - Check [cpp-test](https://axmol.netlify.app/wasm/cpp-tests/cpp-tests): Chipmunk2D - Basic   
   
