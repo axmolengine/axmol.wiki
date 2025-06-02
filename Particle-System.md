@@ -27,7 +27,7 @@ Please remember the emitter node doesn't disappear even if the particle effect i
 ### Paid tools
 
 - [Particle Designer](https://www.71squared.com/particledesigner) (MacOS)
-- [Particle Creator Pro](https://apps.apple.com/jp/app/particle-creator-pro/id6464330385) (MacOS, Mac App Store)
+- [Particle Creator Pro](https://www.fifthbattery.com/apps/particlecreator) (MacOS)
 
 ## Effekseer
 
