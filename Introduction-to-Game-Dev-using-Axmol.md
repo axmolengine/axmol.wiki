@@ -34,6 +34,7 @@
 [**Actions: adding movement**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions-adding-movement)
 > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
 > [Easings](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#easings)   
+> [Speed](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#speed)   
   
 [**Event System**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol#event-system)  
 > [Dispatching a custom event](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#dispatching-a-custom-event)       
@@ -508,6 +509,17 @@ mySprite->runAction(easeMoveSprite);
 ```
 The sprite will start accelerating, then it will move quickly toward its destination and finally decelerate gradually, arriving at the endpoint slowly. This will result in a less jarring, more natural animation.
 
+## Speed
+
+Similarly to easings, you can add a **Speed** action to another action in order to control the execution speed.
+
+```
+auto moveSprite = MoveTo::create(2.0f, Vec2(100, 100));  // Original action
+
+auto speedMoveSprite = Speed::create(moveSprite, 1.0f);  // Setting the base value
+
+speedMoveSprite->setSpeed(0.2f); // Setting the speed to a 20% of the original
+```
 
 # Event System
 
