@@ -25,6 +25,7 @@
 > [UI Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#ui-nodes)        
 > > [Labels](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#label)   
 > > [Scale9Sprite](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#Scale9Sprite)      
+> > [EditBox](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#EditBox)       
 > > [Other UI nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-ui-nodes)     
 
 > [Other Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-nodes)   
@@ -372,6 +373,52 @@ myButton->setCapInsets(Rect(7.0, 7.0, 1.0, 1.0));
 // Alternatively, setInsetLeft, setInsetRight, setInsetTop, setInsetBottom
 ```
 You can change the content size dynamically, and the Scale9Sprite will adjust automatically.
+
+### EditBox
+
+An **EditBox** is an UI element used for inputting text. You can use it to let your player introduce their username, or to make a complete login system. `ui::EditBox` is preferred over `ui::TextField` or `ui::TextFieldEx` because it uses the OS native elements, making it much more convenient, specially for sensitive information like passwords.
+
+It uses a Scale9Sprite as the base for the field.
+
+```
+// Scale9Sprite will act as a background for EditBox
+auto editBoxBackground = ui::Scale9Sprite::create("editBoxBackground.png");
+
+// EditBox
+auto editBox = ui::EditBox::create(Size(250, 50), editBoxBackground);
+
+// Placeholder text
+editBox->setPlaceHolder("Enter your message");
+editBox->setPlaceholderFont("MyFont.ttf", 20);
+editBox->setPlaceholderFontColor(Color3B::GRAY);
+
+// Input text
+editBox->setFont("MyFont.ttf", 20);
+editBox->setFontColor(Color3B::BLACK);
+
+editBox->setTextHorizontalAlignment(TextHAlignment::LEFT);
+
+scene->addChild(editBox);
+```
+
+In order to get the user message, just use `editBox->getText()`.
+
+Some of the modificators you can use for special fields (e.g passwords, e-mails, etc) are the following: 
+
+```
+editBox->setMaxLength(30); // For limiting the length of the input
+
+editBox->setInputMode(ui::EditBox::InputMode::SINGLE_LINE); 
+// This affects which kind of OS keyboard will appear:
+// EMAIL_ADDRESS (with an @), PHONE_NUMBER, NUMERIC (all numbers), etc.
+
+editBox->setInputFlag(ui::EditBox::InputFlag::PASSWORD);
+// PASSWORD, in order to hide passwords with dots and avoid suggestions
+// SENSITIVE, for sensitive info like credit card numbers, also avoiding suggestions
+```
+
+Note: please be aware that if you change the font of a **password** field, the dots (⚫︎⚫︎⚫︎⚫︎) might not appear, depending of the font type used. Please use a font that has the dots included, or leave the default font as is.
+
 
 ### Other UI nodes
 
