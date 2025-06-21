@@ -403,7 +403,7 @@ scene->addChild(editBox);
 
 In order to get the user message, just use `editBox->getText()`.
 
-Some of the modificators you can use for special fields (e.g passwords, e-mails, etc) are the following: 
+Some of the modificators you can use for special fields (e.g. passwords, e-mails, etc) are the following: 
 
 ```
 editBox->setMaxLength(30); // For limiting the length of the input
@@ -422,7 +422,7 @@ Note: please be aware that if you change the font of a **password** field, the d
 
 ### Other UI nodes
 
-Other UI items are `ui::Button`, `ui::Menu`, `ui::EditBox` or `ui::LoadingBar`.
+Other UI items are `ui::Button`, `ui::Menu` or `ui::LoadingBar`.
 
 ## Other nodes
 
