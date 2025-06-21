@@ -1,4 +1,4 @@
-#Tiled support in Axmol
+# Tiled support in Axmol
 
 [Tiled](https://www.mapeditor.org) is an open-source editor designed to create tile based game maps. It allows to arrange tiles from a tileset, define layers and place objects or collision shapes. Tiled saves the map in `.tmx` or `.json` format, but only `.tmx` files can be used in Axmol. 
 
