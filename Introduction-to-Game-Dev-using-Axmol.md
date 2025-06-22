@@ -439,7 +439,7 @@ You can use tile based maps created in Tiled in Axmol. To know more about this t
 
 ### MediaPlayer
 
-If you need to reproduce video inside your game or app, Axmol has included `ui::MediaPlayer`. In [this wiki entry](https://github.com/axmolengine/axmol/wiki/Media-Player) you can check the available formats for all the target platforms.
+If you need to reproduce video inside your game or app, Axmol has included `ui::MediaPlayer`. In [this wiki entry](https://github.com/axmolengine/axmol/wiki/Media-Player) you can check the available formats for all target platforms.
 
 # Actions: adding movement
 
