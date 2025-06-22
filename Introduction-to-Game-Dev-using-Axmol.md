@@ -31,7 +31,7 @@
 > [Other Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-nodes)   
 > > [Particles](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#particles)      
 > > [Tiled](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#tiled)   
-> > [Tiled](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#mediaplayer)      
+> > [MediaPlayer](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#mediaplayer)      
 
 [**Actions: adding movement**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions-adding-movement)
 > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
