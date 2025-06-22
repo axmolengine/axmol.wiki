@@ -31,6 +31,7 @@
 > [Other Nodes](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#other-nodes)   
 > > [Particles](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#particles)      
 > > [Tiled](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#tiled)   
+> > [Tiled](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#mediaplayer)      
 
 [**Actions: adding movement**](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#actions-adding-movement)
 > [Grouping actions](https://github.com/axmolengine/axmol/wiki/Introduction-to-Game-Dev-using-Axmol/#grouping-actions)      
@@ -435,6 +436,10 @@ A particle system allows you to add complex effects (like explosions, fire, spar
 ### Tiled
 
 You can use tile based maps created in Tiled in Axmol. To know more about this topic, please check [this wiki entry](https://github.com/axmolengine/axmol/wiki/Tiled).
+
+### MediaPlayer
+
+If you need to reproduce video inside your game or app, Axmol has included `ui::MediaPlayer`. In [this wiki entry](https://github.com/axmolengine/axmol/wiki/Media-Player) you can check the available formats for all the target platforms.
 
 # Actions: adding movement
 
