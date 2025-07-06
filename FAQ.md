@@ -153,6 +153,8 @@ A. Android now requires that all `.so` files (e.g. `libc++_shared.so`) to be com
 
 Compiling an Axmol app using the command `zipalign -c -P 16 -v 4 APK_NAME.apk` (provided by Google official docs [here](https://developer.android.com/guide/practices/page-sizes#ndk-build)) tested successfully, but the Android Studio warning keep appearing nevertheless. Please check [the official Google docs](https://developer.android.com/guide/practices/page-sizes#ndk-build) for extra information.
 
+***
+
 #### Q. I'm experimenting some sprite jittering issues, what can I do?
 
 A. You can try to turn on `vsync` (`OFF` by default up to v2.1.5, `ON` by default fom 2.2.0 onwards - Check [#2118](https://github.com/axmolengine/axmol/pull/2118)). 
