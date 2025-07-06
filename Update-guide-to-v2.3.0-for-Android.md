@@ -116,3 +116,5 @@ android {
         }
     }
 ```
+
+**UPDATE:** now all the Android apps should be compiled with a 16 KB page aligment. Please check [this FAQ entry](https://github.com/axmolengine/axmol/wiki/FAQ#q-android-studio-gives-me-the-warning-android-16-kb-alignment-apk-name-is-not-compatible-with-16-kb-devices-what-should-i-do).
