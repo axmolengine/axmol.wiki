@@ -148,10 +148,12 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 
 A. Android now requires that all `.so` files (e.g. `libc++_shared.so`) to be compiled with 16 KB page alignment as seen [here](https://developer.android.com/guide/practices/page-sizes). Axmol Engine versions before v2.3.0 are 4 KB, so it's recommended to update. By default, Axmol's dynamic link to C++ is standard on Android, so there's two actions to take:
 
-- Update the NDK to r23d+ (which is contains 16 KB aligned `libc++_shared.so`), since previous NDKs are 4K aligned, and
+- Update the NDK to r23d+ (which is contains 16 KB aligned `libc++_shared.so`), since previous NDKs are 4K aligned
 - Compile with extra link flags in order to ensure the build `.so` files are 16K aligned
 
-Compiling an Axmol app using the command `zipalign -c -P 16 -v 4 APK_NAME.apk` (provided by Google official docs [here](https://developer.android.com/guide/practices/page-sizes#ndk-build)) tested successfully, but the Android Studio warning keep appearing nevertheless. Please check [the official Google docs](https://developer.android.com/guide/practices/page-sizes#ndk-build) for extra information.
+Compiling an Axmol app using the command `zipalign -c -P 16 -v 4 APK_NAME.apk` (provided by Google official docs [here](https://developer.android.com/guide/practices/page-sizes#ndk-build)) tested successfully, but the Android Studio warning keep appearing nevertheless, so it might be an Android Studio bug. 
+
+An extra way to verify if everything is correct is to install the Axmol `.apk` in an Android emulator aligned to 16 KB. Please check [the official Google docs](https://developer.android.com/guide/practices/page-sizes) for extra information.
 
 ***
 
