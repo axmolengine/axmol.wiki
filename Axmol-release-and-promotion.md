@@ -3,7 +3,7 @@
 1. Commiting change log, commit message `Version x.x.x`, the ci will auto publish to github release page
 2. Edit github release page, add financial sponsors list
 
-## promotion on simplified chinese by @halx99
+## Promotion to simplified chinese community by @halx99
 
 1. Save release notes to local file: release-x-x-x-cn.md
 2. Download package from github release, and upload to bandu cloud disk
@@ -13,7 +13,7 @@
 6. Publish to `oschina`, `weixin public platform` maintained by `simdsoft`, `blog.csdn.net`, `zhihu`, `tencent cloud developer community`, `juejin.cn`
 7. Share publish to `wexin moments`, `sina webo`
 
-## promotion on english
+## Promotion to english community
 
 1. Publish new release to Axmol discord community channel `axmol-updates`: https://discord.com/channels/1099599084895088670/1129454370061308005 by @halx99
 2. Publish new release to Axmol subredit community: https://www.reddit.com/r/axmol by @danialias
