@@ -153,7 +153,7 @@ A. Android now requires all `.so` files (e.g. `libc++_shared.so`) to be compiled
 
 Compiling an Axmol app using the command `zipalign -c -P 16 -v 4 APK_NAME.apk` (provided by Google official docs [here](https://developer.android.com/guide/practices/page-sizes#ndk-build)) tested successfully, but the Android Studio warning keep appearing nevertheless, so it might be an Android Studio bug. 
 
-An extra way to verify if everything is correct is to install the Axmol `.apk` in an Android emulator aligned to 16 KB. Please check [the official Google docs](https://developer.android.com/guide/practices/page-sizes) for extra information.
+An extra way to verify if everything is correct is to install the Axmol `.apk` in an Android emulator aligned to 16 KB. Please check [the official Google docs](https://developer.android.com/guide/practices/page-sizes#test) for extra information about this.
 
 ***
 
