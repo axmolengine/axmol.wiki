@@ -4,7 +4,7 @@ All the extension are active by default unless otherwise stated.
 
 - **FairyGUI**: user Interface ([Website](https://www.fairygui.com) - [FairyGUI tests](https://axmol.netlify.app/wasm/fairygui-tests/fairygui-tests))
 - **ImGUI**: user Interface ([Website](https://libgdx.com/wiki/graphics/2d/imgui))
-- **Spine**: animation ([Readme](https://github.com/axmolengine/axmol/blob/dev/extensions/spine/README.md) / [Website](http://esotericsoftware.com))
+- **Spine**: animation ([Readme](https://github.com/EsotericSoftware/spine-runtimes/blob/3e0471787ae839ae6603a1285aa36cefeedd0f64/spine-cocos2dx/README.md) / [Website](http://esotericsoftware.com))
 - **Live2D**: animation ([Readme-JA](https://github.com/axmolengine/axmol/blob/dev/extensions/Live2D/Framework/README.md) / [English Community](https://community.live2d.com)) - OFF by default
 - **Effekseer**: particle creator ([Website](https://effekseer.github.io/en/)) - OFF by default
 - **Physics Nodes** ([Axmol Wiki page](https://github.com/axmolengine/axmol/wiki/2D-Physics-Engines-Information))
