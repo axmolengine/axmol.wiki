@@ -132,7 +132,7 @@ Using Windows as an example, to ensure that the Visual Studio project is regener
 
 #### Q. What extensions are included with Axmol, and how can I disable the ones I don't need?
 
-A. Axmol Engine include many extensions, like Spine2D or Live2D. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
+A. Axmol Engine include many extensions, like Spine or Live2D. Please check our [Extensions Wiki page](https://github.com/axmolengine/axmol/wiki/Extensions).
 
 ***
 
