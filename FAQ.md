@@ -69,6 +69,12 @@ A. If you downloaded and installed Axmol from a ZIP file archive, then Windows s
 
 ***
 
+#### Q. In MacOS, When opening the project in Xcode and clicking over any file, I get a message indicating I have no permission to access it. Why is this happening?
+
+A. You probably have your project inside the Documents folder. Go to `Settings` -> `Privacy & Security` -> `Files & Folders`, and under Xcode, activate the toggle `Documents folder`. The process is the same for any other OS protected folder (e.g. Desktop).
+
+***
+
 #### Q. Where are `CCString`, `CCDictonary` and many other Cocos2d-x nodes I can't find?
 
 A. They have been deprecated. Please use the Standard Template Library (STL) instead. For more deprecated nodes, please check the [Migration Guide - Renamed Types section](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide#renamed-types).
