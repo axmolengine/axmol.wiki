@@ -71,7 +71,7 @@ A. If you downloaded and installed Axmol from a ZIP file archive, then Windows s
 
 #### Q. In MacOS, when opening the project in Xcode and clicking over any file, I get a message indicating I have no permission to access it. Why is this happening?
 
-A. You probably have your project inside the Documents folder. Go to `Settings` -> `Privacy & Security` -> `Files & Folders`, and under Xcode, activate the toggle `Documents folder`. The process is the same for any other OS protected folder (e.g. Desktop).
+A. You probably have your project inside the Documents folder. Go to `Settings` -> `Privacy & Security` -> `Files & Folders`, and under `Xcode`, activate the toggle `Documents folder`. The process is the same for any other OS protected folder (e.g. Desktop).
 
 ***
 
