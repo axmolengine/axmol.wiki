@@ -126,6 +126,10 @@ of `EmbedConsole` at current function execution line.*/
 
 ***
 
+#### Q. I can't build my app for wasm platform on macOS, and report error: `tool or SDK not found`
+
+A. Usually, caused by your python3 installed by brew, execute `brew uninstall --force python@3.13`, then install from official: https://www.python.org/downloads/macos/
+
 #### Q. How can I add new cpp classes to my project? Do I have to add them to `CMakeLists.txt`?
 
 A. The default `CMakeLists.txt` that is generated from the template project utilizes GLOB/GLOB_RECURSE, so you don't need to add a reference to the files manually in the `CMakeLists.txt`. 
