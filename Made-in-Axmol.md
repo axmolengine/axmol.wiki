@@ -48,6 +48,7 @@ Videos:
 * [LocalizedString](https://github.com/danialias/LocalizedString)
 * [SpriterPro4Axmol](https://github.com/aismann/SpriterPro4axmol)
 * [WASM Support](https://github.com/nowasm/axmol): already merged with the main repo, but this is the original.
+* [PostEffectDemo](https://github.com/rh101/PostEffectDemo)
 
 ## Forks of Axmol
 
