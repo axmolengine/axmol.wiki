@@ -5,3 +5,5 @@
 - axmol/rhi/metal
 
 ## d3d11 in v3
+
+Status: 99% of cpp-tests works
