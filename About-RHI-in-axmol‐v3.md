@@ -1,4 +1,4 @@
-## RHI implemention list
+## RHI list
 
 - axmol/rhi/d3d11
 - axmol/rhi/opengl
