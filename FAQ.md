@@ -126,10 +126,6 @@ of `EmbedConsole` at current function execution line.*/
 
 ***
 
-#### Q. I can't build my app for wasm platform on macOS, and report error: `tool or SDK not found`
-
-A. Usually, caused by your python3 installed by brew, execute `brew uninstall --force python@3.13`, then install from official: https://www.python.org/downloads/macos/
-
 #### Q. How can I add new cpp classes to my project? Do I have to add them to `CMakeLists.txt`?
 
 A. The default `CMakeLists.txt` that is generated from the template project utilizes GLOB/GLOB_RECURSE, so you don't need to add a reference to the files manually in the `CMakeLists.txt`. 
@@ -153,6 +149,12 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 ***
 
 ## Known issues
+
+#### Q. In MacOS, I can't build my app for wasm, getting the error `tool or SDK not found`.
+
+A. Usually this is caused when python3 is installed using brew. Please execute `brew uninstall --force python@3.13` in your terminal, then install Python directly from the [official website](https://www.python.org/downloads/macos/).
+
+***
 
 #### Q. Android Studio gives me the warning `Android 16 KB alignment: APK (name) is not compatible with 16 KB devices`. What should I do? 
 
