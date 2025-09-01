@@ -43,7 +43,7 @@ Architectures:
 - Linux (x64)
 - OSX (x64, arm64)
 - UWP (x64, arm64)
-- Wasm32
+- Wasm32, Wasm64
 
 Renderer backends:
 
@@ -51,6 +51,7 @@ Renderer backends:
 - OpenGL 3.3+ for Linux, macOS and Win32
 - OpenGL ES 2.0+ for Android
 - OpenGL ES 3.0+ for iOS and tvOS
+- D3D11 for Win32 and WinUWP (since axmol v3)
 - ANGLE GLES 3.0+ for Win32 and UWP
 - WebGL 2.0 (OpenGL ES 3.0): WASM
 
