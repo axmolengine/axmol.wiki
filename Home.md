@@ -72,7 +72,7 @@ Please join us!
  * Supports UWP (Xbox portability)
  * Supports WebAssembly
  * New MediaPlayer via videotexture streaming render
- * OpenGL3.3 core profile and GLES3.0 with new shader workflow aka glslcc
+ * OpenGL3.3 core profile and GLES3.0 with new shader workflow aka axslcc
  * Lots of new extensions
 
 [Axmol vs Cocos2d-x comparison](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) / [Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md)
