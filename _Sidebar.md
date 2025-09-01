@@ -29,6 +29,7 @@
 * [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)     
 * [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)     
 * [Android: Handling EGL context loss](https://github.com/axmolengine/axmol/wiki/Options-for-handling-EGL-Context-loss-on-Android)
+* [SDF Text Rendering Guide](https://github.com/axmolengine/axmol/wiki/SDF-text-rendering)
 
 ### ABOUT  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
