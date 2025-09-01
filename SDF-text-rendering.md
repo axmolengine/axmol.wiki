@@ -15,7 +15,6 @@
 
 - **SDF texture resolution**: Larger `outlineSize` values may exceed the precision of the SDF texture, leading to blurry or distorted edges.
 - **Font size**: Applying a large outline to small fonts can cause the outline to overwhelm the glyphs.
-- **Shader implementation**: Different SDF shaders handle outlines differently—some allow dynamic scaling, others impose strict limits.
 - **Performance impact**: Bigger outlines can increase GPU load, especially when rendering lots of text.
 
 ---
@@ -24,7 +23,4 @@
 
 If you're encountering issues like edge distortion or unclear strokes, try the following:
 
-- Start with `outlineSize = 1.0` and gradually increase;
-- Ensure your SDF texture has enough padding around glyphs;
-- Check if your shader clamps or scales `outlineSize` internally;
-- Consider using mipmaps or multi-channel SDF (MSDF) for higher precision.
+- Start with `outlineSize = 1.0` and gradually increase.
