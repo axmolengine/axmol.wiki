@@ -12,7 +12,7 @@ The v3 of Axmol Engine is still in active development, so if you need a stable r
 
 ## D3D11 in v3
 
-As of Aug.9, 2025, the works for developing D3D11 backend for Axmol started. As of now, 99% of cpp-tests now pass under the new D3D11 RHI.
+On Aug. 9, 2025, the works for developing D3D11 backend for Axmol started; as of now, 99% of cpp-tests now pass under the new D3D11 RHI.
 
 ## Performance Tests
 
