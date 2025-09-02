@@ -1,12 +1,18 @@
+# About Axmol v3
+
+The v3 of Axmol Engine is still in active development, so if you need a stable release that works out of box then please use v2 versions. But if you want to play around with v3 and its new features, then this page will help you.
+
+***
+
 ## RHI list
 
-- axmol/rhi/d3d11
-- axmol/rhi/opengl
-- axmol/rhi/metal
+- `axmol/rhi/d3d11`
+- `axmol/rhi/opengl`
+- `axmol/rhi/metal`
 
-## d3d11 in v3
+## D3D11 in v3
 
-As of Aug.9, 2025, I began developing the D3D11 backend for Axmol. The result: 99% of cpp-tests now pass under the new D3D11 RHI.
+As of Aug.9, 2025, the works for developing D3D11 backend for Axmol started. As of now, 99% of cpp-tests now pass under the new D3D11 RHI.
 
 ## Performance Tests
 
@@ -17,16 +23,15 @@ Test ENV:
 - CPU: 13th Gen Intel(R) Core(TM) i9-13900HX   2.20 GHz
 - RAM: 64.0 GB (63.7 GB usable) 4800Mhz
 
----
-Test Results
+### Test Results
 
-### Triangle Rendering Count at 42 FPS
+#### Triangle Rendering Count at 42 FPS
 
 - **axmol-3.0.0 on D3D11**: 621,792 triangles  
 - **axmol-3.0.0 on ANGLE**: 547,362 triangles  
 - **axmol-2.8.0 on ANGLE**: 568,871 triangles  
 
-### Performance Improvement of axmol-3.0.0 on D3D11
+#### Performance Improvement of axmol-3.0.0 on D3D11
 
 - Compared to **axmol-3.0.0 on ANGLE**:  
   \[
@@ -51,8 +56,7 @@ Test Results
 - axmol-3.0.0 on d3d11 directly  
 <img width="488" height="346" alt="axmol-3 0-d3d11" src="https://github.com/user-attachments/assets/8046e04a-cd3d-4e02-bfe4-66244c21c98b" />
 
-## FAQ v3
+## FAQ for v3
 
-### How to switch render api to d3d11 for winuwp & win32?
-A. By default, winuwp & win32 will use GLES 300 vendered by Google ANGLE, now in axmol-v3, you can specify a new cmake option `-DAX_RENDER_API=d3d`
-to forcing switch render api to `d3d11` insetad `opengl`
+#### Q. For WinUWP and Win32, how to switch the render API to D3D11?      
+A. By default, WinUWP & Win32 will use GLES 300 rendered by Google ANGLE, but now in Axmol v3 you can specify a new Cmake option `-DAX_RENDER_API=d3d` to force the switch of the render API from `opengl` to `d3d11`.
