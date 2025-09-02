@@ -59,4 +59,4 @@ Test ENV:
 ## FAQ for v3
 
 #### Q. For WinUWP and Win32, how to switch the render API to D3D11?      
-A. By default, WinUWP & Win32 will use GLES 300 rendered by Google ANGLE, but now in Axmol v3 you can specify a new Cmake option `-DAX_RENDER_API=d3d` to force the switch of the render API from `opengl` to `d3d11`.
+A. By default, WinUWP & Win32 will use GLES 300 rendered by Google ANGLE, but now in Axmol v3 you can specify a new CMake option `-DAX_RENDER_API=d3d` to force the switch of the render API from `opengl` to `d3d11`.
