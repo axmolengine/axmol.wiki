@@ -32,6 +32,6 @@
 * [SDF Text Rendering Guide](https://github.com/axmolengine/axmol/wiki/SDF-text-rendering)
 
 ### ABOUT
-* [About Axmol v3](https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3)  
+* [About the upcoming Axmol v3](https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3)  
 * [How to Contribute - Donate](https://github.com/axmolengine/axmol/wiki/How-to-contribute-%E2%80%90-Donate)
 * [A message from the initiator of Axmol](https://github.com/axmolengine/axmol/wiki/A-message-from-the-initiator-of-Axmol)
