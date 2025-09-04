@@ -31,6 +31,12 @@ A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/
 
 ***
 
+#### Q. How to run lua-tests?
+
+A. lua-tests share same resource with cpp-tests, please build cpp-tests first to ensure shader resources were compiled to target platform properly.
+
+***
+
 #### Q. I have a SpriteKit project. Can I convert it to Axmol Engine?
 
 A. We've prepared a [SpriteKit to Axmol Engine](https://github.com/axmolengine/axmol/wiki/SpriteKit-to-Axmol) guide in the Wiki for your reference.
