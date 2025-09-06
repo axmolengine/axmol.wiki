@@ -151,15 +151,24 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 
 ## Building
 
-#### Q. In MacOS, I can't build my app for wasm, getting the error `tool or SDK not found`.
+#### Q. How to build a release signed `apk` or `aab` using Axmol command line?
 
-A. Usually this is caused when python3 is installed using brew. Please execute `brew uninstall --force python@3.13` in your terminal, then install Python directly from the [official website](https://www.python.org/downloads/macos/).
+A. Please use the following:
+
+- apk: `axmol -p android -xc "-PKEY_STORE_FILE=path/to/store_file,-PKEY_STORE_PASSWORD=your_store_pass,-PKEY_ALIAS=your_key_alias,-PKEY_PASSWORD=your_key_pass"`
+- aab: `axmol -p android -aab -xc "-PKEY_STORE_FILE=path/to/store_file,-PKEY_STORE_PASSWORD=your_store_pass,-PKEY_ALIAS=your_key_alias,-PKEY_PASSWORD=your_key_pass"`
 
 ***
 
-#### Q. For Android, I can't build the APK in Powershell 5, what can I do?
+#### Q. For Android, I can't build the `apk` in Powershell 5, what can I do?
 
-A. Using Powershell 5 is not recommended since it can't uncompress cmdlinetools zip during the setup for Android, so please use Powershell 7.
+A. Using Powershell 5 is not recommended since it can't uncompress `cmdlinetools` zip during the setup for Android, so please use Powershell 7.
+
+***
+
+#### Q. In MacOS, I can't build my app for wasm, getting the error `tool or SDK not found`.
+
+A. Usually this is caused when python3 is installed using brew. Please execute `brew uninstall --force python@3.13` in your terminal, then install Python directly from the [official website](https://www.python.org/downloads/macos/).
 
 ***
 
@@ -315,15 +324,6 @@ A. The ndk-r23c version of the Android NDK is the last one that can build Androi
 
 **UPDATE**: the branch `wip-v3` already set default ndk version to r27c and android minSDK to `21`  
 **UPDATE**: since Axmol v2.3.0 the default NDK version is r23d, which for build 16KB page size support apps can run on new Android 15 devices.
-
-***
-
-#### Q. How to build a release signed `apk` or `aab` using Axmol command line?
-
-A. Please use the following:
-
-- apk: `axmol -p android -xc "-PKEY_STORE_FILE=path/to/store_file,-PKEY_STORE_PASSWORD=your_store_pass,-PKEY_ALIAS=your_key_alias,-PKEY_PASSWORD=your_key_pass"`
-- aab: `axmol -p android -aab -xc "-PKEY_STORE_FILE=path/to/store_file,-PKEY_STORE_PASSWORD=your_store_pass,-PKEY_ALIAS=your_key_alias,-PKEY_PASSWORD=your_key_pass"`
 
 ***
 
