@@ -151,7 +151,7 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 
 ## Building
 
-#### Q. How to build a release signed `apk` or `aab` using Axmol command line?
+#### Q. For Android, how to build a release signed `apk` or `aab` using Axmol command line?
 
 A. Please use the following:
 
