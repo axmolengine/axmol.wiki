@@ -4,7 +4,8 @@
 
 - [About Axmol](https://github.com/axmolengine/axmol/wiki/FAQ#about-axmol)      
 - [Installation and first steps](https://github.com/axmolengine/axmol/wiki/FAQ#installation-and-first-steps)      
-- [Extensions and libraries](https://github.com/axmolengine/axmol/wiki/FAQ#extensions-and-libraries)  
+- [Extensions and libraries](https://github.com/axmolengine/axmol/wiki/FAQ#extensions-and-libraries) 
+- [Building](https://github.com/axmolengine/axmol/wiki/FAQ#building) 
 - [Known issues](https://github.com/axmolengine/axmol/wiki/FAQ#known-issues)
 - [3D related](https://github.com/axmolengine/axmol/wiki/FAQ#3d-related)           
 - [Other general questions](https://github.com/axmolengine/axmol/wiki/FAQ#other-general-questions)              
@@ -28,18 +29,6 @@ A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2
 #### Q. I have a Cocos2d-x project. Can I convert it to Axmol Engine?
 
 A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide) in the Wiki for your reference.
-
-***
-
-#### Q. I can't build android apk in powershell 5, how to do?
-
-A. The powersehll 5 is not recommand, and can't uncompress cmdlinetools zip during setup for android, so please use powershell 7
-
-***
-
-#### Q. How to run lua-tests?
-
-A. lua-tests share same resource with cpp-tests, please build cpp-tests first to ensure shader resources were compiled to target platform properly.
 
 ***
 
@@ -160,13 +149,27 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 
 ***
 
-## Known issues
+## Building
 
 #### Q. In MacOS, I can't build my app for wasm, getting the error `tool or SDK not found`.
 
 A. Usually this is caused when python3 is installed using brew. Please execute `brew uninstall --force python@3.13` in your terminal, then install Python directly from the [official website](https://www.python.org/downloads/macos/).
 
 ***
+
+#### Q. For Android, I can't build the APK in Powershell 5, what can I do?
+
+A. Using Powershell 5 is not recommended since it can't uncompress cmdlinetools zip during the setup for Android, so please use Powershell 7.
+
+***
+
+#### Q. How can I run `lua-tests`?
+
+A. `lua-tests` share resources with `cpp-tests`, so please build `cpp-tests` first to ensure the shader resources are compiled properly for the target platform.
+
+***
+
+## Known issues
 
 #### Q. Android Studio gives me the warning `Android 16 KB alignment: APK (name) is not compatible with 16 KB devices`. What should I do? 
 
