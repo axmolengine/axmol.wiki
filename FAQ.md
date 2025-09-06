@@ -31,6 +31,12 @@ A. Of course. We've prepared a [Migration Guide](https://github.com/axmolengine/
 
 ***
 
+#### Q. I can't build android apk in powershell 5, how to do?
+
+A. The powersehll 5 is not recommand, and can't uncompress cmdlinetools zip during setup for android, so please use powershell 7
+
+***
+
 #### Q. How to run lua-tests?
 
 A. lua-tests share same resource with cpp-tests, please build cpp-tests first to ensure shader resources were compiled to target platform properly.
