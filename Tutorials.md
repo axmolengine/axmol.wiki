@@ -34,7 +34,7 @@ External tutorials:
 
 All the source code is available, so anyone can open the files and check how it's done. 
 
-For compiling, open a terminal, navigate to the `tests/cpp-tests` folder, and use the `axmol build ...` command that is relevant for the platform you want to target. [More instructions about installing here](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md).
+For compiling, open a terminal, navigate to the `tests/cpp-tests` folder, and use the `axmol build ...` command that is relevant for the platform you want to target. [More instructions about installing here](https://github.com/axmolengine/axmol/blob/dev/v3/docs/DevSetup.md).
 
 Run it, see how things work, and then read the code to figure out how things are done. It's all in there.
 
