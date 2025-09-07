@@ -193,6 +193,25 @@ An extra way to verify if everything is correct is to install the Axmol `.apk` i
 
 ***
 
+#### Q. On Android, when using 3 or more simultaneous touch points, `touchEnd` or `touchCancel` events are not received. Is this an Axmol bug?
+
+A. No. This is caused by the Android system intercepting certain multi-touch gestures at the OS level. On many devices and OEM ROMs (e.g., Xiaomi, OPPO, vivo, Huawei), three-finger gestures such as screenshot or split-screen are handled by the system before the events reach your app. When this happens:
+
+- The system may send an `ACTION_CANCEL` to your app for the current touches, or
+- It may consume the events entirely, so no `touchEnd` or `touchCancel` is dispatched to the app.
+
+This is a system limitation, not an Axmol Engine bug.
+
+**Workarounds:**
+- Avoid binding critical gameplay actions to 3+ finger gestures.
+- Provide in-app guidance for users to disable system three-finger gestures in device settings if possible.
+- Listen for `touchCancel` in your code and clean up active touches to prevent stuck states.
+- If you control the native layer, you can attempt to intercept multi-touch in `Activity`/`View`, but many ROMs intercept too early for this to work reliably.
+
+Since this behavior is enforced by the Android OS or OEM firmware, there is no universal fix that can be applied from within Axmol.
+
+***
+
 #### Q. I'm experimenting some sprite jittering issues, what can I do?
 
 A. You can try to turn on `vsync` (`OFF` by default up to v2.1.5, `ON` by default fom 2.2.0 onwards - Check [#2118](https://github.com/axmolengine/axmol/pull/2118)). 
