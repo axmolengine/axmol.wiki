@@ -108,7 +108,7 @@ The Axmol game engine provides all the basics and more to help you get started w
 
 ### Getting started
 
-There are several ways to install Axmol, with the most up-to-date information being available in the [DevSetup](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md) guide.
+There are several ways to install Axmol, with the most up-to-date information being available in the [DevSetup](https://github.com/axmolengine/axmol/blob/dev/v3/docs/DevSetup.md) guide.
 
 This guide assumes your development environment is Windows, using Visual Studio 2022 and C++ as our chosen development language.  If you are using MacOS, then simply swap out any platform specific console commands for the MacOS equivalents.
 
