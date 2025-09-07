@@ -16,13 +16,13 @@ Languages:
 
 Download it:
  * [Latest Release](https://github.com/axmolengine/axmol/releases) / [Gitee](https://gitee.com/simdsoft/axmol) / [SourceForge](https://sourceforge.net/projects/axmol-engine.mirror)
- * [How to install](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md)
+ * [How to install](https://github.com/axmolengine/axmol/blob/dev/v3/docs/DevSetup.md)
 
 Important links:
  * [Website: Axmol.dev](https://axmol.dev)
  * [Documentation](https://axmolengine.github.io/manual/latest/)
  * [GitHub](https://github.com/axmolengine/axmol)
- * [Licence](https://github.com/axmolengine/axmol/blob/dev/LICENSE)
+ * [Licence](https://github.com/axmolengine/axmol/blob/dev/v3/LICENSE)
  * [Available extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
 
 Tutorials:
@@ -75,7 +75,7 @@ Please join us!
  * OpenGL3.3 core profile and GLES3.0 with new shader workflow aka axslcc
  * Lots of new extensions
 
-[Axmol vs Cocos2d-x comparison](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) / [Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md)
+[Axmol vs Cocos2d-x comparison](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) / [Read the full improvements list here](https://github.com/axmolengine/axmol/blob/dev/v3/CHANGELOG.md)
 
 
 # Mini-FAQ
