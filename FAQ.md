@@ -22,7 +22,7 @@ A. [Cocos2d-x](https://www.cocos.com/en/cocos2d-x) has not received updates sinc
 
 #### Q. What are the changes from Cocos2d-x to Axmol Engine?
 
-A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) we prepared a comparison between the two engines. For a full comprehensive list, please check the [full list here](https://github.com/axmolengine/axmol/blob/dev/CHANGELOG.md).
+A. In this [Wiki page](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) we prepared a comparison between the two engines. For a full comprehensive list, please check the [full list here](https://github.com/axmolengine/axmol/blob/dev/v3/CHANGELOG.md).
 
 ***
 
@@ -58,7 +58,7 @@ A. Axmol uses Reference Counting for historical reasons. In this Wiki, there is 
 
 #### Q. Axmol is a C++ engine, so why there is a Lua option?
 
-A. You can choose between C++ and Lua when creating a [new project](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/tools/tolua/README.md)). 
+A. You can choose between C++ and Lua when creating a [new project](https://github.com/axmolengine/axmol/blob/dev/v3/docs/DevSetup.md). The reason for choosing Lua is because it's a faster way of prototyping and testing ideas, as there are no compilation times. It's as easy as closing and reopening the application. If you want to work simultaneously with Lua and C++ in the same project, you'll need to use **toLua** (more instructions [here](https://github.com/axmolengine/axmol/blob/dev/v3/tools/tolua/README.md)). 
 
 ***
 
@@ -66,7 +66,7 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 #### Q. In Windows, when executing axmol Powershell scripts (e.g. `setup.ps1`), I’m getting the error "`setup.ps1 cannot be loaded because running scripts is disabled on this system.`"
 
-A. If you downloaded and installed Axmol from a ZIP file archive, then Windows systems will place restrictions on the content of that archive. In this case, Powershell scripts that exist in the archive are not trusted by Windows, unless you set the Powershell ExecutionPolicy to allow for this, which you can read about in the [DevSetup](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md) guide.  To avoid this issue, it may be more convenient to use git and clone the axmol repository instead, since Windows will not have the same restriction on files created locally, as is the case with the git clone command. You will still need to set the Powershell ExecutionPolicy to `RemoteSigned`, which will allow Windows to run the Powershell scripts, but this policy is more secure than the one required to run scripts from the ZIP archive.
+A. If you downloaded and installed Axmol from a ZIP file archive, then Windows systems will place restrictions on the content of that archive. In this case, Powershell scripts that exist in the archive are not trusted by Windows, unless you set the Powershell ExecutionPolicy to allow for this, which you can read about in the [DevSetup](https://github.com/axmolengine/axmol/blob/dev/v3/docs/DevSetup.md) guide.  To avoid this issue, it may be more convenient to use git and clone the axmol repository instead, since Windows will not have the same restriction on files created locally, as is the case with the git clone command. You will still need to set the Powershell ExecutionPolicy to `RemoteSigned`, which will allow Windows to run the Powershell scripts, but this policy is more secure than the one required to run scripts from the ZIP archive.
 
 ***
 
@@ -346,4 +346,4 @@ A. Please check our [How to Contribute page](https://github.com/axmolengine/axmo
 
 #### Q. I have a question that is not in the FAQ. What can I do?
 
-A. You can search for more questions in [GitHub Discussions](https://github.com/axmolengine/axmol/discussions). If you can't find it there, please read here some indications about [how to make questions](https://github.com/axmolengine/axmol/blob/dev/CONTRIBUTING.md).
+A. You can search for more questions in [GitHub Discussions](https://github.com/axmolengine/axmol/discussions). If you can't find it there, please read here some indications about [how to make questions](https://github.com/axmolengine/axmol/blob/dev/v3/CONTRIBUTING.md).
