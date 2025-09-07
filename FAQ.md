@@ -174,7 +174,7 @@ A. Usually this is caused when python3 is installed using brew. Please execute `
 
 #### Q. How can I run `lua-tests`?
 
-A. `lua-tests` share resources with `cpp-tests`, so please build `cpp-tests` first to ensure the shader resources are compiled properly for the target platform.
+A. `lua-tests` share resources with `cpp-tests`, so please build `cpp-tests` first to ensure the shader resources are compiled properly for the target platform. BTW: at dev(v3) branch, you can run lua-tests without building `cpp-tests`.
 
 ***
 
