@@ -67,7 +67,7 @@ Please join us!
 # Some improvements over Cocos2d-x v4.0
 
  * Supports the latest Android SDK out of the box
- * Uses C++20 instead C++11 or older, in future release axmol-3.x, will be C++23
+ * Uses C++20 instead C++11 or older, and C++23 is coming soon for Axmol v3
  * x86_64 and Apple Silicon support
  * Supports UWP (Xbox portability)
  * Supports WebAssembly
