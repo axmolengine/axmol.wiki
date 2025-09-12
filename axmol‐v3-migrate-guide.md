@@ -7,3 +7,7 @@ A. `StringUtils` was renamed to `text_utils`, and the API `format` in it also wa
 
 ## `Color3B` removed?
 A. `Color3B` removed and `Color4B` was renamed to `Color32`, `Color4F` renamed to `Color`, use `Color32` instead `Color3B`
+
+## `AsyncTaskPool`
+
+A. Use `Director::getInstance()->getJobSystem()` instead
