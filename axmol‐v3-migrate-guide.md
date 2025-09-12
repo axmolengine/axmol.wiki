@@ -11,3 +11,9 @@ A. `Color3B` removed and `Color4B` was renamed to `Color32`, `Color4F` renamed t
 ## `AsyncTaskPool`
 
 A. Use `Director::getInstance()->getJobSystem()` instead
+
+## Other renameing
+
+- `Director::convertToUI` => `Director::worldToScreen`
+- `Director::convertToGL` => `Director::screenToWorld`
+- `RenderViewImpl::createWithFullScreen` => `RenderViewImpl::createWithFullscreen`
