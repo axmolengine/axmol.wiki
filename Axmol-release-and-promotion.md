@@ -16,7 +16,8 @@
 ## Promotion to english community
 
 1. Publish new release to Axmol discord community channel `axmol-updates`: https://discord.com/channels/1099599084895088670/1129454370061308005 by @halx99
-2. Publish new release to Axmol subredit community: https://www.reddit.com/r/axmol by @danialias
-3. Publish new release to GameFromScratch discord community by @danialias
-4. Publish new release to Axmol opencollective: https://opencollective.com/axmol by @halx99
-5. Update enginedatabase axmol latest release entry: https://enginesdatabase.com/engine/axmol_engine/ (login first before `Suggest change`) by @halx99
+2. Update the wiki page [Axmol vs Cocos2d-x](https://github.com/axmolengine/axmol/wiki/Axmol-vs-Cocos2d%E2%80%90x) by @danialias
+3. Publish new release to Axmol subredit community: https://www.reddit.com/r/axmol by @danialias
+4. Publish new release to GameFromScratch discord community by @danialias
+5. Publish new release to Axmol opencollective: https://opencollective.com/axmol by @halx99
+6. Update enginedatabase axmol latest release entry: https://enginesdatabase.com/engine/axmol_engine/ (login first before `Suggest change`) by @halx99
