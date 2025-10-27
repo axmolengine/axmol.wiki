@@ -67,8 +67,25 @@ To recognize and encourage contributors, we have established a transparent rewar
 - **Payment Method Recommendation**: We strongly recommend all global contributors register a **Wise** account, since Open Source Collective processes payments via Wise.  
   - Step 1: Use the invite link: [Wise Invite](https://wise.com/invite/dic/xiaodongg20) to open a personal account.  
   - Step 2: After account creation, go to [Currency Setup](https://wise.com/flows/open-balance#/currency), select **USD**, and confirm. You will receive a USD receiving account with U.S. bank details.  
-  - Step 3: Add this Wise bank account information under **For Expenses** in your [OpenCollective Dashboard](https://opencollective.com/dashboard/<your_osc_account>/payment-methods).  
 - **PayPal Limitation**: Please note that **PayPal is currently not available in Mainland China** for receiving payments from Open Source Collective. Contributors in Mainland China should use Wise instead.  
+
+--
+
+## 💸 Zero-Fee Payment via Wise PayMe
+
+To minimize transaction fees and maximize impact, you can contribute directly via Wise PayMe:
+
+**🔗 [https://wise.com/pay/me/xiaodongg20](https://wise.com/pay/me/xiaodongg20)**
+
+This method ensures:
+
+- ✅ **No platform or processing fees**
+- ✅ **Full amount goes to the collective**
+- ✅ **Supports international contributors**
+- ✅ **Fast and secure settlement via Wise**
+
+Please include your OpenCollective handle or purpose in the payment note for tracking.  
+Once sent, we’ll manually mark your contribution as received.
 
 ---
 
