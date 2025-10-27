@@ -81,12 +81,6 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
 4. **Note on fees**  
    Payments made via Wise PayMe **do not incur any OpenCollective or processor fees**, ensuring 100% of the funds go to your project.
 
-### 📌 Example
-
-```text
-https://wise.com/pay/me/xiaodongg20
-```
-
 ---
 
 ## 📌 Notes
