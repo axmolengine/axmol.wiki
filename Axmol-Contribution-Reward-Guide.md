@@ -69,7 +69,7 @@ To recognize and encourage contributors, we have established a transparent rewar
   - Step 2: After account creation, go to [Currency Setup](https://wise.com/flows/open-balance#/currency), select **USD**, and confirm. You will receive a USD receiving account with U.S. bank details.  
 - **PayPal Limitation**: Please note that **PayPal is currently not available in Mainland China** for receiving payments from Open Source Collective. Contributors in Mainland China should use Wise instead.  
 
---
+---
 
 ## 💸 Zero-Fee Payment via Wise PayMe
 
@@ -83,9 +83,6 @@ This method ensures:
 - ✅ **Full amount goes to the collective**
 - ✅ **Supports international contributors**
 - ✅ **Fast and secure settlement via Wise**
-
-Please include your OpenCollective handle or purpose in the payment note for tracking.  
-Once sent, we’ll manually mark your contribution as received.
 
 ---
 
