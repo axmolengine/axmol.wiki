@@ -58,19 +58,6 @@ To recognize and encourage contributors, we have established a transparent rewar
 - For now, please send all inquiries to **axmol-fund@simdsoft.com**.  
 - **Limit**: One application per contributor per month.  
 
----
-
-## 📌 Notes
-- **Core Maintainer Support**: ~85–90% of sponsorship funds are reserved for long-term maintainers to ensure project sustainability.  
-- **Infrastructure**: ~1–5% is used for domain and hosting costs.  
-- **Unused Funds**: May roll over to the next quarter or be used for community activities.  
-- **Payment Method Recommendation**: We strongly recommend all global contributors register a **Wise** account, since Open Source Collective processes payments via Wise.  
-  - Step 1: Use the invite link: [Wise Invite](https://wise.com/invite/dic/xiaodongg20) to open a personal account.  
-  - Step 2: After account creation, go to [Currency Setup](https://wise.com/flows/open-balance#/currency), select **USD**, and confirm. You will receive a USD receiving account with U.S. bank details.  
-- **PayPal Limitation**: Please note that **PayPal is currently not available in Mainland China** for receiving payments from Open Source Collective. Contributors in Mainland China should use Wise instead.  
-
----
-
 ## 💸 Zero-Fee Payment via Wise PayMe
 
 To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, we recommend setting up a **Wise PayMe link** and adding it to your OSC dashboard.
@@ -78,7 +65,7 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
 ### ✅ Step-by-Step Instructions
 
 1. **Create a Wise account**  
-   Visit [wise.com](https://wise.com) and register using your project’s legal representative or entity.
+   Visit [Wise Invite](https://wise.com/invite/dic/xiaodongg20) and register using your project’s legal representative or entity.
 
 2. **Activate PayMe link**  
    Once your account is verified, go to:  
@@ -98,7 +85,15 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
 
 ```text
 https://wise.com/pay/me/xiaodongg20
+```
 
+---
+
+## 📌 Notes
+- **Core Maintainer Support**: ~85–90% of sponsorship funds are reserved for long-term maintainers to ensure project sustainability.  
+- **Infrastructure**: ~1–5% is used for domain and hosting costs.  
+- **Unused Funds**: May roll over to the next quarter or be used for community activities.  
+- **PayPal Limitation**: Please note that **PayPal is currently not available in Mainland China** for receiving payments from Open Source Collective. Contributors in Mainland China should use Wise instead.  
 
 ---
 
