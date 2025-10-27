@@ -79,7 +79,7 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
    Select **Custom Payment Method**, and paste your Wise PayMe link under **For Expenses**.
 
 4. **Note on fees**  
-   Payments made via Wise PayMe **do not incur any OpenCollective or processor fees**, ensuring 100% of the funds go to your project.
+   By using Wise PayMe, your approved funds from Open Source Collective will be transferred **in full to your Wise account**, with **zero transaction fees** — ensuring maximum preservation of community resources for Axmol Engine.
 
 ---
 
