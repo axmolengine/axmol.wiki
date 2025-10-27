@@ -73,16 +73,32 @@ To recognize and encourage contributors, we have established a transparent rewar
 
 ## 💸 Zero-Fee Payment via Wise PayMe
 
-To minimize transaction fees and maximize impact, you can contribute directly via Wise PayMe:
+To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, we recommend setting up a **Wise PayMe link** and adding it to your OSC dashboard.
 
-**🔗 [https://wise.com/pay/me/xiaodongg20](https://wise.com/pay/me/xiaodongg20)**
+### ✅ Step-by-Step Instructions
 
-This method ensures:
+1. **Create a Wise account**  
+   Visit [wise.com](https://wise.com) and register using your project’s legal representative or entity.
 
-- ✅ **No platform or processing fees**
-- ✅ **Full amount goes to the collective**
-- ✅ **Supports international contributors**
-- ✅ **Fast and secure settlement via Wise**
+2. **Activate PayMe link**  
+   Once your account is verified, go to:  
+   `https://wise.com/pay/me/<your_wise_username>`  
+   Replace `<your_wise_username>` with your actual Wise handle.  
+   Example: `https://wise.com/pay/me/xiaodongg20`
+
+3. **Add to OpenCollective dashboard**  
+   Navigate to:  
+   [https://opencollective.com/dashboard/<your_osc_account>/payment-methods](https://opencollective.com/dashboard/<your_osc_account>/payment-methods)  
+   Select **Custom Payment Method**, and paste your Wise PayMe link under **For Expenses**.
+
+4. **Note on fees**  
+   Payments made via Wise PayMe **do not incur any OpenCollective or processor fees**, ensuring 100% of the funds go to your project.
+
+### 📌 Example
+
+```text
+https://wise.com/pay/me/xiaodongg20
+
 
 ---
 
