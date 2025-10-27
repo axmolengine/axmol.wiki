@@ -1,6 +1,6 @@
 # 🌟 Axmol Contribution Reward Guide
 
-`revision: 1.0.0`
+`Revision: 1.0.0`
 
 Axmol is an open-source engine driven by community contributions.  
 To recognize and encourage contributors, we have established a transparent reward system funded by [OpenCollective](https://opencollective.com/axmol).  
