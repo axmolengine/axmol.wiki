@@ -41,6 +41,7 @@ Overall, about 170 modifications were implemented. Initially, I maintained the e
 - **Jan 25, 2025:** `Scorewarrior Limited` has become a new monthly platinum financial contributor to Axmol: $3000/month, No words can describe my excitement. This will be a huge assistant for the development of the axmol community.
 - **May 2, 2025:** Axmol received sponsorships totaling US$10,000 across 66 transactions, all directed solely toward essential expenditures such as purchasing the domain (axmol.dev). I even began thinking draft rewarding rules, although the funds are currently managed by the Open Source Collective.  
 - **Mar 16, 2025:** Noticing that the Open Source Collective's platform imposed fees as high as 10% (resulting in a \$432.30 loss on \$3000 in donations), due to my experience in developing online payment for the x-studio software, I developed an alternative PayPal sponsorship channel ([https://axmol.dev/donate/](https://axmol.dev/donate/)) with a much lower fee of only 4.43%. I sincerely hope that financial supporters will consider switching to this channel to maximize the impact of their contributions.
+- **Oct 1, 2025: ** @scorewarrior added a $2,000/month sponsorship for the Axmol Engine on GitHub, which is truly impressive.
 
 Now, the Axmol engine and its community have continued to grow steadily. New versions are released every one to two months, often featuring major functional updates and optimizations that enhance the engine’s capabilities.
 
