@@ -31,12 +31,6 @@ However, due to edge falloff and precision loss, the **recommended safe range is
 
 - **Performance impact**: Bigger outlines increase fragment shader workload, especially with dense text rendering.
 
-- **Font spacing compatibility**: Fonts with tight horizontal spacing may suffer from character overlap when using thicker outlines.  
-Use the following API to increase spacing:
-```cpp
-label->setAdditionalKerning(float spacing);
-```
-
 ### ✅ Practical Tips
 
 - Start with `outlineSize = 1.0` and gradually increase based on visual clarity and performance.
