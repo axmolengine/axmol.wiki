@@ -10,6 +10,7 @@ This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol E
 | **Architecture**  | Android (x86, armv7, arm64), iOS (x86, arm64), win_x86, linux_x64, osx_x64  | Android (x86, x64, armv7, arm64), iOS (x64, arm64), win (x86, x64), linux_x64, osx (x64, arm64), UWP (x64, arm64), wasm32 |
 | **VideoPlayer platforms** | Android, iOS | Android, iOS, Linux, Windows, macOS |
 | **SDF Text Rendering** | basic | Enhancement based on freetype   |
+| **ASTC compression support** | NA | full supported |
 | **Latest version**   | Oct 2019 |   November 2025  |
 
 (1) Cpp-test Dynamic SpritePolygon Performance, tested on a RTX3070, Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz, Windows 10.0.19045
