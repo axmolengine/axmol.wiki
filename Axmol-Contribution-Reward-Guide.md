@@ -61,8 +61,8 @@ To recognize and encourage contributors, we have established a transparent rewar
 ## 💸 Zero-Fee Payment via Wise PayMe
 
 ### ⚠️ Attention
-- In US ONLY (CONFIRMING)
-- Out US, please provide your USD local bank acccount information
+- In the US ONLY (CONFIRMING)
+- Outside the US, please provide your USD local bank acccount information
 
 To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, we recommend setting up a **Wise PayMe link** and adding it to your OSC dashboard. 
 
