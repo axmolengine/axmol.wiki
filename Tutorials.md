@@ -22,7 +22,7 @@ External basic tutorials:
 - [Android: Handling EGL context loss](https://github.com/axmolengine/axmol/wiki/Options-for-handling-EGL-Context-loss-on-Android)
 - [SDF Text Rendering Guide](https://github.com/axmolengine/axmol/wiki/SDF-text-rendering)
 
-External tutorials:
+External advanced tutorials:
 - [How to implement SteamInput with Axmol](https://github.com/rudiHammad/AxmolSteamInput) by RudiHammad.
 - [Setting up Axmol - Prebuild engine, VSCode and LUA debugging](https://github.com/axmolengine/axmol/discussions/1989) by Grif_on.
 
