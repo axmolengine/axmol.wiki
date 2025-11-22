@@ -62,6 +62,10 @@ Test ENV:
 - axmol-3.0.0 on d3d11 directly  
 <img width="488" height="346" alt="axmol-3 0-d3d11" src="https://github.com/user-attachments/assets/8046e04a-cd3d-4e02-bfe4-66244c21c98b" />
 
+- axmol-3.0.0 on vulkan
+<img width="956" height="682" alt="image" src="https://github.com/user-attachments/assets/be755fa5-d4cc-4612-900f-a886b6564ba1" />
+
+
 ## FAQ for v3
 
 #### Q. For WinUWP and Win32, how to switch the render API to D3D11?      
