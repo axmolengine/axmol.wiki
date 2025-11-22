@@ -27,6 +27,7 @@ Test ENV:
 - GPU: NVIDIA GeForce RTX 4060 Laptop
 - CPU: 13th Gen Intel(R) Core(TM) i9-13900HX   2.20 GHz
 - RAM: 64.0 GB (63.7 GB usable) 4800Mhz
+- Axmol: release build with -O2 or -O3
 
 ### Test Results
 
