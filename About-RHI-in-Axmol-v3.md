@@ -6,7 +6,7 @@ The v3 of Axmol Engine is still in active development, so if you need a stable r
 
 ## Future RHI (may be implemented)
 
-- `axmol/rhi/d3d12`
+- `axmol/rhi/d3d12` (start working since Nov 22, 2025)
 
 ## RHI list
 
