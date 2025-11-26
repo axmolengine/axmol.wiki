@@ -53,14 +53,14 @@ Test ENV:
 
 ---
 
-- axmol-2.8.0 GLES-3.0 on ANGLE d3d11  
+- axmol-2.8.0 GLES-3.0 (ANGLE d3d11)
 <img width="485" height="353" alt="axmol-2 8 0-gles3-on-angle" src="https://github.com/user-attachments/assets/25ffa02c-2427-4b9e-b9fc-b4a2fe88e0b7" />
 
-- axmol-3.0.0 GLES-3.0 on ANGLE d3d11  
+- axmol-3.0.0 GLES-3.0 (ANGLE D3D11)
 <img width="483" height="353" alt="axmol-3 0 0-gles3-on-angle" src="https://github.com/user-attachments/assets/c8933c14-dc0c-4a14-a9c1-4422b69c9548" />
 
-- axmol-3.0.0 on d3d11 directly  
-<img width="488" height="346" alt="axmol-3 0-d3d11" src="https://github.com/user-attachments/assets/8046e04a-cd3d-4e02-bfe4-66244c21c98b" />
+- axmol-3.0.0 on d3d11
+<img width="958" height="687" alt="image" src="https://github.com/user-attachments/assets/af9e4b3e-a39a-4843-a182-74863cdaab9e" />
 
 - axmol-3.0.0 on vulkan
 <img width="956" height="682" alt="image" src="https://github.com/user-attachments/assets/be755fa5-d4cc-4612-900f-a886b6564ba1" />
