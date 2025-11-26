@@ -65,6 +65,9 @@ Test ENV:
 - axmol-3.0.0 on vulkan
 <img width="956" height="682" alt="image" src="https://github.com/user-attachments/assets/be755fa5-d4cc-4612-900f-a886b6564ba1" />
 
+- axmol-3.0.0 on d3d12
+<img width="960" height="684" alt="image" src="https://github.com/user-attachments/assets/2ed6af06-2233-4c1e-841d-60472135da3a" />
+
 
 ## FAQ for v3
 
