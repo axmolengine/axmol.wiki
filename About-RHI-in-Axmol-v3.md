@@ -63,7 +63,7 @@ Test ENV:
 <img width="958" height="687" alt="image" src="https://github.com/user-attachments/assets/af9e4b3e-a39a-4843-a182-74863cdaab9e" />
 
 - axmol-3.0.0 on vulkan
-<img width="956" height="682" alt="image" src="https://github.com/user-attachments/assets/be755fa5-d4cc-4612-900f-a886b6564ba1" />
+<img width="955" height="689" alt="image" src="https://github.com/user-attachments/assets/6f7a4657-be90-4fc9-babc-94ad7a613847" />
 
 - axmol-3.0.0 on d3d12
 <img width="960" height="684" alt="image" src="https://github.com/user-attachments/assets/2ed6af06-2233-4c1e-841d-60472135da3a" />
