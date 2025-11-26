@@ -68,6 +68,8 @@ Test ENV:
 - axmol-3.0.0 on D3D12
 <img width="960" height="684" alt="image" src="https://github.com/user-attachments/assets/2ed6af06-2233-4c1e-841d-60472135da3a" />
 
+- cocos2d-x-4.0
+<img width="962" height="682" alt="image" src="https://github.com/user-attachments/assets/c1c65be2-5bef-4e7d-8f2a-16a375638574" />
 
 ## FAQ for v3
 
