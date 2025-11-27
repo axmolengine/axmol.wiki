@@ -4,7 +4,7 @@ This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol E
 |---|---|---|
 | **Languages**  |  C++11, Lua | C++20, Lua  |
 | **Platforms**  | iOS, Android, Windows, Mac | iOS, Android, Windows, Linux, Mac, Xbox (UWP), WebAssembly  |
-|  **RHI** | metal, opengl  | metal,opengl,vulkan,d3d11,d3d12 (1)  |
+|  **RHI** | metal, opengl  | metal, opengl, vulkan, d3d11, d3d12 (1)  |
 |  **Engines** | Metal, OpenGL ES 2.0  | Metal, OpenGL ES 2.0-3.0, OpenGL 3.3, ANGLE GLES 3.0+,  WebGL 2.0  |
 | **Extensions**   | GUI, Particle3D  |  Spine, Live2D, Dragonbones, FairyGUI, ImGUI, GUI, Effekseer, Particle3D  |
 | **Performance** (2)  | Nodes 16016, Triangles 288288  |  Nodes 22302, Triangles 401436 (39.25% faster)  |
@@ -14,5 +14,5 @@ This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol E
 | **ASTC/ETC2 compression support** | NA | Full supported |
 | **Latest version**   | Oct 2019 |   November 2025  |
 
-(1) Since 3.0.0, axmol will introduce new RHIs vulkan, d3d11, d3d12.
+(1) Since 3.0.0, Axmol will introduce new RHIs for vulkan, d3d11 and d3d12.     
 (2) Cpp-test Dynamic SpritePolygon Performance, tested on a RTX3070, Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz, Windows 10.0.19045
