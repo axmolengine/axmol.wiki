@@ -4,7 +4,7 @@ This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol E
 |---|---|---|
 | **Languages**  |  C++11, Lua | C++20, Lua  |
 | **Platforms**  | iOS, Android, Windows, Mac | iOS, Android, Windows, Linux, Mac, Xbox (UWP), WebAssembly  |
-|  **RHI** | metal, opengl  | metal, opengl, vulkan, d3d11, d3d12 (1)  |
+|  **RHI** | Metal, OpenGL  | Metal, OpenGL, Vulkan, D3D11, D3D12 (1)  |
 |  **Engines** | Metal, OpenGL ES 2.0  | Metal, OpenGL ES 2.0-3.0, OpenGL 3.3, ANGLE GLES 3.0+,  WebGL 2.0  |
 | **Extensions**   | GUI, Particle3D  |  Spine, Live2D, Dragonbones, FairyGUI, ImGUI, GUI, Effekseer, Particle3D  |
 | **Performance** (2)  | Nodes 16016, Triangles 288288  |  Nodes 22302, Triangles 401436 (39.25% faster)  |
