@@ -2,6 +2,8 @@
 
 The v3 of Axmol Engine is still in active development, so if you need a stable release that works out of box then please use v2 versions. But if you want to play around with v3 and its new features, then this page will help you.
 
+Roadmap: https://github.com/axmolengine/axmol/discussions/2650
+
 ***
 
 ## Future RHI (may be implemented)
