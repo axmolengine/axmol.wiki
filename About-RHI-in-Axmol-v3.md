@@ -39,7 +39,7 @@ Test ENV:
 - **axmol-3.0.0 on D3D12**: 692,246 triangles
 - **axmol-3.0.0 on D3D11**: 697,338 triangles
 - **axmol-3.0.0 on ANGLE**: 618,298 triangles
-- **axmol-2.10.0 on ANGLE**: 523,827 triangles
+- **axmol-2.10.0 on ANGLE**: 623,827 triangles
 
 #### Performance Improvement of axmol-3.0.0 on D3D11
 
