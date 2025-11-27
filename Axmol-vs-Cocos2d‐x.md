@@ -10,7 +10,7 @@ This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol E
 | **Performance** (2)  | Nodes 16016, Triangles 288288  |  Nodes 22302, Triangles 401436 (39.25% faster)  |
 | **Architecture**  | Android (x86, armv7, arm64), iOS (x86, arm64), win_x86, linux_x64, osx_x64  | Android (x86, x64, armv7, arm64), iOS (x64, arm64), win (x86, x64), linux_x64, osx (x64, arm64), UWP (x64, arm64), wasm32 |
 | **VideoPlayer platforms** | Android, iOS | Android, iOS, Linux, Windows, macOS |
-| **SDF Text Rendering** | Basic | Enhancement based on freetype   |
+| **SDF Text Rendering** | Basic | Enhancement based on FreeType   |
 | **ASTC/ETC2 compression support** | N/A | Full supported |
 | **Latest version**   | Oct 2019 |   November 2025  |
 
