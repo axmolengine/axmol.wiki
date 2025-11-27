@@ -10,8 +10,9 @@ The v3 of Axmol Engine is still in active development, so if you need a stable r
 
 ## RHI list
 
+- `axmol/rhi/d3d12` (since Nov 27, 2025)
 - `axmol/rhi/vulkan` (since Nov, 2025)
-- `axmol/rhi/d3d` (since Aug, 2025)
+- `axmol/rhi/d3d11` (since Aug, 2025)
 - `axmol/rhi/opengl`
 - `axmol/rhi/metal`
 
