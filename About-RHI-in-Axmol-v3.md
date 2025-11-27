@@ -24,7 +24,7 @@ On Aug. 9, 2025, the works for developing D3D11 backend for Axmol started; as of
 
 Test ENV:  
 
-- OS: Windows 11 Pro 24H2 Build 26100.4061
+- OS: Windows 11 Pro 25H2 Build 26200.7309
 - GPU: NVIDIA GeForce RTX 4060 Laptop
 - CPU: 13th Gen Intel(R) Core(TM) i9-13900HX   2.20 GHz
 - RAM: 64.0 GB (63.7 GB usable) 4800Mhz
