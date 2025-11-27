@@ -35,9 +35,11 @@ Test ENV:
 
 #### Triangle Rendering Count at 42 FPS
 
-- **axmol-3.0.0 on D3D11**: 621,792 triangles  
-- **axmol-3.0.0 on ANGLE**: 547,362 triangles  
-- **axmol-2.8.0 on ANGLE**: 568,871 triangles  
+- **axmol-3.0.0 on Vulkan**: 700,055 triangles
+- **axmol-3.0.0 on D3D12**: 692,246 triangles
+- **axmol-3.0.0 on D3D11**: 697,338 triangles
+- **axmol-3.0.0 on ANGLE**: 618,298 triangles
+- **axmol-2.10.0 on ANGLE**: 523,827 triangles
 
 #### Performance Improvement of axmol-3.0.0 on D3D11
 
