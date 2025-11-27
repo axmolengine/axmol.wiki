@@ -1,6 +1,6 @@
-This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol Engine (2.9.1). 
+This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol Engine (2.10.0). 
 
-|   | Cocos2d-x v4.0  | Axmol Engine 2.9.1  |
+|   | Cocos2d-x v4.0  | Axmol Engine 2.10.0  |
 |---|---|---|
 | **Languages**  |  C++11, Lua | C++20, Lua  |
 | **Platforms**  | iOS, Android, Windows, Mac | iOS, Android, Windows, Linux, Mac, Xbox (UWP), WebAssembly  |
