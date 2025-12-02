@@ -32,11 +32,9 @@ Test ENV:
 - Axmol: release build with -O3
 - Axmol: disable axmol ImGui extensions, it's create GPU buffer per-frame.
 
-### Test Results
+### Test Results (Triangles & % Improvement vs 2.10.0 ANGLE)
 
 #### Triangle Rendering Count at 42 FPS
-
-## 📊 Axmol Rendering Performance (Triangles & % Improvement vs 2.10.0 ANGLE)
 
 | Version      | Backend | Triangles | Δ vs 2.10.0 ANGLE | % Improvement |
 |--------------|---------|-----------|-------------------|---------------|
