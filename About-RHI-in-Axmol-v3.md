@@ -36,25 +36,15 @@ Test ENV:
 
 #### Triangle Rendering Count at 42 FPS
 
-- **axmol-3.0.0 on Vulkan**: 700,055 triangles
-- **axmol-3.0.0 on D3D12**: 692,246 triangles
-- **axmol-3.0.0 on D3D11**: 697,338 triangles
-- **axmol-3.0.0 on ANGLE**: 618,298 triangles
-- **axmol-2.10.0 on ANGLE**: 623,827 triangles
+## 📊 Axmol Rendering Performance (Triangles & % Improvement vs 2.10.0 ANGLE)
 
-#### Performance Improvement of axmol-3.0.0 on D3D11
-
-- Compared to **axmol-3.0.0 on ANGLE**:  
-  \[
-  \frac{621,792 - 547,362}{547,362} \times 100\% \approx 13.6\%
-  \]  
-  **≈ 1.14× faster**
-
-- Compared to **axmol-2.8.0 on ANGLE**:  
-  \[
-  \frac{621,792 - 568,871}{568,871} \times 100\% \approx 9.3\%
-  \]  
-  **≈ 1.09× faster**
+| Version      | Backend | Triangles | Δ vs 2.10.0 ANGLE | % Improvement |
+|--------------|---------|-----------|-------------------|---------------|
+| axmol-3.0.0  | Vulkan  | 700,055   | +76,228           | **+12.2%**    |
+| axmol-3.0.0  | D3D12   | 692,246   | +68,419           | **+11.0%**    |
+| axmol-3.0.0  | D3D11   | 697,338   | +73,511           | **+11.8%**    |
+| axmol-3.0.0  | ANGLE   | 618,298   | -5,529            | **-0.9%**     |
+| axmol-2.10.0 | ANGLE   | 623,827   | baseline          | baseline      |
 
 ---
 
