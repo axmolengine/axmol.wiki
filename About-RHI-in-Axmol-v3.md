@@ -6,10 +6,6 @@ Roadmap: https://github.com/axmolengine/axmol/discussions/2650
 
 ***
 
-## Future RHI (may be implemented)
-
-- `axmol/rhi/d3d12` (start working since Nov 22, 2025)
-
 ## RHI list
 
 - `axmol/rhi/d3d12` (since Nov 27, 2025)
@@ -18,9 +14,12 @@ Roadmap: https://github.com/axmolengine/axmol/discussions/2650
 - `axmol/rhi/opengl`
 - `axmol/rhi/metal`
 
-## D3D11 in v3
+## 🎮 D3D11 / D3D12 / Vulkan in v3
 
-On Aug. 9, 2025, the works for developing D3D11 backend for Axmol started; as of now, 99% of cpp-tests now pass under the new D3D11 RHI.
+- **Nov 22, 2025** — Work started on the **D3D12 backend**.  
+- **Nov 13, 2025** — Work started on the **Vulkan RHI**.  
+- **Aug 9, 2025** — Development of the **D3D11 backend** for Axmol began.  
+  As of now, **99% of cpp-tests pass** under the new D3D11 RHI.
 
 ## Performance Tests
 
