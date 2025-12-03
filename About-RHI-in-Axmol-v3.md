@@ -57,6 +57,9 @@ Test ENV:
 
 - axmol-3.0.0 on Vulkan
 <img width="955" height="689" alt="image" src="https://github.com/user-attachments/assets/6f7a4657-be90-4fc9-babc-94ad7a613847" />
+with PR [#2916](https://github.com/axmolengine/axmol/pull/2916)
+<img width="480" height="341" alt="vk-2025-12-03" src="https://github.com/user-attachments/assets/7c782eff-ca9d-4633-adbe-66fa17a8a535" />
+
 
 - axmol-3.0.0 on D3D12
 <img width="960" height="684" alt="image" src="https://github.com/user-attachments/assets/2ed6af06-2233-4c1e-841d-60472135da3a" />
