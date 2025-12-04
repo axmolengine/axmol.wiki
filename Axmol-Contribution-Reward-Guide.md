@@ -104,5 +104,5 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
 ---
 
 ## 🙌 Final Words
-This reward system is designed to **recognize valuable contributions** and **grow the Axmol community**.  
+This reward guide is designed to **recognize valuable contributions** and **grow the Axmol community**.  
 If you have suggestions for improvement, please open a discussion on GitHub or join our community chat.
