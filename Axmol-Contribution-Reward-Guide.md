@@ -68,7 +68,7 @@ To recognize and encourage contributors, we have established a transparent rewar
   - Example: [https://wise.com/pay/r/84HKdlYGhA9t6lk](https://wise.com/pay/r/84HKdlYGhA9t6lk)  
 - **Any request not following these rules will be rejected.**
 
-To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, we recommend setting up a **Wise PayMe link** and adding it to your OSC dashboard. 
+To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, you are **required** to set up a **Wise PayMe link** and add it to your OSC dashboard.
 
 ### ✅ Step-by-Step Instructions
 
