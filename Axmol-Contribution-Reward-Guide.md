@@ -40,7 +40,7 @@ To recognize and encourage contributors, we have established a transparent rewar
 2. Click **Submit Expense**.  
 3. Fill in the details:  
    - **Title**: e.g. `PR #123 – Physics Engine Optimization`  
-   - **Category**: `Contribution Reward`  
+   - **Category**: `Maintenance and Development`  
    - **Amount**: Leave blank (system will calculate based on points), or suggest an amount based on your contribution.  
    - **Description**: Briefly describe your contribution.  
 4. Submit and wait for review (usually within 2 weeks, depending on OpenCollective processing time).  
