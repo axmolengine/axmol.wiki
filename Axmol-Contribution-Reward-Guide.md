@@ -1,6 +1,6 @@
 # 🌟 Axmol Contribution Reward Guide
 
-`Revision: 1.0.0`
+`Revision: 1.0.1`
 
 Axmol is an open-source engine driven by community contributions.  
 To recognize and encourage contributors, we have established a transparent reward system funded by [OpenCollective](https://opencollective.com/axmol).  
@@ -19,22 +19,19 @@ To recognize and encourage contributors, we have established a transparent rewar
 
 ## 💡 Contribution Categories & Points
 
-| Contribution Type         | Example(s)                                | Points |
-|---------------------------|-------------------------------------------|--------|
+| Contribution Type             | Example(s)                                | Points |
+|-------------------------------|-------------------------------------------|--------|
 | Major Feature / Core Refactor | New rendering pipeline, new platform support | 5 pts |
-| Medium Feature / Important Fix | Performance optimization, crash fix        | 3 pts |
-| Documentation / Tutorials | Guides, API docs, sample code             | 2 pts |
-| Minor Fix / Improvement   | Typo fix, small bug fix, CI config tweak  | 1 pt  |
+| Medium Feature / Important Fix| Performance optimization, crash fix        | 3 pts |
+| Documentation / Tutorials     | Guides, API docs, sample code             | 2 pts |
+| Minor Fix / Improvement       | Typo fix, small bug fix, CI config tweak  | 1 pt  |
 
 ---
 
 ## 💰 Reward Allocation
 - Each quarter, **5–10% of sponsorship funds** will be allocated to a **Community Reward Pool** for miscellaneous PR contributions.  
-- Contributors share the pool proportionally based on points (points are **not automatically calculated**, but evaluated by @halx99).  
-- Example:  
-  - Reward Pool = $1,000  
-  - Alice = 10 pts, Bob = 5 pts, Carol = 5 pts → Total = 20 pts  
-  - Alice receives $500, Bob $250, Carol $250  
+- The distribution of rewards is **not automatically calculated**.  
+- All contribution values are currently **evaluated directly by @halx99**, based on the impact and quality of the work.  
 
 ---
 
@@ -58,11 +55,18 @@ To recognize and encourage contributors, we have established a transparent rewar
 - For now, please send all inquiries to **axmol-fund@simdsoft.com**.  
 - **Limit**: One application per contributor per month.  
 
+---
+
 ## 💸 Zero-Fee Payment via Wise PayMe
 
 ### ⚠️ Attention
-- In the US ONLY (CONFIRMING)
-- Outside the US, please provide your USD local bank acccount information
+- **Contributors in the US**: You can use the Wise PayMe permalink following the step guide.  
+- **Contributors outside the US**: For **each expense claim**, you must create a new payment request at [Wise Request](https://wise.com/flows/request/#/request).  
+  1. Click **“Add amount and notes”**.  
+  2. Enter the required amount and **make sure to select USD as the currency**.  
+  3. Click **“Create payment link”** to generate your unique request link.  
+  - Example: [https://wise.com/pay/r/84HKdlYGhA9t6lk](https://wise.com/pay/r/84HKdlYGhA9t6lk)  
+- **Any request not following these rules will be rejected.**
 
 To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, we recommend setting up a **Wise PayMe link** and adding it to your OSC dashboard. 
 
@@ -86,7 +90,7 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
    Funds you request via Open Source Collective will be transferred **100% into your Wise account**, with **zero transaction fees** — helping preserve every dollar for the Axmol Engine community.
 
 5. **Important**  
-   ❗️**Requests using non-Wise payout methods will be rejected.**  
+   ❗️**Requests using non-Wise payout methods or non-USD currency will be rejected.**  
    Please ensure your Wise PayMe link is active and correctly configured before submitting expense claims.
 
 ---
