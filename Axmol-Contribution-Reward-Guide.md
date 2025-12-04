@@ -43,7 +43,7 @@ To recognize and encourage contributors, we have established a transparent rewar
    - **Category**: `Maintenance and Development`  
    - **Amount**: Leave blank (system will calculate based on points), or suggest an amount based on your contribution.  
    - **Description**: Briefly describe your contribution.  
-4. Submit and wait for review (usually within 2 weeks, depending on OpenCollective processing time and also on @halx99’s availability, as he may sometimes be heavily engaged in Axmol code contributions or community building).
+4. ⏳Submit and wait for review (usually within 2 weeks, depending on OpenCollective processing time and also on @halx99’s availability, as he may sometimes be heavily engaged in Axmol code contributions or community building).
 
 ---
 
