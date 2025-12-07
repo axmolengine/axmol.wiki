@@ -151,6 +151,16 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 
 ## Building
 
+#### Q. How to build and run ios arm64 simulator
+
+A.  
+
+1. `axmol -p ios -a 'arm64' -sdk 'simulator' -c`
+2. Open the generated axmol.xcodeproj in Xcode.
+3. Select the target iOS Simulator (arm64) and click Build & Run.
+
+***
+
 #### Q. For Android, how to build a release signed `apk` or `aab` using Axmol command line?
 
 A. Please use the following:
