@@ -60,7 +60,7 @@ To recognize and encourage contributors, we have established a transparent rewar
 ## 💸 Zero-Fee Payment via Wise PayMe
 
 ### ⚠️ Attention
-- **Contributors in the US**: You can use the Wise PayMe permalink following the step guide.  
+- **Contributors in the US**: You can use the Wise PayMe permalink following the [step guide](#-step-by-step-instructions).  
 - **Contributors outside the US**: For **each expense claim**, you must create a new payment request at [Wise Request](https://wise.com/flows/request/#/request).  
   1. Click **“Add amount and notes”**.  
   2. Enter the required amount and **make sure to select USD as the currency**.  
