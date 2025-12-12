@@ -51,6 +51,12 @@ The Spine runtimes that work with Axmol are located at [https://github.com/axmol
 
 ### ImGUI for Android
 
-The ImGui implementation for Android was a test implementation to try and see if ImGui would work on that platform, since it was previously limited to desktop (Windows/OpenGL).  The input handling in the Android implementation of ImGui may also not be working correctly, so there is little point in using it on that platform for the time being.
+The ImGUI implementation for Android was a test implementation to try and see if ImGUI would work on that platform, since it was previously limited to desktop (Windows/OpenGL).  The input handling in the Android implementation of ImGUI may also not be working correctly, so there is little point in using it on that platform for the time being.
 
-It would be best to disable ImGui if you're building a project (including cpp-tests) for Android, at least until all these issues with the Android ImGui implementation are addressed.
+It would be best to disable ImGUI if you're building a project (including cpp-tests) for Android, at least until all these issues with the Android ImGUI implementation are addressed.
+
+### ImGUI and ViewPorts 
+Multi-viewports only support with RHI:GL backend on Win32 or MacOS
+
+For more info about ImGUI with Axmol: 
+[Extension: ImGUI](https://github.com/axmolengine/axmol/tree/dev/extensions/ImGui#the-imgui-extension-for-axmol)
