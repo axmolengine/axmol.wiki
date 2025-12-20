@@ -22,7 +22,7 @@
 
 4. **Build the project**
    ```pwsh
-   axmol build -p win32
+   axmol -p win32
    ```
    Replace `-p` with your target platform.
 
@@ -32,20 +32,21 @@
 
 | Platform      | Example Command |
 |---------------|-----------------|
-| Windows       | `axmol build -p win32` |
-| UWP           | `axmol build -p winuwp` |
-| Linux         | `axmol build -p linux` |
-| macOS x64     | `axmol build -p osx -a x64 -c` |
-| macOS arm64   | `axmol build -p osx -a arm64 -c` |
-| iOS (device)  | `axmol build -p ios -a arm64 -c` |
-| iOS (sim)     | `axmol build -p ios -a x64 -sdk simulator -c` |
-| Android APK   | `axmol build -p android -a arm64` |
-| Android AAB   | `axmol build -p android -a arm64 -aab` |
-| tvOS          | `axmol build -p tvos -a arm64 -c` |
-| WASM          | `axmol build -p wasm` |
-| WASM64        | `axmol build -p wasm64` |
+| Windows       | `axmol -p win32` |
+| UWP           | `axmol -p winuwp` |
+| Linux         | `axmol -p linux` |
+| macOS x64     | `axmol -p osx -a x64 -c` |
+| macOS arm64   | `axmol -p osx -a arm64 -c` |
+| iOS (device)  | `axmol -p ios -a arm64 -c` |
+| iOS (sim)     | `axmol -p ios -a x64 -sdk simulator -c` |
+| Android APK   | `axmol -p android -a arm64` |
+| Android AAB   | `axmol -p android -a arm64 -aab` |
+| tvOS          | `axmol -p tvos -a arm64 -c` |
+| WASM          | `axmol -p wasm` |
+| WASM64        | `axmol -p wasm64` |
 
-👉 Note: `axmol build` can be simplified to just `axmol` when using default options.
+👉 Note: The `axmol` command is a shorthand for `axmol build`. 
+Use `axmol build -h` to see all available options and details.
 
 ---
 
