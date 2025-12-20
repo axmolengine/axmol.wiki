@@ -125,6 +125,8 @@ Useful for CI/CD workflows:
 axmol -p android -a arm64 -xc "-PKEY_STORE_FILE=/path/to/your-app.jks,-PKEY_STORE_PASSWORD=<your_key_store_passwd>,-PKEY_ALIAS=<your_key_alias>,-PKEY_PASSWORD=<your_key_passwd>"
 ```
 
+To generate an AAB instead of an APK, simply add the **`-aab`** option.
+
 ---
 
 ## ⚙️ Advanced Configuration / FAQ
