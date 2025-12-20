@@ -23,8 +23,10 @@
 - **Windows**: Install **Visual Studio 2022 or 2026** with the **`Desktop development with C++`** workload.  
   - For UWP development, also enable the **`WinUI application development tools`** workload and include the optional component **`C++ Universal Windows Platform tools`**.
 
-- **macOS**: Install **Xcode 14.2 or later** for `axmol-v2`, or **Xcode 16.4 or later** for `axmol-v3`.
- 
+- **macOS**:
+  - For `axmol-v2`: Install **Xcode 14.2 or later** — note that Xcode 14.2 is only supported on **macOS 12.5 ~ macOS 13.x**.  
+  - For `axmol-v3`: Install **Xcode 16.4 or later**, which requires **macOS 15.3 or newer**.
+
 - **Linux**: Ensure GCC/G++ is installed (Ubuntu 22.04+, Debian 12+, ArchLinux).  
 
 ### 3. **Run the setup script**
