@@ -1,4 +1,4 @@
-# Axmol Engine - Development Setup (Simplified)
+# Axmol Engine - DevSetup
 
 ## 🚀 Quick Start
 
