@@ -98,7 +98,7 @@ Use the `-p` option to cross‑compile for a different platform.
 - **You may notice that for iOS (device) and tvOS (device) we added the `-c` flag. This is required because real device builds must be code‑signed. At present, you need to open the generated Xcode project and configure signing manually.**
 - **The `axmol` command is a shorthand for `axmol build`, use `axmol build -h` to see all available options and details.**
 - **Wasm**: Supported on all development OS (macOS, Windows, Linux). Please ensure **Python 3.13 or later** is installed.  
-  👉 Run `python -V` in the PowerShell terminal to verify your Python version.
+  👉 Run `python -V` in the PowerShell terminal to verify your current Python version, then use `axmol run -p wasm` to build and automatically launch your game project in the browser.
 
 ---
 
