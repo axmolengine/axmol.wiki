@@ -16,8 +16,7 @@
     ```
 
 - **macOS / Linux**
-  - Run `setup.ps1` directly.
-  - Note: `setup.ps1` can also be executed in **bash mode** on macOS/Linux.
+  - Run `setup.ps1` directly. (TIPS: `setup.ps1` can also be executed in **bash mode** on macOS/Linux.)
 
 ### 2. **Run the setup script**
    ```pwsh
