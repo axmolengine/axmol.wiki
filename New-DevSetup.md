@@ -144,3 +144,10 @@ Minimal workflow is just three steps:
 3. **`axmol build`**
 
 Everything else is optional or advanced.
+
+---
+
+## 📚 More Help
+
+For more common build issues, please check:  
+[Axmol FAQ – Building](https://github.com/axmolengine/axmol/wiki/FAQ#building)
