@@ -54,7 +54,7 @@
 | Android AAB   | `axmol -p android -a arm64 -aab` |
 | tvOS          | `axmol -p tvos -a arm64 -c` |
 | WASM          | `axmol -p wasm` |
-| WASM64        | `axmol -p wasm64` |
+| WASM64(requires v3)    | `axmol -p wasm64` |
 
 👉 Note: The `axmol` command is a shorthand for `axmol build`. 
 Use `axmol build -h` to see all available options and details.
