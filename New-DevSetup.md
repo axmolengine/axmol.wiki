@@ -15,7 +15,7 @@
 
 3. **Create a new project**
    ```pwsh
-   axmol new -p dev.axmol.demo -d ./projects -l cpp Demo
+   axmol new -p dev.axmol.hellocpp -d ./projects -l cpp HelloCpp
    ```
    - `-l` can be `cpp` or `lua`
    - `--portrait` optional, generates a portrait project
