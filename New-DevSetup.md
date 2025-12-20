@@ -60,8 +60,12 @@ Axmol CLI covers all build needs. If you prefer IDEs:
 
 ## ⚙️ Advanced Configuration / FAQ
 
-- **Execution Policy (Windows ZIP users)**  
+- **Execution Policy**  
   ```pwsh
+  # (Windows Git Clone users)
+  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
+
+  # (Windows ZIP users)
   Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force
   ```
 - **CMake**: If manual build is needed, install [CMake 4.2.0+](https://cmake.org/download/).
