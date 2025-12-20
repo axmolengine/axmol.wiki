@@ -5,7 +5,7 @@
 ### 1. **Install PowerShell 7**
 
 - **Windows**
-  - Windows 10+ includes PowerShell 5.x by default, which works. PowerShell 7 is recommended.
+  - Windows 10+ includes PowerShell 5.x by default, which works. [PowerShell 7](https://github.com/powershell/powershell/releases) is recommended.
   - **Execution Policy (required on Windows)**  
     ```pwsh
     # If you cloned the Axmol repository:
@@ -96,8 +96,9 @@ Use the `-p` option to cross‑compile for a different platform.
 #### 👉 Notes: 
 
 - **You may notice that for iOS (device) and tvOS (device) we added the `-c` flag. This is required because real device builds must be code‑signed. At present, you need to open the generated Xcode project and configure signing manually.**
-- The `axmol` command is a shorthand for `axmol build`. 
-Use `axmol build -h` to see all available options and details.
+- **The `axmol` command is a shorthand for `axmol build`, use `axmol build -h` to see all available options and details.**
+- **Wasm**: Supported on all development OS (macOS, Windows, Linux). Please ensure **Python 3.13 or later** is installed.  
+  👉 Run `python -V` in the PowerShell terminal to verify your Python version.
 
 ---
 
