@@ -23,7 +23,8 @@
 - **Windows**: Install **Visual Studio 2022 or 2026** with the **`Desktop development with C++`** workload.  
   - For UWP development, also enable the **`WinUI application development tools`** workload and include the optional component **`C++ Universal Windows Platform tools`**.
 
-- **macOS**: Install **Xcode 14.2 or later**.  
+- **macOS**: Install **Xcode 14.2 or later** for `axmol-v2`, or **Xcode 16.4 or later** for `axmol-v3`.
+ 
 - **Linux**: Ensure GCC/G++ is installed (Ubuntu 22.04+, Debian 12+, ArchLinux).  
 
 ### 3. **Run the setup script**
@@ -135,7 +136,7 @@ To generate an AAB instead of an APK, simply add the **`-aab`** option.
   However, we strongly recommend installing **Visual Studio 2022 or 2026 IDE** for the best Windows development experience — in our view, it’s the most powerful IDE available.
 
 - **CMake**: If manual build is needed, install [CMake 4.2.0+](https://cmake.org/download/).
-- **Android SDK/NDK**: `setup.ps1 -p android` installs minimum NDK (r23d).
+- **Android SDK/NDK**: `setup.ps1 -p android` installs the minimum NDK version — **r23d** for `axmol-v2`, and **r27d** for `axmol-v3`.
 - **WASM Debugging**: Default emsdk version is `3.1.73`. Use Chrome DevTools for debugging.
 
 ---
