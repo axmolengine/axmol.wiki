@@ -137,8 +137,8 @@ To generate an AAB instead of an APK, simply add the **`-aab`** option.
 
 - **Windows Build Tools**: Axmol supports building without installing the full Visual Studio IDE by using [BuildTools](https://aka.ms/vs/stable/vs_BuildTools.exe).  
   However, we strongly recommend installing **Visual Studio 2022 or 2026 IDE** for the best Windows development experience — in our view, it’s the most powerful IDE available.
-
-- **CMake**: If manual build is needed, install [CMake 4.2.0+](https://cmake.org/download/).
+- **Windows**: Clang is also supported for building the **Win32** target platform.  
+  👉 Use the command: `axmol -cc clang`
 - **Android SDK/NDK**: `setup.ps1 -p android` installs the minimum NDK version — **r23d** for `axmol-v2`, and **r27d** for `axmol-v3`.
 - **WASM Debugging**: Default emsdk version is `3.1.73`. Use Chrome DevTools for debugging.
 
