@@ -2,25 +2,25 @@
 
 ## 🚀 Quick Start
 
-1. **Install PowerShell 7**
+### 1. **Install PowerShell 7**
    - Windows 10+ includes PowerShell 5.x by default, which works. PowerShell 7 is recommended.
    - macOS / Linux: run `setup.ps1` directly.
    - Note: `setup.ps1` can also be executed in **bash mode** on macOS/Linux.
 
-2. **Run the setup script**
+### 2. **Run the setup script**
    ```pwsh
    ./setup.ps1
    ```
    This will install dependencies and configure environment variables. Restart your terminal after completion.
 
-3. **Create a new project**
+### 3. **Create a new project**
    ```pwsh
    axmol new -p dev.axmol.hellocpp -d ./projects -l cpp HelloCpp
    ```
    - `-l` can be `cpp` or `lua`
    - `--portrait` optional, generates a portrait project
 
-4. **Build the project**
+### 4. **Build the project**
    ```pwsh
    axmol -p win32
    ```
@@ -62,14 +62,6 @@ Axmol CLI covers all build needs. If you prefer IDEs:
 
 ## ⚙️ Advanced Configuration / FAQ
 
-- **Execution Policy**  
-  ```pwsh
-  # (Windows Git Clone users)
-  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
-
-  # (Windows ZIP users)
-  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force
-  ```
 - **CMake**: If manual build is needed, install [CMake 4.2.0+](https://cmake.org/download/).
 - **Android SDK/NDK**: `setup.ps1 -p android` installs minimum NDK (r23d).
 - **WASM Debugging**: Default emsdk version is `3.1.73`. Use Chrome DevTools for debugging.
