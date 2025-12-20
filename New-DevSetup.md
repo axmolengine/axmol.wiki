@@ -120,9 +120,17 @@ Axmol CLI covers all build needs for most platforms.
 
 ## 📦 Build Signed Release (APK / AAB)
 
-Useful for CI/CD workflows:  
+Useful for CI/CD workflows:
+
+apk:
+
 ```pwsh
 axmol -p android -a arm64 -xc "-PKEY_STORE_FILE=/path/to/your-app.jks,-PKEY_STORE_PASSWORD=<your_key_store_passwd>,-PKEY_ALIAS=<your_key_alias>,-PKEY_PASSWORD=<your_key_passwd>"
+```
+aab:
+
+```pwsh
+axmol -p android -a arm64 -aab -xc "-PKEY_STORE_FILE=/path/to/your-app.jks,-PKEY_STORE_PASSWORD=<your_key_store_passwd>,-PKEY_ALIAS=<your_key_alias>,-PKEY_PASSWORD=<your_key_passwd>"
 ```
 
 ---
