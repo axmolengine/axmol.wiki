@@ -53,9 +53,9 @@
 
 Axmol CLI covers all build needs. If you prefer IDEs:
 
-- **Visual Studio (Windows)**: Run `axmol build`, then open `build/ProjectName.sln`
-- **Xcode (macOS/iOS/tvOS)**: Run `axmol build -p osx/ios/tvos`, then open the generated `.xcodeproj`
-- **Android Studio**: Run `axmol build -p android`, then open `proj.android`
+- **Visual Studio (Windows)**: Run `axmol -c`, then open `build/ProjectName.sln`
+- **Xcode (macOS/iOS/tvOS)**: Run `axmol -p osx/ios/tvos -c`, then open the generated `.xcodeproj`
+- **Android Studio**: Run `axmol -p android -c`, then open `proj.android`
 
 ---
 
