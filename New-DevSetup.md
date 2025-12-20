@@ -1,4 +1,4 @@
-# Axmol Engine - DevSetup
+# Axmol Engine - Development Setup (Simplified)
 
 ## 🚀 Quick Start
 
@@ -120,22 +120,17 @@ Axmol CLI covers all build needs for most platforms.
 
 ## 📦 Build Signed Release (APK / AAB)
 
-Useful for CI/CD workflows:
-
-apk:
-
+Useful for CI/CD workflows:  
 ```pwsh
 axmol -p android -a arm64 -xc "-PKEY_STORE_FILE=/path/to/your-app.jks,-PKEY_STORE_PASSWORD=<your_key_store_passwd>,-PKEY_ALIAS=<your_key_alias>,-PKEY_PASSWORD=<your_key_passwd>"
-```
-aab:
-
-```pwsh
-axmol -p android -a arm64 -aab -xc "-PKEY_STORE_FILE=/path/to/your-app.jks,-PKEY_STORE_PASSWORD=<your_key_store_passwd>,-PKEY_ALIAS=<your_key_alias>,-PKEY_PASSWORD=<your_key_passwd>"
 ```
 
 ---
 
 ## ⚙️ Advanced Configuration / FAQ
+
+- **Windows Build Tools**: Axmol supports building without installing the full Visual Studio IDE by using [BuildTools](https://aka.ms/vs/stable/vs_BuildTools.exe).  
+  However, we strongly recommend installing **Visual Studio 2022 or 2026 IDE** for the best Windows development experience — in our opinion, it’s the most powerful IDE on the planet.
 
 - **CMake**: If manual build is needed, install [CMake 4.2.0+](https://cmake.org/download/).
 - **Android SDK/NDK**: `setup.ps1 -p android` installs minimum NDK (r23d).
