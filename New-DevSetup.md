@@ -4,6 +4,15 @@
 
 ### 1. **Install PowerShell 7**
    - Windows 10+ includes PowerShell 5.x by default, which works. PowerShell 7 is recommended.
+   - **Execution Policy**  
+  ```pwsh
+  # (Windows Git Clone users)
+  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
+
+  # (Windows ZIP users)
+  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force
+  ```
+
    - macOS / Linux: run `setup.ps1` directly.
    - Note: `setup.ps1` can also be executed in **bash mode** on macOS/Linux.
 
