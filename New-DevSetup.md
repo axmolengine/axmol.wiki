@@ -3,18 +3,21 @@
 ## 🚀 Quick Start
 
 ### 1. **Install PowerShell 7**
-   - Windows 10+ includes PowerShell 5.x by default, which works. PowerShell 7 is recommended.
-   - **Execution Policy**  
-  ```pwsh
-  # (Windows Git Clone users)
-  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
 
-  # (Windows ZIP users)
-  Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force
-  ```
+- **Windows**
+  - Windows 10+ includes PowerShell 5.x by default, which works. PowerShell 7 is recommended.
+  - **Execution Policy (required on Windows)**  
+    ```pwsh
+    # If you cloned the Axmol repository:
+    Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
 
-   - macOS / Linux: run `setup.ps1` directly.
-   - Note: `setup.ps1` can also be executed in **bash mode** on macOS/Linux.
+    # If you downloaded the ZIP release:
+    Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass -Force
+    ```
+
+- **macOS / Linux**
+  - Run `setup.ps1` directly.
+  - Note: `setup.ps1` can also be executed in **bash mode** on macOS/Linux.
 
 ### 2. **Run the setup script**
    ```pwsh
