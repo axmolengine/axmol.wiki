@@ -130,7 +130,7 @@ axmol -p android -a arm64 -xc "-PKEY_STORE_FILE=/path/to/your-app.jks,-PKEY_STOR
 ## ⚙️ Advanced Configuration / FAQ
 
 - **Windows Build Tools**: Axmol supports building without installing the full Visual Studio IDE by using [BuildTools](https://aka.ms/vs/stable/vs_BuildTools.exe).  
-  However, we strongly recommend installing **Visual Studio 2022 or 2026 IDE** for the best Windows development experience — in our opinion, it’s the most powerful IDE on the planet.
+  However, we strongly recommend installing **Visual Studio 2022 or 2026 IDE** for the best Windows development experience — in our view, it’s the most powerful IDE available.
 
 - **CMake**: If manual build is needed, install [CMake 4.2.0+](https://cmake.org/download/).
 - **Android SDK/NDK**: `setup.ps1 -p android` installs minimum NDK (r23d).
