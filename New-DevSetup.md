@@ -56,7 +56,10 @@
 | WASM          | `axmol -p wasm` |
 | WASM64(requires v3)    | `axmol -p wasm64` |
 
-👉 Note: The `axmol` command is a shorthand for `axmol build`. 
+👉 Notes: 
+
+- The default optimize flag is `-O2` (RelWithDebInfo), other build optimize flags: `-O0` (Debug), `-O1` (MinSizeRel), `-O3` (Release)
+- The `axmol` command is a shorthand for `axmol build`. 
 Use `axmol build -h` to see all available options and details.
 
 ---
