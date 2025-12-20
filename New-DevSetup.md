@@ -43,6 +43,7 @@
 | Android AAB   | `axmol build -p android -a arm64 -aab` |
 | tvOS          | `axmol build -p tvos -a arm64 -c` |
 | WASM          | `axmol build -p wasm` |
+| WASM64        | `axmol build -p wasm64` |
 
 👉 Note: `axmol build` can be simplified to just `axmol` when using default options.
 
