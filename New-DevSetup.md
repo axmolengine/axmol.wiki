@@ -18,42 +18,52 @@
 - **macOS / Linux**
   - Run `setup.ps1` directly. (TIPS: `setup.ps1` can also be executed in **bash mode** on macOS/Linux.)
 
-### 2. **Run the setup script**
-   ```pwsh
-   ./setup.ps1
-   ```
-   This will install dependencies and configure environment variables. Restart your terminal after completion.
+### 2. **Install Compiler Toolchain**
 
-### 3. **Create a new project**
-   ```pwsh
-   axmol new -p dev.axmol.hellocpp -d ./projects -l cpp HelloCpp
-   ```
-   - `-l` can be `cpp` or `lua`
-   - `--portrait` optional, generates a portrait project
+- **Windows**: Install **Visual Studio 2022 or 2026** with the **Desktop development with C++** workload.  
+  - For UWP development, also enable the **WinUI application development tools** workload and include the optional component **C++ Universal Windows Platform tools**.
 
-### 4. **Build the project**
-   ```pwsh
-   axmol -p win32
-   ```
-   Replace `-p` with your target platform.
+- **macOS**: Install **Xcode 14.2 or later**.  
+- **Linux**: Ensure GCC/G++ is installed (Ubuntu 22.04+, Debian 12+, ArchLinux).  
+
+### 3. **Run the setup script**
+```pwsh
+./setup.ps1
+```
+This will install dependencies and configure environment variables. Restart your terminal after completion.
+
+### 4. **Create a new project**
+```pwsh
+axmol new -p dev.axmol.hellocpp -d ./projects -l cpp HelloCpp
+```
+- `-l` can be `cpp` or `lua`
+- `--portrait` optional, generates a portrait project
+
+### 5. **Build the project**
+```pwsh
+axmol
+```
+By default, this builds the host target on your development machine.  
+Use the `-p` option to cross‑compile for a different platform.
+
 
 ---
 
 ## 📦 Common Build Commands
 
-| Platform      | Example Command |
-|---------------|-----------------|
-| Windows       | `axmol -p win32` |
-| UWP           | `axmol -p winuwp` |
-| Linux         | `axmol -p linux` |
-| macOS x64     | `axmol -p osx -a x64 -c` |
-| macOS arm64   | `axmol -p osx -a arm64 -c` |
-| iOS (device)  | `axmol -p ios -a arm64 -c` |
-| iOS (sim)     | `axmol -p ios -a x64 -sdk simulator -c` |
-| Android APK   | `axmol -p android -a arm64` |
-| Android AAB   | `axmol -p android -a arm64 -aab` |
-| tvOS          | `axmol -p tvos -a arm64 -c` |
-| WASM          | `axmol -p wasm` |
+| Platform               | Example Command |
+|------------------------|-----------------|
+| Windows                | `axmol -p win32` |
+| UWP                    | `axmol -p winuwp` |
+| Linux                  | `axmol -p linux` |
+| macOS x64              | `axmol -p osx -a x64` |
+| macOS arm64            | `axmol -p osx -a arm64` |
+| iOS (device)           | `axmol -p ios -a arm64 -c` |
+| iOS (sim)              | `axmol -p ios -a x64 -sdk simulator` |
+| Android APK            | `axmol -p android -a arm64` |
+| Android AAB            | `axmol -p android -a arm64 -aab` |
+| tvOS                   | `axmol -p tvos -a arm64 -c` |
+| WASM                   | `axmol -p wasm` |
 | WASM64(requires v3)    | `axmol -p wasm64` |
 
 👉 Notes: 
@@ -68,7 +78,9 @@ Use `axmol build -h` to see all available options and details.
 
 Axmol CLI covers all build needs. If you prefer IDEs:
 
-- **Visual Studio (Windows)**: Run `axmol -c`, then open `build/ProjectName.sln`
+- **Visual Studio (Windows)**: Run `axmol -c`, then open the generated solution file:  
+  - **VS2022** → `build/ProjectName.sln`  
+  - **VS2026** → `build/ProjectName.slnx`
 - **Xcode (macOS/iOS/tvOS)**: Run `axmol -p osx/ios/tvos -c`, then open the generated `.xcodeproj`
 - **Android Studio**: Run `axmol -p android -c`, then open `proj.android`
 
