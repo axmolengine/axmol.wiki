@@ -20,8 +20,8 @@
 
 ### 2. **Install Compiler Toolchain**
 
-- **Windows**: Install **Visual Studio 2022 or 2026** with the **Desktop development with C++** workload.  
-  - For UWP development, also enable the **WinUI application development tools** workload and include the optional component **C++ Universal Windows Platform tools**.
+- **Windows**: Install **Visual Studio 2022 or 2026** with the **`Desktop development with C++`** workload.  
+  - For UWP development, also enable the **`WinUI application development tools`** workload and include the optional component **`C++ Universal Windows Platform tools`**.
 
 - **macOS**: Install **Xcode 14.2 or later**.  
 - **Linux**: Ensure GCC/G++ is installed (Ubuntu 22.04+, Debian 12+, ArchLinux).  
@@ -46,7 +46,6 @@ axmol
 By default, this builds the host target on your development machine.  
 Use the `-p` option to cross‑compile for a different platform.
 
-
 ---
 
 ## 📦 Common Build Commands
@@ -58,31 +57,73 @@ Use the `-p` option to cross‑compile for a different platform.
 | Linux                  | `axmol -p linux` |
 | macOS x64              | `axmol -p osx -a x64` |
 | macOS arm64            | `axmol -p osx -a arm64` |
+| iOS (simulator)        | `axmol -p ios -a x64 -sdk sim` |
 | iOS (device)           | `axmol -p ios -a arm64 -c` |
-| iOS (sim)              | `axmol -p ios -a x64 -sdk simulator` |
+| tvOS (simulator)       | `axmol -p tvos -a arm64 -sdk sim` |
+| tvOS (device)          | `axmol -p tvos -a arm64 -c` |
 | Android APK            | `axmol -p android -a arm64` |
 | Android AAB            | `axmol -p android -a arm64 -aab` |
-| tvOS                   | `axmol -p tvos -a arm64 -c` |
 | WASM                   | `axmol -p wasm` |
 | WASM64(requires v3)    | `axmol -p wasm64` |
 
-👉 Notes: 
+#### 🔑 Common Parameters
 
-- The default optimize flag is `-O2` (RelWithDebInfo), other build optimize flags: `-O0` (Debug), `-O1` (MinSizeRel), `-O3` (Release)
+- **`-p <platform>`**  
+  Specify the target platform, e.g. `win32`, `linux`, `osx`, `ios`, `android`, `wasm`, etc.
+
+- **`-a <arch>`**  
+  Specify the target architecture, e.g. `x64`, `arm64`. This is especially important on multi‑architecture platforms such as macOS, iOS, tvOS, and Android.
+
+- **`-c`**  
+  Generate IDE project files (e.g. Visual Studio `.sln` or Xcode `.xcodeproj`). For iOS/tvOS real device builds this flag is mandatory because code signing is required.
+
+- **`-sdk <name>`**  
+  Specify the SDK type, e.g. `sim` for simulator builds.
+
+- **`-aab`**  
+  Generate an Android AAB package (required by Google Play). By default, APK is generated.
+
+- **`-O<n>`**  
+  Specify the optimization level for builds:  
+  - `-O0` → Debug  
+  - `-O1` → MinSizeRel  
+  - `-O2` → RelWithDebInfo (default)  
+  - `-O3` → Release  
+
+#### 👉 Notes: 
+
+- **You may notice that for iOS (device) and tvOS (device) we added the `-c` flag. This is required because real device builds must be code‑signed. At present, you need to open the generated Xcode project and configure signing manually.**
 - The `axmol` command is a shorthand for `axmol build`. 
 Use `axmol build -h` to see all available options and details.
 
 ---
 
-## 🛠️ Optional IDE Integration
+## 🛠️ IDE Integration
 
-Axmol CLI covers all build needs. If you prefer IDEs:
+Axmol CLI covers all build needs for most platforms.  
+- For **Windows / Linux / macOS (simulator)**, IDEs are optional.  
+- For **iOS/tvOS real devices**, IDEs are required because builds must be code‑signed in Xcode.
 
-- **Visual Studio (Windows)**: Run `axmol -c`, then open the generated solution file:  
+- **Visual Studio (Windows)**  
+  Run `axmol -c`, then open the generated solution file:  
   - **VS2022** → `build/ProjectName.sln`  
   - **VS2026** → `build/ProjectName.slnx`
-- **Xcode (macOS/iOS/tvOS)**: Run `axmol -p osx/ios/tvos -c`, then open the generated `.xcodeproj`
-- **Android Studio**: Run `axmol -p android -c`, then open `proj.android`
+
+- **Xcode (macOS/iOS/tvOS)**  
+  Run `axmol -p osx/ios/tvos -c`, then open the generated `.xcodeproj`  
+  > ⚠️ For iOS/tvOS device builds, you must open the project in Xcode and configure signing manually.
+
+- **Android Studio**  
+  Run `axmol -p android -c`, then open `proj.android`
+
+---
+
+## 📦 Build Signed Release (APK / AAB)
+
+Useful for CI/CD workflows:  
+```pwsh
+axmol -p android -a arm64 -xc "-PKEY_STORE_FILE=/path/to/your-app.jks,-PKEY_STORE_PASSWORD=<your_key_store_passwd>,-PKEY_ALIAS=<your_key_alias>,-PKEY_PASSWORD=<your_key_passwd>"
+```
 
 ---
 
@@ -98,8 +139,8 @@ Axmol CLI covers all build needs. If you prefer IDEs:
 
 Minimal workflow is just three steps:
 
-1. `./setup.ps1`  
-2. `axmol new`  
-3. `axmol build`  
+1. **`./setup.ps1`**  
+2. **`axmol new`**  
+3. **`axmol build`**
 
 Everything else is optional or advanced.
