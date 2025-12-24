@@ -15,7 +15,7 @@ Languages:
  * Lua
 
 Download it:
- * [Latest Release](https://github.com/axmolengine/axmol/releases) / [Gitee](https://gitee.com/simdsoft/axmol) / [SourceForge](https://sourceforge.net/projects/axmol-engine.mirror) / [AtomGit](https://atomgit.com/gh_mirrors/ax/axmol.git)
+ * [Latest Release](https://github.com/axmolengine/axmol/releases) / [Gitee](https://gitee.com/simdsoft/axmol) / [SourceForge](https://sourceforge.net/projects/axmol-engine.mirror) / [AtomGit](https://atomgit.com/axmol/axmol)
  * [How to install](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md)
 
 Important links:
