@@ -55,7 +55,7 @@ Test ENV:
 <img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/858913d1-f9a1-4c20-b373-9a9c94482dba" />
 
 - axmol-3.0.0 on D3D11
-<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/af9e4b3e-a39a-4843-a182-74863cdaab9e" />
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/47284b03-042c-4087-9f06-6bf9ae1b689a" />
 
 - axmol-3.0.0 on Vulkan
 <img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/4d27129a-2272-43da-8a66-c16ac68023bf" />
