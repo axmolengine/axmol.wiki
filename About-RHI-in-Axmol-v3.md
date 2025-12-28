@@ -49,19 +49,16 @@ Test ENV:
 ---
 
 - axmol-2.10.0 on GLES-3.0 (ANGLE D3D11)
-<img width="952" height="682" alt="image" src="https://github.com/user-attachments/assets/3eaf2082-6b09-453c-83e8-0086a4878858" />
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/3eaf2082-6b09-453c-83e8-0086a4878858" />
 
 - axmol-3.0.0 on GLES-3.0 (ANGLE D3D11)
-<img width="958" height="688" alt="image" src="https://github.com/user-attachments/assets/858913d1-f9a1-4c20-b373-9a9c94482dba" />
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/858913d1-f9a1-4c20-b373-9a9c94482dba" />
 
 - axmol-3.0.0 on D3D11
-<img width="958" height="687" alt="image" src="https://github.com/user-attachments/assets/af9e4b3e-a39a-4843-a182-74863cdaab9e" />
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/af9e4b3e-a39a-4843-a182-74863cdaab9e" />
 
 - axmol-3.0.0 on Vulkan
-<img width="955" height="689" alt="image" src="https://github.com/user-attachments/assets/6f7a4657-be90-4fc9-babc-94ad7a613847" />
-with PR [#2916](https://github.com/axmolengine/axmol/pull/2916)
-<img width="480" height="341" alt="vk-2025-12-03" src="https://github.com/user-attachments/assets/7c782eff-ca9d-4633-adbe-66fa17a8a535" />
-
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/4d27129a-2272-43da-8a66-c16ac68023bf" />
 
 - axmol-3.0.0 on D3D12
 <img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/fd066c53-8257-4438-b966-f9ea2ed7b379" />
