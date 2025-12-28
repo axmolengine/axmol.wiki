@@ -64,10 +64,10 @@ with PR [#2916](https://github.com/axmolengine/axmol/pull/2916)
 
 
 - axmol-3.0.0 on D3D12
-<img width="960" height="684" alt="image" src="https://github.com/user-attachments/assets/2ed6af06-2233-4c1e-841d-60472135da3a" />
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/fd066c53-8257-4438-b966-f9ea2ed7b379" />
 
 - cocos2d-x-4.0
-<img width="953" height="683" alt="image" src="https://github.com/user-attachments/assets/6368034c-6d56-4012-94c8-0b1cbbec5983" />
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/6368034c-6d56-4012-94c8-0b1cbbec5983" />
 
 ## FAQ for v3
 
