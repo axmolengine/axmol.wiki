@@ -31,6 +31,7 @@ Test ENV:
 - RAM: 64.0 GB (63.7 GB usable) 4800Mhz
 - Axmol: release build with -O3
 - Axmol: disable axmol ImGui extensions, it's create GPU buffer per-frame.
+- Run Two times, use highest
 
 ### Test Results (Triangles & % Improvement vs 2.10.0 ANGLE)
 
@@ -66,7 +67,7 @@ with PR [#2916](https://github.com/axmolengine/axmol/pull/2916)
 <img width="960" height="684" alt="image" src="https://github.com/user-attachments/assets/2ed6af06-2233-4c1e-841d-60472135da3a" />
 
 - cocos2d-x-4.0
-<img width="962" height="682" alt="image" src="https://github.com/user-attachments/assets/c1c65be2-5bef-4e7d-8f2a-16a375638574" />
+<img width="953" height="683" alt="image" src="https://github.com/user-attachments/assets/6368034c-6d56-4012-94c8-0b1cbbec5983" />
 
 ## FAQ for v3
 
