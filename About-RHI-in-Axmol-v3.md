@@ -35,6 +35,8 @@ Test ENV:
 
 ### Test Results (Triangles & % Improvement vs 2.10.0 ANGLE)
 
+UPDATED on: `Dec 28, 2025`
+
 #### Triangle Rendering Count at 42 FPS
 
 | Version      | Backend              | Triangles | Δ vs cocos2d-4.0 | % vs cocos2d-4.0 |
