@@ -52,7 +52,7 @@ Test ENV:
 <img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/3eaf2082-6b09-453c-83e8-0086a4878858" />
 
 - axmol-3.0.0 on GLES-3.0 (ANGLE D3D11)
-<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/858913d1-f9a1-4c20-b373-9a9c94482dba" />
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/6effe70f-d6a7-48af-a387-279e07f45c05" />
 
 - axmol-3.0.0 on D3D11
 <img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/47284b03-042c-4087-9f06-6bf9ae1b689a" />
