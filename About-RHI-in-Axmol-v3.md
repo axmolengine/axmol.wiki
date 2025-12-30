@@ -25,28 +25,27 @@ Roadmap: https://github.com/axmolengine/axmol/discussions/2650
 
 Test ENV:  
 
-- OS: Windows 11 Pro 25H2 Build 26200.7309
-- GPU: NVIDIA GeForce RTX 4060 Laptop
-- CPU: 13th Gen Intel(R) Core(TM) i9-13900HX   2.20 GHz
-- RAM: 64.0 GB (63.7 GB usable) 4800Mhz
-- Axmol: release build with -O3
-- Axmol: disable axmol ImGui extensions, it's create GPU buffer per-frame.
-- Run Two times, use highest
+- GPU: `NVIDIA GeForce RTX 2060 SUPER`
+- CPU: `Intel(R) Core(TM) i9-10980XE CPU @ 3.00GHz`
+- RAM: `64GB 3200Mhz`
+- OS: `Windows 11 25H2 Build 10.0.26200.7462`
+- Disable extension: `ImGui`
+- Build Config: `Releae`
 
-### Test Results (Triangles & % Improvement vs 2.10.0 ANGLE)
+### Test Results (Triangles & % Improvement vs Cocos2d-x-4.0)
 
-UPDATED on: `Dec 28, 2025`
+UPDATED on: `Dec 30, 2025`
 
 #### Triangle Rendering Count at 42 FPS
 
 | Version      | Backend              | Triangles | Δ vs cocos2d-4.0 | % vs cocos2d-4.0 |
 |--------------|----------------------|-----------|------------------|------------------|
-| axmol-3.0.0  | Vulkan               | 722,209   | +163,867         | **+29.4%**       |
-| axmol-3.0.0  | D3D12                | 719,796   | +161,454         | **+28.9%**       |
-| axmol-3.0.0  | D3D11                | 730,056   | +171,714         | **+30.7%**       |
-| axmol-3.0.0  | ANGLE                | 621,642   | +63,300          | **+11.3%**       |
-| axmol-2.10.0 | ANGLE                | 623,827   | +65,485          | **+11.7%**       |
-| cocos2d-x-4.0| ANGLE                | 558,342   | baseline         | baseline         |
+| axmol-3.0.0  | D3D12                | 445,151   | +156,575         | **+54.2%**       |
+| axmol-3.0.0  | Vulkan               | 444,144   | +155,568         | **+53.9%**       |
+| axmol-3.0.0  | D3D11                | 447,887   | +159,311         | **+55.2%**       |
+| axmol-3.0.0  | ANGLE                | 384,883   | +96,307          | **+33.4%**       |
+| axmol-2.11.0 | ANGLE                | 385,453   | +96,877          | **+33.6%**       |
+| cocos2d-x-4.0| ANGLE                | 288,576   | baseline         | baseline         |
 
 ---
 
