@@ -45,7 +45,8 @@ UPDATED on: `Dec 30, 2025`
 | axmol-3.0.0  | D3D11                | 447,887   | +159,311         | **+55.2%**       |
 | axmol-3.0.0  | ANGLE                | 384,883   | +96,307          | **+33.4%**       |
 | axmol-2.11.0 | ANGLE                | 385,453   | +96,877          | **+33.6%**       |
-| cocos2d-x-4.0| ANGLE                | 288,576   | baseline         | baseline         |
+| cocos2d-x-4.0| OpenGL               | 288,576   | baseline         | baseline         |
+| cocos2d-x-3.10| OpenGL              | 288,702   | baseline         | baseline         |
 
 ---
 
@@ -66,6 +67,10 @@ UPDATED on: `Dec 30, 2025`
 
 - cocos2d-x-4.0
 <img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/6368034c-6d56-4012-94c8-0b1cbbec5983" />
+
+- cocos2d-x-3.10
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/a0e94645-04b7-4506-9881-fcd920b4ed3b" />
+
 
 ## FAQ for v3
 
