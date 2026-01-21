@@ -81,7 +81,7 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
 3. **Add to OpenCollective dashboard**  
    Navigate to:  
    [https://opencollective.com/dashboard/<your_osc_account>/payment-methods](https://opencollective.com/dashboard/<your_osc_account>/payment-methods)  
-   Select **Bank account**, and paste your Wise USD bank account information under **For Expenses**.
+   Select **Bank transfer**, and paste your Wise USD bank account information under **For Expenses**.
 
 4. **Funding policy**  
    Funds you request via Open Source Collective will be transferred **100% into your Wise account**, with **zero transaction fees** — helping preserve every dollar for the Axmol Engine community.
