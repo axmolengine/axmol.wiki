@@ -45,6 +45,7 @@ Overall, about 170 modifications were implemented. Initially, I maintained the e
 - **Aug 1, 2025:** D3D11 RHI was implemented by @halx99
 - **Oct 1, 2025:** `Scorewarrior Limited` added a $2,000/month sponsorship for the Axmol Engine on GitHub, which is truly impressive.
 - **Nov 21, 2025:** Vulkan RHI was implemented by @halx99
+- **Nov 27, 2025:** D3D12 RHI was implemented by @halx99
 
 Now, the Axmol engine and its community have continued to grow steadily. New versions are released every one to two months, often featuring major functional updates and optimizations that enhance the engine’s capabilities.
 
