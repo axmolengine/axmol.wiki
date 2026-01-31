@@ -348,7 +348,10 @@ A. Please use `git clean 3rdparty -dfx`
 
 #### Q. How to switch a third party mirror to gitee?
 
-A. Create an empty file with `1k/.gitee`
+A. 
+
+- For version less or equal to `axmol-v3-416aaec`: Create an empty file with `1k/.gitee`
+- For version greater than `axmol-v3-416aaec`: `echo gitee >1k/.active-mirror`
 
 ***
 
