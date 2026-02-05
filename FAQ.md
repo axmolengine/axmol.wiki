@@ -249,6 +249,7 @@ For desktop apps, it can be an option for the user to turn on or off at runtime.
 #### Q. In my landscape app for Android, after coming back from the background to the foreground, sometimes the image is shifted to the top left. Is there something I can do to avoid it?
 
 A. Sometimes, when coming back to the app from the menu, the OS swaps the values for the screen height and width. 
+EDIT: This issue was resolved in axmol-3.0.0 (unrelease yet in dev branch).
 
 _Expected (correct) output_             
 ![size-issue-1s](https://github.com/user-attachments/assets/f7dfd93e-00da-45ef-ae9b-a30828cfad02)      
