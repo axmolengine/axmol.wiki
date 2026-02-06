@@ -199,7 +199,19 @@ A. `lua-tests` share resources with `cpp-tests`, so please build `cpp-tests` fir
 
 A. For pixel art games and games that need pixel-perfect resolutions or scaling without aliasing, please use `sprite->getTexture()->setAliasTexParameters()` after loading the texture. 
 
-For fonts, please use `FontAtlas::setAliasTexParameters()`. Doubling the font size and then using `setScale(0.5f)` might help make the text sharper.
+If the font used results in blurry text, then a possible work-around is to double the font size, and then scale it to half the size, which may sharpen the text. For example:
+```
+// blurry text using this code
+auto label = Label::createWithTTF("MyFont.ttf", fontSize, TextHAlignment::LEFT, maxLineWidth);
+label->setLineHeight(maxLineHeight);
+// ...
+
+// try this work-around instead
+auto label = Label::createWithTTF("MyFont.ttf", fontSize * 2, TextHAlignment::LEFT, maxLineWidth* 2); // scale font and max line width by 2
+label->setLineHeight(maxLineHeight * 2); // scale max line height by 2
+label->setScale(0.5f);
+// ...
+```
 
 ***
 
