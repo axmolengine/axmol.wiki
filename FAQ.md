@@ -201,6 +201,8 @@ A. For pixel art games and games that need pixel-perfect resolutions or scaling 
 
 For fonts, please use `FontAtlas::setAliasTexParameters()`. Doubling the font size and then using `setScale(0.5f)` might help make the text sharper.
 
+***
+
 #### Q. Android Studio gives me the warning `Android 16 KB alignment: APK (name) is not compatible with 16 KB devices`. What should I do? 
 
 A. Android now requires all `.so` files (e.g. `libc++_shared.so`) to be compiled with 16 KB page alignment as seen [here](https://developer.android.com/guide/practices/page-sizes). Axmol Engine versions before v2.3.0 are 4 KB, so it's recommended to update. By default, Axmol's dynamic link to C++ is standard on Android, so there are two actions to take:
