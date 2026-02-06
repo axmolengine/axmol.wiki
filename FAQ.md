@@ -195,6 +195,12 @@ A. `lua-tests` share resources with `cpp-tests`, so please build `cpp-tests` fir
 
 ## Known issues
 
+#### Q. The images/text in my game appear blurry. How can I make them sharp?      
+
+A. For pixel art games and games that need pixel-perfect resolutions or scaling without aliasing, please use `sprite->getTexture()->setAliasTexParameters()` after loading the texture. 
+
+For fonts, please use `FontAtlas::setAliasTexParameters()`. Doubling the font size and then using `setScale(0.5f)` might help make the text sharper.
+
 #### Q. Android Studio gives me the warning `Android 16 KB alignment: APK (name) is not compatible with 16 KB devices`. What should I do? 
 
 A. Android now requires all `.so` files (e.g. `libc++_shared.so`) to be compiled with 16 KB page alignment as seen [here](https://developer.android.com/guide/practices/page-sizes). Axmol Engine versions before v2.3.0 are 4 KB, so it's recommended to update. By default, Axmol's dynamic link to C++ is standard on Android, so there are two actions to take:
