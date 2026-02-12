@@ -1,7 +1,7 @@
 # Details
 
 Initial release:	2019      
-[Stable release](https://en.wikipedia.org/wiki/Software_release_life_cycle): May 2025       
+[Stable release](https://en.wikipedia.org/wiki/Software_release_life_cycle): Jan 2026       
 [Repository](https://en.wikipedia.org/wiki/Repository_(version_control))      	
 [github.com/axmolengine/axmol](https://github.com/axmolengine/axmol)       
 [Platform](https://en.wikipedia.org/wiki/Computing_platform)	Cross-platform      
