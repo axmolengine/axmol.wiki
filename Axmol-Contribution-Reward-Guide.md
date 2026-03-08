@@ -1,6 +1,11 @@
 # 🌟 Axmol Contribution Reward Guide
 
-`Revision: 1.0.4`
+`Revision: 1.0.5`
+
+`Revision History`:
+
+- 1.0.5: Follow opencollective recent change: Not accept wise payement link, insetad, requires wise USD bank account
+  
 
 Axmol is an open-source engine driven by community contributions.  
 To recognize and encourage contributors, we have established a transparent reward system funded by [OpenCollective](https://opencollective.com/axmol).  
@@ -59,16 +64,7 @@ To recognize and encourage contributors, we have established a transparent rewar
 
 ## 💸 Zero-Fee Payment via Wise PayMe
 
-### ⚠️ Attention
-- **Contributors in the US**: You can use the Wise PayMe permalink following the [step guide](#-step-by-step-instructions).  
-- **Contributors outside the US**: For **each expense claim**, you must create a new payment request at [Wise Request](https://wise.com/flows/request/#/request).  
-  1. Click **“Add amount and notes”**.  
-  2. Enter the required amount and **make sure to select USD as the currency**.  
-  3. Click **“Create payment link”** to generate your unique request link.  
-  - Example: [https://wise.com/pay/r/84HKdlYGhA9t6lk](https://wise.com/pay/r/84HKdlYGhA9t6lk)  
-- **Any request not following these rules will be rejected.**
-
-To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, you are **required** to set up a **Wise PayMe link** and add it to your OSC dashboard.
+To receive funds from Open Source Collective (OSC) without incurring platform or processor fees, you are **required** to set up a **Wise USD bank account details** and add it to your OSC dashboard.
 
 ### ✅ Step-by-Step Instructions
 
@@ -81,7 +77,8 @@ To receive funds from Open Source Collective (OSC) without incurring platform or
 3. **Add to OpenCollective dashboard**  
    Navigate to:  
    [https://opencollective.com/dashboard/<your_osc_account>/payment-methods](https://opencollective.com/dashboard/<your_osc_account>/payment-methods)  
-   Select **Bank transfer**, and paste your Wise USD bank account information under **For Expenses**.
+   Select **Bank transfer**, and paste your Wise USD bank account information under **For Expenses**.  
+   Note: you should select **In the US(ACH)** for `Where's the recipient bank account located?`
 
 4. **Funding policy**  
    Funds you request via Open Source Collective will be transferred **100% into your Wise account**, with **zero transaction fees** — helping preserve every dollar for the Axmol Engine community.
