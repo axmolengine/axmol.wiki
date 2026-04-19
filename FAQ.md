@@ -183,7 +183,17 @@ A. Using Powershell 5 is not recommended since it can't uncompress `cmdlinetools
 
 #### Q. In MacOS, I can't build my app for wasm, getting the error `tool or SDK not found`.
 
-A. Usually this is caused when python3 is installed using brew. Please execute `brew uninstall --force python@3.13` in your terminal, then install Python directly from the [official website](https://www.python.org/downloads/macos/).
+A. Usually this is caused when python3 is installed using brew.  
+**Solutions**:  
+1. **Create a symlink from `python` to `python3`:**
+   ```bash
+   ln -s /opt/homebrew/bin/python3 /opt/homebrew/bin/python
+   ```
+2. Uninstall the Homebrew-installed Python 3 (e.g., version 3.13):
+   ```
+   brew uninstall --force python@3.13
+   ```
+   Then install Python directly from the [official website](https://www.python.org/downloads/macos/).
 
 ***
 
