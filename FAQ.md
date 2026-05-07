@@ -377,12 +377,13 @@ A. Please use `git clean 3rdparty -dfx`
 
 ***
 
-#### Q. How to switch a third party mirror to gitee?
+#### Q. How to switch a third party mirror to gitee or atomgit?
 
 A. 
 
 - For version less or equal to `axmol-v3-416aaec`: Create an empty file with `1k/.gitee`
-- For version greater than `axmol-v3-416aaec`: `echo gitee >1k/.active-mirror`
+- For version greater than `axmol-v3-416aaec`: `echo atomgit >1k/.active-mirror`
+- For versions ≥ 3.0.0-alpha10, add or update `active_mirror=atomgit` in `1k/.env`
 
 ***
 
