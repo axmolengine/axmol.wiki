@@ -205,6 +205,12 @@ A. `lua-tests` share resources with `cpp-tests`, so please build `cpp-tests` fir
 
 ## Known issues
 
+#### Q. How can I change the font size of a `Label::createWithTTF` after the initialization?      
+
+A. Right now there is no direct way to change the font size after the label is created. A workaround is to use `Label::getTTFConfig()`, set the `fontSize` field, then call `Label::setTTFConfig()`.  Please note the method `setSystemFontSize()` only works for system fonts.
+
+***
+
 #### Q. The images/text in my game appear blurry. How can I make them sharp?      
 
 A. For pixel art games and games that need pixel-perfect resolutions or scaling without aliasing, please use `sprite->getTexture()->setAliasTexParameters()` after loading the texture. 
