@@ -15,7 +15,9 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 
 ## Games and other products
 
+* [Anagram Arena](https://www.anagramarena.com/)
 * [Craig of the Creek](https://play.google.com/store/apps/details?id=com.globalfun.craig.google)
+* [Cutter Cards](https://cuttercards.site/)
 * [Flappy Bird Axmol](https://github.com/OscarLeif/FlappyBird-Axmol)
 * [Game Mania World](https://paulocoutinho.pages.dev/gamemania/home/)
 * [Grow Square](https://paulocoutinho.pages.dev/games/)
@@ -28,7 +30,6 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
 * [The Lords of Midnight and Doomdark's Revenge](https://thelordsofmidnight.com/)
 * [Total Battle](https://totalbattle.com/en/)
-* [Anagram Arena](https://www.anagramarena.com/)
 
 Videos:
 
