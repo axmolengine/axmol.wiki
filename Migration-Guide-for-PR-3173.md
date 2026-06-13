@@ -225,6 +225,9 @@ listener->onPointerMove = [](PointerEvent* event) {
     if (event->isCaptured()) {
         // This event was routed to us via pointer capture
     }
+    else {
+        // mouse hover
+    }
 };
 ```
 
