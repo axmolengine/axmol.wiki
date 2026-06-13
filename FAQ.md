@@ -3,7 +3,8 @@
 ## Index
 
 - [About Axmol](https://github.com/axmolengine/axmol/wiki/FAQ#about-axmol)      
-- [Installation and first steps](https://github.com/axmolengine/axmol/wiki/FAQ#installation-and-first-steps)      
+- [Installation and first steps](https://github.com/axmolengine/axmol/wiki/FAQ#installation-and-first-steps)   
+- [Updating Axmol](https://github.com/axmolengine/axmol/wiki/FAQ#updating-axmol)   
 - [Extensions and libraries](https://github.com/axmolengine/axmol/wiki/FAQ#extensions-and-libraries) 
 - [Building](https://github.com/axmolengine/axmol/wiki/FAQ#building) 
 - [Known issues](https://github.com/axmolengine/axmol/wiki/FAQ#known-issues)
@@ -132,6 +133,16 @@ of `EmbedConsole` at current function execution line.*/
 A. The default `CMakeLists.txt` that is generated from the template project utilizes GLOB/GLOB_RECURSE, so you don't need to add a reference to the files manually in the `CMakeLists.txt`. 
 
 Using Windows as an example, to ensure that the Visual Studio project is regenerated with the references to those new source files, then you need to run the `axmol build` command you initially ran to generate the project, but this time with the `-f` parameter.  For example: `axmol build -p win32 -c -f` or `axmol -p win32 -c -f` (since build is the default command). If you don't use GLOB in your `CMakeLists.txt` ([possible reasons](https://stackoverflow.com/questions/1027247/is-it-better-to-specify-source-files-with-glob-or-each-file-individually-in-cmak)), and you add references to the source files to `CMakeLists.txt`, then you use the `axmol build` command without the `-f`: `axmol build -p win32 -c`.
+
+***
+
+## Updating Axmol
+
+#### Q. How can I update Axmol to a newer version?
+
+A. We recommend creating a new project of the same name with the newer version of the engine, and commit it to a temporary source control repository (e.g. using Git). Then, copy the contents of your existing project on top of this newly created project. Using the source control tooling you can easily see what changes have been made versus your own version, since you're comparing it with the temporary repository. You can also see which files are no longer required in the new template, since the temporary repository won't have them in there. 
+
+Please avoid updating by simply overwriting your existing project with the files from a newly generated project. The issue is that you won't know if there are files that are no longer required in the new project, since there is no way to tell if they exist in the new project or not without manually checking. 
 
 ***
 
