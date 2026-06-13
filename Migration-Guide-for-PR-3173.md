@@ -217,7 +217,8 @@ New pointer capture model (similar to W3C Pointer Capture):
 listener->onPointerDown = [](PointerEvent* event) -> bool {
     // Return true to capture the pointer
     // Captured pointer receives all subsequent events until PointerUp/PointerCancel
-    return true;
+    // isPrimaryPressed return true if mouse-left pressed or the first finger touch down
+    return event->isPrimaryPressed();
 };
 
 // Check capture state in move/up handlers
@@ -243,7 +244,7 @@ listener->onPointerHitTest = [](PointerEvent* event, const Camera* camera, Vec3*
     // Custom hit-test logic for this listener's node
     // Return true if the pointer hits this listener's area for the given camera
     Node* target = /* associated node */;
-    Vec2 worldPos = camera->unproject(Vec3(event->getLocation(), 0));
+    Vec2 worldPos = event->getLocation();
     // ... perform hit test ...
     *hitPoint = Vec3(worldPos, 0);
     return true;
