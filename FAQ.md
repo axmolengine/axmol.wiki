@@ -138,7 +138,7 @@ Using Windows as an example, to ensure that the Visual Studio project is regener
 
 ## Updating Axmol
 
-#### Q. How can I update Axmol to a newer version?
+#### Q. How can I update my Axmol project after switching to a newer version of engine?
 
 A. We recommend creating a new project of the same name with the newer version of the engine, and commit it to a temporary source control repository (e.g. using Git). Then, copy the contents of your existing project on top of this newly created project. Using the source control tooling you can easily see what changes have been made versus your own version, since you're comparing it with the temporary repository. You can also see which files are no longer required in the new template, since the temporary repository won't have them in there. 
 
