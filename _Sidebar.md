@@ -12,6 +12,7 @@
 * [Cocos2d-x Migration Guide](https://github.com/axmolengine/axmol/wiki/Cocos2d%E2%80%90x-migration-guide)
 * [SpriteKit to Axmol Engine](https://github.com/axmolengine/axmol/wiki/SpriteKit-to-Axmol)     
 * [Update Guide to 2.3.0+ for Android](https://github.com/axmolengine/axmol/wiki/Update-guide-to-v2.3.0-for-Android)
+* [Migration Guide for PR 3173: Refactor InputSystem](https://github.com/axmolengine/axmol/wiki/Migration-Guide-for-PR-3173)
 
 ### FEATURES
 * [Extensions](https://github.com/axmolengine/axmol/wiki/Extensions)
