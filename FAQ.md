@@ -167,9 +167,11 @@ A. Please check our [Adding External Libraries and Frameworks](https://github.co
 A.
 First, check whether all CI jobs in the main Axmol Engine repository are passing. If they are, the issue is likely caused by a mismatch between your local Axmol Engine branch and the axslcc version you are using. Make sure you always run setup.ps1 after switching branches in your local repository. Additionally, if you switch from the dev branch to axmol-2.10.0 or any earlier version, you must update 1k/build.profile by changing `axslcc=1.9.6+` to `axslcc=1.9.6`.
 
-#### Q. How to build and run ios arm64 simulator
+***
 
-A.  
+#### Q. How to build and run iOS arm64 simulator?
+
+A. Please do the following:  
 
 1. `axmol -p ios -a 'arm64' -sdk 'simulator' -c`
 2. Open the generated axmol.xcodeproj in Xcode.
