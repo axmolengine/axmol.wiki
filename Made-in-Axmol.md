@@ -21,7 +21,7 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Flappy Bird Axmol](https://github.com/OscarLeif/FlappyBird-Axmol)
 * [Game Mania World](https://paulocoutinho.pages.dev/gamemania/home/)
 * [Grow Square](https://paulocoutinho.pages.dev/games/)
-* [Open DeepWorld (OpenDW)](https://github.com/kuroppoi/opendw)
+* [Open DeepWorld (OpenDW)](https://github.com/kuroppoi/opendw) - [Video](https://www.youtube.com/watch?v=fHzQOdTUoMk)
 * [Open Geometry Dash (OpenGD)](https://github.com/Open-GD/OpenGD)
 * [Powerpuff Girls: Mojo Madness](https://play.google.com/store/apps/details?id=com.globalfun.powerpuff.google.free)
 * [Puzzle of Mystralia](https://frankensoft.itch.io/puzzle-of-mystralia)
