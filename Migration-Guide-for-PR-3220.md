@@ -201,6 +201,7 @@ Existing pointer listeners can still receive controller-ray interactions when th
 `DriverContext` has been renamed to `GraphicsCore`. The class now manages the `VulkanInterop*` interface instead of vendor-specific OpenXR compatibility flags. If your code references `DriverContext` directly, replace it with `GraphicsCore`.
 
 - OpenXR runtime rendering currently targets D3D11, D3D12, Vulkan, and Android OpenGL ES bindings where supported by the runtime.
+- **Win32 only**: This PR is validated on Windows desktop only. Android is not tested and not guaranteed to work.
 - Desktop OpenGL and Windows ANGLE GLES are not valid OpenXR graphics backends in this implementation.
 - If the HMD/runtime is unavailable, the OpenXR path logs a warning and falls back to normal scene rendering.
 - OpenXR APIs live in `ax::experimental`.
