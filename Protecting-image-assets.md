@@ -152,6 +152,8 @@ int main()
 Running this will create `Content/Assets_world_1.data`. Now we can delete `Content/Assets_world_1.zip` to avoid shipping it with the game.
 (NOTE: the `input/output` path has `../../` because in this case the Visual Studio project, called `EncryptZip.sln`, is in a folder called `EncryptZip` in the main Axmol game directory, so we need to step out to levels to access Content.)
 
+Please note XORing the data does not necessarily have to be implemented in C++; a small Python application can be used instead.
+
 The next step is to decrypt the `.data`. So in our game scene `init` we'll do:
 ```
     // Decrypt the encrypted .data 
