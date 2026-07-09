@@ -21,6 +21,7 @@ External basic tutorials:
 - [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)
 - [Android: Handling EGL context loss](https://github.com/axmolengine/axmol/wiki/Options-for-handling-EGL-Context-loss-on-Android)
 - [SDF Text Rendering Guide](https://github.com/axmolengine/axmol/wiki/SDF-text-rendering)
+- [Protecting Image Assets](https://github.com/axmolengine/axmol/wiki/Protecting-image-assets) 
 
 External advanced tutorials:
 - [How to implement SteamInput with Axmol](https://github.com/rudiHammad/AxmolSteamInput) by RudiHammad.
