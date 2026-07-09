@@ -36,6 +36,35 @@ axslcc_option(AXSLCC_SOURCE_FILE_EXTENSIONS ".hlsl;.vert;.vsh;.vs;.frag;.fsh;.fs
 axslcc_option(AXSLCC_SOURCE_FILE_EXTENSIONS ".hlsl")
 ```
 
+### AXSLCC_VARIANT_DEFINES — Multi-Output Compilation
+
+> New in PR #3233: replaces the single-variant `AXSLCC_OUTPUT1` property.
+> Supports arbitrary number of compilation variants from one `.hlsl` source.
+
+```cmake
+set_source_files_properties(
+    positionNormalTexture_vs.hlsl
+    skinPositionNormalTexture_vs.hlsl
+    colorNormalTexture_ps.hlsl
+    PROPERTIES AXSLCC_VARIANT_DEFINES "USE_NORMAL_MAPPING=1"
+)
+# → produces: file, file_1 (with -DUSE_NORMAL_MAPPING=1)
+
+# Multiple variants: semicolons separate variants, commas separate defines within a variant
+PROPERTIES AXSLCC_VARIANT_DEFINES "A=1,B=2;C=3"
+# → produces: file, file_1 (-DA=1 -DB=2), file_2 (-DC=3)
+```
+
+| Property | Scope | Format |
+|----------|-------|--------|
+| `AXSLCC_DEFINES` | All outputs | Comma-separated defines |
+| `AXSLCC_VARIANT_DEFINES` | `_N` variant outputs only | Semicolons separate variants; commas separate defines per variant |
+
+**Important**: variant defines are only applied to the `_1`, `_2`, ... outputs.
+The base output (no suffix) is compiled with only `AXSLCC_DEFINES` — never with
+variant defines. This ensures the base output matches the ProgramManager's
+default program pairing.
+
 ### Key Files Involved
 
 | File | Role |
@@ -274,11 +303,13 @@ for each target:
 |-----|------|
 | Attribute remap for HLSL output | `cross_compiler.cpp` |
 | Varying name normalize for GLES | `cross_compiler.cpp` |
+| Save/restore combined sampler names (ESSL/GLSL) | `cross_compiler.cpp` |
 | HLSL source semantic parse for REFL | `utils.cpp` + `reflection.cpp` |
 | `separate_images` for HLSL Texture2D | `reflection.cpp` |
 | `input.` prefix strip from variable names | `utils.cpp` |
 | SEH crash handler + `g_inDxcCompile` flag | `main.cpp` + `compiler.cpp` |
 | `/EHa` for cross-DLL C++ exception catch | `CMakeLists.txt` |
+| N-variant compilation + define parsing refactor | `AXSLCC.cmake` |
 
 ## Backend-Specific Notes
 
