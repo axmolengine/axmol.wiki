@@ -31,6 +31,7 @@
 * [Shaders in Axmol](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)     
 * [Android: Handling EGL context loss](https://github.com/axmolengine/axmol/wiki/Options-for-handling-EGL-Context-loss-on-Android)
 * [SDF Text Rendering Guide](https://github.com/axmolengine/axmol/wiki/SDF-text-rendering)
+* [Protecting Image Assets](https://github.com/axmolengine/axmol/wiki/Protecting-image-assets)
 
 ### ABOUT
 * [About the upcoming Axmol v3](https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3)  
