@@ -187,6 +187,7 @@ float4 main(PS_IN input) : SV_Target0 {
 | `mod(x,y)` | `fmod(x,y)` |
 | `texture(sampler, uv)` | `sampler.Sample(LinearClamp, uv)` |
 | `texture(samplerCube, dir)` | `samplerCube.Sample(LinearClamp, dir)` |
+| `gl_PointSize = val;` | `output.pointSize = val;` (with `[[vk::builtin("PointSize")]]` annotation) |
 | `gl_Position` | `output.position` (SV_Position) |
 | `gl_FragCoord.xy` | `input.gl_FragCoord.xy` (SV_Position) |
 | `FragColor = val;` | `return val;` |
@@ -292,7 +293,7 @@ for each target:
     → glslang → SPIR-V
       → SPIRV-Cross + attribute remap → target output (HLSL/ESSL/GLSL/MSL)
       → SPIR-V raw (for Vulkan, direct copy)
-    → (+ --dxil) DXC → DXIL bytecode (for HLSL targets, optional)
+    → (+ --dxbc) SPIRV-Cross HLSL output → FXC (DXBC) or DXC (DXIL)
     → (+ --reflect) REFL chunk from SPIR-V reflection
   → packed into .sc file (axslcc --sc)
 ```
@@ -404,6 +405,60 @@ struct PS_IN {
 This issue only affects PS shaders paired with a VS from a different file.
 When the VS and PS are written together (same prefix), the declaration order
 is naturally consistent.
+
+### VS_IN Member Declaration Order
+
+**Symptom**: D3D11 debug layer reports at `Draw` time:
+
+```
+D3D11 ERROR: ID3D11DeviceContext::Draw: Input Assembler - Vertex Shader linkage
+error: Signatures between stages are incompatible.
+Semantic 'COLOR' is defined for mismatched hardware registers between the output
+stage and input stage.
+Semantic 'TEXCOORD' is defined for mismatched hardware registers between the output
+stage and input stage.
+```
+
+**Root Cause**: The vertex shader's `VS_IN` struct declares members in a different
+order from the `VertexLayoutKind` layout definition in `VertexLayoutManager.cpp`.
+The axslcc pipeline assigns D3D input registers based on VS_IN declaration order.
+While D3D11 matches IA elements to VS inputs by semantic name+index, some D3D11
+debug layers and GPU drivers additionally validate that the "hardware register"
+indices (derived from declaration order) are consistent between IA output slots and
+VS input registers.
+
+**Example** — `VertexLayoutKind::DrawNode` layout order:
+```
+POSITION → TEXCOORD → COLOR
+```
+
+If `positionColorTextureAsPointsize_vs.hlsl` had:
+```hlsl
+struct VS_IN {
+    float4 a_position : POSITION;
+    float4 a_color : COLOR0;        // register v1
+    float2 a_texCoord : TEXCOORD0;  // register v2
+};
+```
+
+The IA provides `TEXCOORD` at slot 1 and `COLOR` at slot 2, but the VS expects
+`COLOR` at v1 and `TEXCOORD` at v2 — register indices swapped.
+
+**Fix**: Ensure `VS_IN` declaration order matches the vertex layout:
+
+```hlsl
+struct VS_IN {
+    float4 a_position : POSITION;
+    float2 a_texCoord : TEXCOORD0;  // register v1 → matches IA slot 1
+    float4 a_color : COLOR0;        // register v2 → matches IA slot 2
+};
+```
+
+**Affected builtin engine shader**:
+
+| File | Fix |
+|------|-----|
+| `positionColorTextureAsPointsize_vs.hlsl` | Reordered `COLOR0`/`TEXCOORD0` to match `VertexLayoutKind::DrawNode` |
 
 ### Y-Flip Handling with `AXSLC_TARGET_*` Macros
 
