@@ -1,523 +1,354 @@
-# Shader Migration Guide: GLSL → HLSL 5.1 (WIP)
+# Shaders in Axmol 3
 
-> **axmol PR #3233** — Migration of all engine and test shaders from GLSL to HLSL 5.1
+Axmol 3 uses HLSL as the primary shader authoring language. The engine shader
+compiler, `axslcc`, generates the backend shader code and reflection data used
+by D3D11, D3D12, Vulkan, Metal, OpenGL 3.3, and OpenGL ES 3.x.
 
-## Overview
+This page is written for shader authors and engine users. For low-level compiler
+and RHI implementation details, see the source tree documentation under
+`docs/hlsl-spec.md` and `docs/hlsl-faq.md`.
 
-This document describes the complete shader migration from GLSL (OpenGL ES 3.0) to HLSL 5.1 (D3D11/D3D12/Vulkan/GLES) for the axmol engine. The migration covers:
+## What changed in Axmol 3
 
-- **57 builtin engine shaders** (`axmol/renderer/shaders/`)
-- **44 cpp-tests shaders** (`tests/cpp-tests/Source/shaders/`)
-- **2 spine shaders** (`extensions/spine/shaders/`)
-- **19 Live2D shaders** (`extensions/Live2D/.../shaders/`)
+- New shaders should be written in HLSL 5.1 style.
+- Shader stages are identified by filename suffixes such as `_vs.hlsl`,
+  `_ps.hlsl`, `_fs.hlsl`, and `_cs.hlsl`.
+- Vertex inputs are matched by HLSL semantic name and semantic index, not by
+  variable name.
+- Textures, samplers, and uniform buffers should use explicit HLSL registers.
+- The runtime reflection stores final backend resources: vertex inputs,
+  textures, samplers, uniform buffers, and storage resources where applicable.
+- Texture/sampler sampling pairs are compiler-internal lowering data and are not
+  part of the runtime reflection ABI.
 
-## Code Structure Changes
+## File naming
 
-### New vs Old File Extensions
+Use these suffixes:
 
-| Old | New |
-|-----|-----|
-| `.vert` | `_vs.hlsl` |
-| `.frag` | `_ps.hlsl` |
-| `.fsh` | `_ps.hlsl` |
-| `.vsh` | `_vs.hlsl` |
-| `.vs` | `_vs.hlsl` |
-| `.fs` | `_ps.hlsl` |
+| Stage | Suffix | Example |
+| --- | --- | --- |
+| Vertex | `_vs.hlsl` | `positionTexture_vs.hlsl` |
+| Pixel / Fragment | `_ps.hlsl` or `_fs.hlsl` | `positionTexture_ps.hlsl` |
+| Compute | `_cs.hlsl` | `particles_cs.hlsl` |
 
-**Stage detection**: axslcc now detects shader stage **only** from file stem suffix (`_vs`, `_ps`, `_cs`). Legacy extension-based detection removed.
+Use `main` as the entry point unless a specific build rule says otherwise.
 
-### AXSLCC.cmake
+## Always include `base.hlsli` for engine shaders
 
-```cmake
-# Before: supported GLSL + HLSL extensions
-axslcc_option(AXSLCC_SOURCE_FILE_EXTENSIONS ".hlsl;.vert;.vsh;.vs;.frag;.fsh;.fs")
-
-# After: only .hlsl
-axslcc_option(AXSLCC_SOURCE_FILE_EXTENSIONS ".hlsl")
-```
-
-### AXSLCC_VARIANT_DEFINES — Multi-Output Compilation
-
-> New in PR #3233: replaces the single-variant `AXSLCC_OUTPUT1` property.
-> Supports arbitrary number of compilation variants from one `.hlsl` source.
-
-```cmake
-set_source_files_properties(
-    positionNormalTexture_vs.hlsl
-    skinPositionNormalTexture_vs.hlsl
-    colorNormalTexture_ps.hlsl
-    PROPERTIES AXSLCC_VARIANT_DEFINES "USE_NORMAL_MAPPING=1"
-)
-# → produces: file, file_1 (with -DUSE_NORMAL_MAPPING=1)
-
-# Multiple variants: semicolons separate variants, commas separate defines within a variant
-PROPERTIES AXSLCC_VARIANT_DEFINES "A=1,B=2;C=3"
-# → produces: file, file_1 (-DA=1 -DB=2), file_2 (-DC=3)
-```
-
-| Property | Scope | Format |
-|----------|-------|--------|
-| `AXSLCC_DEFINES` | All outputs | Comma-separated defines |
-| `AXSLCC_VARIANT_DEFINES` | `_N` variant outputs only | Semicolons separate variants; commas separate defines per variant |
-
-**Important**: variant defines are only applied to the `_1`, `_2`, ... outputs.
-The base output (no suffix) is compiled with only `AXSLCC_DEFINES` — never with
-variant defines. This ensures the base output matches the ProgramManager's
-default program pairing.
-
-### Key Files Involved
-
-| File | Role |
-|------|------|
-| `axmol/renderer/shaders/base.hlsli` | Common macros, builtin sampler declarations |
-| `axmol/cmake/Modules/AXSLCC.cmake` | Shader build rules |
-| `axslcc/src/` | Offline shader compiler |
-
-## Shader Conversion Patterns
-
-### Vertex Shader: GLSL → HLSL
+Most Axmol shaders should start with:
 
 ```hlsl
-// BEFORE (GLSL)
-#version 310 es
-layout(location = POSITION) in vec3 a_position;
-layout(location = TEXCOORD0) in vec2 a_texCoord;
-layout(location = TEXCOORD0) out vec2 v_texCoord;
-layout(std140, set = 0, binding = 0) uniform vs_ub {
-    mat4 u_MVPMatrix;
-};
-
-void main() {
-    v_texCoord = a_texCoord;
-    gl_Position = u_MVPMatrix * vec4(a_position, 1.0);
-}
-
-// AFTER (HLSL)
 #include "base.hlsli"
+```
 
-struct VS_IN {
-    float3 a_position : POSITION;
-    float2 a_texCoord : TEXCOORD0;
+`base.hlsli` provides:
+
+- built-in sampler presets such as `LinearClamp`, `LinearWrap`, and
+  `PointClamp`;
+- backend target macros such as `AXSLC_TARGET_HLSL`, `AXSLC_TARGET_SPIRV`,
+  `AXSLC_TARGET_GLSL`, `AXSLC_TARGET_ESSL`, and `AXSLC_TARGET_MSL`;
+- helper macros used by existing engine shaders, including coordinate helpers.
+
+## Vertex input semantics
+
+Axmol does not bind vertex data by HLSL member name. It binds by semantic base
+name and semantic index.
+
+```hlsl
+struct VS_IN
+{
+    float3 position : POSITION;
+    float2 uv       : TEXCOORD0;
+    float4 color    : COLOR0;
 };
+```
 
-struct VS_OUT {
-    float2 v_texCoord : TEXCOORD0;
+`POSITION` is equivalent to `POSITION0`. `TEXCOORD1` means semantic base
+`TEXCOORD` with index `1`.
+
+Common mesh semantics:
+
+| Semantic | Typical use |
+| --- | --- |
+| `POSITION` | vertex position |
+| `COLOR0`, `COLOR1` | vertex colors; `COLOR1` is used by some two-color pipelines |
+| `TEXCOORD0` - `TEXCOORD3` | UV channels |
+| `NORMAL` | normal |
+| `TANGENT` | tangent |
+| `BINORMAL` | binormal |
+| `BLENDWEIGHT` | skinning weights |
+| `BLENDINDICES` | skinning joint indices |
+
+Custom rendering code may use custom semantics:
+
+```hlsl
+struct VS_IN
+{
+    float2 localPosition : LOCAL_POSITION0;
+    float4 instanceColor : INSTANCE_COLOR0;
+};
+```
+
+The C++ side must query the same semantic base and index. Avoid designing code
+that depends on member names such as `a_position` or `a_texCoord`.
+
+## Vertex output and pixel input
+
+Use matching semantics between vertex shader outputs and pixel shader inputs.
+Variable names may differ; semantics must match.
+
+```hlsl
+struct VS_OUT
+{
     float4 position : SV_Position;
+    float2 uv       : TEXCOORD0;
+    float4 color    : COLOR0;
 };
 
-cbuffer vs_ub : register(b0, space0) {
+struct PS_IN
+{
+    float2 texcoord : TEXCOORD0;
+    float4 tint     : COLOR0;
+};
+```
+
+`SV_Position` is special:
+
+- vertex shaders write clip-space position through `SV_Position`;
+- pixel shaders may read screen-space position through `SV_Position`;
+- it is not a normal user varying like `TEXCOORD0`.
+
+For point-size output on Vulkan, use:
+
+```hlsl
+struct VS_OUT
+{
+    float4 position : SV_Position;
+    [[vk::builtin("PointSize")]] float pointSize : PSIZE;
+};
+```
+
+## Uniform buffers
+
+Use explicit constant buffer registers.
+
+```hlsl
+cbuffer vs_ub : register(b0, space0)
+{
     float4x4 u_MVPMatrix;
 };
 
-VS_OUT main(VS_IN input) {
-    VS_OUT output;
-    output.position = mul(u_MVPMatrix, float4(input.a_position, 1.0));
-    output.v_texCoord = input.a_texCoord;
-    return output;
-}
-```
-
-### Fragment Shader: GLSL → HLSL
-
-```hlsl
-// BEFORE (GLSL)
-#version 310 es
-precision highp float;
-layout(location = TEXCOORD0) in vec2 v_texCoord;
-layout(set = 1, binding = 0) uniform sampler2D u_tex0;
-layout(std140, set = 0, binding = 1) uniform fs_ub {
-    vec4 u_color;
-};
-layout(location = SV_Target0) out vec4 FragColor;
-
-void main() {
-    FragColor = texture(u_tex0, v_texCoord) * u_color;
-}
-
-// AFTER (HLSL)
-#include "base.hlsli"
-
-struct PS_IN {
-    float2 v_texCoord : TEXCOORD0;
-};
-
-cbuffer fs_ub : register(b1, space0) {
+cbuffer fs_ub : register(b1, space0)
+{
     float4 u_color;
 };
-
-Texture2D u_tex0 : register(t0, space1);
-
-float4 main(PS_IN input) : SV_Target0 {
-    return u_tex0.Sample(LinearClamp, input.v_texCoord) * u_color;
-}
 ```
 
-### Shadertoy / Fullscreen PS (no varying inputs)
+Current engine convention:
+
+| Register | Use |
+| --- | --- |
+| `b0, space0` | vertex-stage uniforms |
+| `b1, space0` | pixel-stage uniforms |
+
+Keep uniform names stable when engine code looks them up by name.
+
+## Textures
+
+Declare textures in `space1` with `t#` registers.
 
 ```hlsl
-#include "base.hlsli"
-
-struct PS_IN {
-    float4 gl_FragCoord : SV_Position;
-};
-
-cbuffer fs_ub : register(b1, space0) {
-    float2 center;
-    float2 resolution;
-    float4 u_Time;
-};
-
-float4 main(PS_IN input) : SV_Target0 {
-    float2 fragCoord = input.gl_FragCoord.xy;
-    // ... shadertoy body ...
-}
-```
-
-## Type Translation Table
-
-| GLSL | HLSL |
-|------|------|
-| `vec2` | `float2` |
-| `vec3` | `float3` |
-| `vec4` | `float4` |
-| `mat4` | `float4x4` |
-| `mat3` | `float3x3` |
-| `mix(a,b,t)` | `lerp(a,b,t)` |
-| `fract(x)` | `frac(x)` |
-| `mod(x,y)` | `fmod(x,y)` |
-| `texture(sampler, uv)` | `sampler.Sample(LinearClamp, uv)` |
-| `texture(samplerCube, dir)` | `samplerCube.Sample(LinearClamp, dir)` |
-| `gl_PointSize = val;` | `output.pointSize = val;` (with `[[vk::builtin("PointSize")]]` annotation) |
-| `gl_Position` | `output.position` (SV_Position) |
-| `gl_FragCoord.xy` | `input.gl_FragCoord.xy` (SV_Position) |
-| `FragColor = val;` | `return val;` |
-| `layout(location=SV_Target0) out vec4 FragColor;` | `float4 main(...) : SV_Target0` |
-
-## Semantic Mapping
-
-| GLSL Location | HLSL Semantic |
-|--------------|---------------|
-| `POSITION` (0) | `POSITION` |
-| `TEXCOORD0` | `TEXCOORD0` |
-| `TEXCOORD1` | `TEXCOORD1` |
-| `NORMAL` | `NORMAL` |
-| `COLOR0` | `COLOR0` |
-| `BINORMAL` | `BINORMAL` |
-| `BLENDINDICES` | `BLENDINDICES` |
-| `BLENDWEIGHT` | `BLENDWEIGHT` |
-
-## Uniform Buffer Layout
-
-```hlsl
-// Vertex shader UBO — set 0 → space 0, binding 0
-cbuffer vs_ub : register(b0, space0) { ... }
-
-// Fragment shader UBO — set 0 → space 0, binding 1
-cbuffer fs_ub : register(b1, space0) { ... }
-```
-
-## Texture and Sampler Bindings
-
-```hlsl
-// Texture at t0 — set 1 → space 1
 Texture2D u_tex0 : register(t0, space1);
 Texture2D u_tex1 : register(t1, space1);
-TextureCube u_cubeTex : register(t0, space1);
-
-// Builtin samplers are declared in base.hlsli
-// Sampling: use LinearClamp, LinearWrap, PointClamp, etc.
-u_tex0.Sample(LinearClamp, uv)
+TextureCube u_Env : register(t0, space1);
 ```
 
-## Legacy Cleanup
-
-### base.hlsli — Removed Macros
+Texture binding and sampler binding are independent in HLSL:
 
 ```hlsl
-// REMOVED — these were GLES2 legacy
-#undef TANGENT
-#undef BINORMAL
-#undef BLENDINDICES
-#undef BLENDWEIGHT
-#define TANGENT TEXCOORD6
-#define BINORMAL TEXCOORD7
-#define BLENDINDICES COLOR1
-#define BLENDWEIGHT COLOR2
+Texture2D albedo : register(t3, space1);
+float4 c = albedo.Sample(LinearClamp, uv); // texture t3, sampler s0
 ```
 
-### base.hlsli — Semantic Fix
+Do not assume the sampler slot equals the texture slot.
+
+## Samplers
+
+Axmol currently supports two practical sampler sources:
+
+| Source | Meaning | Recommended use |
+| --- | --- | --- |
+| Shader preset | sampler state comes from `base.hlsli` presets | preferred for most shaders |
+| TextureOwned | sampler state comes from exactly one associated texture/resource | one non-preset sampler per owner texture |
+
+There is no public runtime API for binding arbitrary custom sampler objects by
+shader sampler name. If you need predictable cross-backend behavior, use the
+built-in presets.
+
+### Shader preset samplers
+
+Use sampler presets from `base.hlsli`:
 
 ```hlsl
-// BEFORE: SPOTLIGHT overlapped with POINTLIGHT array (TEXCOORD2–5)
-#ifndef SPOTLIGHT
-#define SPOTLIGHT TEXCOORD4
-#endif
+Texture2D u_tex0 : register(t0, space1);
 
-// AFTER: moved to TEXCOORD6 (after POINTLIGHT's 4-element range)
-#ifndef SPOTLIGHT
-#define SPOTLIGHT TEXCOORD6
-#endif
+float4 main(PS_IN input) : SV_Target0
+{
+    return u_tex0.Sample(LinearClamp, input.uv);
+}
 ```
 
-### Sampler12.h — Deleted
+Common presets include:
 
-The entire `axmol/rhi/d3d12/Sampler12.h` file was removed. Its `BuiltinSamplers` string contained sampler declarations that are now handled by `base.hlsli`.
+| Name | Register | Kind |
+| --- | --- | --- |
+| `LinearClamp` | `s0, space1` | linear filtering, clamp |
+| `LinearWrap` | `s1, space1` | linear filtering, wrap |
+| `PointClamp` | `s4, space1` | point filtering, clamp |
+| `PointWrap` | `s5, space1` | point filtering, wrap |
+| `AnisoClamp` | `s12, space1` | anisotropic filtering, clamp |
+| `AnisoWrap` | `s13, space1` | anisotropic filtering, wrap |
+| `ShadowCmpClamp` | `s16, space1` | comparison sampler, clamp |
+| `LinearNoMipClamp` | `s20, space1` | linear filtering, no mip, clamp |
+| `PointNoMipClamp` | `s21, space1` | point filtering, no mip, clamp |
 
-### colorUtils.hlsli — Matrix Multiply Fix
+See `base.hlsli` for the complete preset list.
+
+### TextureOwned samplers
+
+TextureOwned sampling means the sampler state is taken from one associated
+texture resource bound by the engine. The texture may internally use or reuse an
+existing built-in sampler state; the shader register still follows Axmol's
+sampler ABI.
+
+The texture register and sampler register do not need to have the same number,
+but `s0` - `s21` are reserved binding slots for ShaderPreset samplers declared
+in `base.hlsli`. TextureOwned samplers should use `s22` or higher:
 
 ```hlsl
-// BEFORE: DXC rejected implicit float3x3 constructor
-return float3x3(colorTransform[0].xyz, colorTransform[1].xyz, colorTransform[2].xyz) * YUV;
+Texture2D u_albedo : register(t3, space1);
+SamplerState u_albedoSampler : register(s22, space1);
 
-// AFTER: explicit matrix construction
-float3x3 m = { colorTransform[0].xyz, colorTransform[1].xyz, colorTransform[2].xyz };
-return mul(m, YUV);
+float4 c = u_albedo.Sample(u_albedoSampler, uv);
 ```
 
-## Tool Changes
+This is not an arbitrary custom sampler. It is a request to use the sampler
+state owned by texture binding `t3`, then bind it at sampler binding `s22`.
 
-### axslcc — New Options
+A TextureOwned sampler must have exactly one owner texture. If multiple textures
+should share the same sampler state, use a ShaderPreset such as `LinearClamp`.
 
-| Option | Description |
-|--------|-------------|
-| `--dxil` | Windows only: compile SPIRV-Cross HLSL output to DXIL bytecode via DXC |
-| `--dxc-reflect` | Windows only: use DXC reflection for REFL chunk (stub, validation only) |
+## OpenGL and OpenGL ES sampler behavior
 
-### axslcc — Compilation Pipeline
+D3D11, D3D12, Vulkan separate mode, and Metal can represent separate textures
+and samplers directly.
 
-axslcc performs per-target front-end compilation to enable source-level target macros:
+OpenGL 3.3 and OpenGL ES 3.x expose combined sampler uniforms in GLSL/ESSL, such
+as `sampler2D`. `axslcc` lowers HLSL texture + sampler usage into final
+combined GLSL resources at compile time. The runtime reflection for GL/GLES
+describes those final combined uniforms.
 
-```
-for each target:
-  HLSL source + -DAXSLC_TARGET_<LANG>=1
-    → glslang → SPIR-V
-      → SPIRV-Cross + attribute remap → target output (HLSL/ESSL/GLSL/MSL)
-      → SPIR-V raw (for Vulkan, direct copy)
-    → (+ --dxbc) SPIRV-Cross HLSL output → FXC (DXBC) or DXC (DXIL)
-    → (+ --reflect) REFL chunk from SPIR-V reflection
-  → packed into .sc file (axslcc --sc)
-```
-
-### axslcc — Key Fixes
-
-| Fix | File |
-|-----|------|
-| Attribute remap for HLSL output | `cross_compiler.cpp` |
-| Varying name normalize for GLES | `cross_compiler.cpp` |
-| Save/restore combined sampler names (ESSL/GLSL) | `cross_compiler.cpp` |
-| HLSL source semantic parse for REFL | `utils.cpp` + `reflection.cpp` |
-| `separate_images` for HLSL Texture2D | `reflection.cpp` |
-| `input.` prefix strip from variable names | `utils.cpp` |
-| SEH crash handler + `g_inDxcCompile` flag | `main.cpp` + `compiler.cpp` |
-| `/EHa` for cross-DLL C++ exception catch | `CMakeLists.txt` |
-| N-variant compilation + define parsing refactor | `AXSLCC.cmake` |
-
-## Backend-Specific Notes
-
-### D3D11/D3D12
-
-- Engine RHI receives **HLSL source code** from SC files
-- D3D12 driver compiles HLSL → DXIL at runtime using DXC
-- Use `--dxil` option for offline DXIL pre-compilation
-
-### GLES (ANGLE / OpenGL ES 3.0)
-
-- SPIRV-Cross generates ESSL 300 from SPIR-V
-- Varying names normalized to strip `input.` prefix
-- GLES linker matches varyings by name
-
-### Vulkan
-
-- SPIR-V binary directly embedded in SC file
-- No cross-compilation needed
-
-### Metal (MSL)
-
-- Not tested yet
-- Metal Y-flip handled by `AXSLC_TARGET_MSL` macro
-
-## Common Pitfalls
-
-### PS_IN / VS_OUT Member Declaration Order
-
-**Symptom**: D3D12 `CreateGraphicsPipelineState` fails:
-
-```
-D3D12 ERROR: ID3D12Device::CreateGraphicsPipelineState: Vertex Shader - Pixel Shader
-linkage error: Signatures between stages are incompatible.
-Semantic 'TEXCOORD' of the input stage has a hardware register component mask that
-is not a subset of the output of the previous stage.
-[STATE_CREATION ERROR #662: CREATEGRAPHICSPIPELINESTATE_SHADER_LINKAGE_REGISTERMASK]
-```
-
-**Root Cause**: The shader compilation pipeline does not preserve HLSL semantic names
-for varyings through the intermediate SPIR-V representation:
-
-1. `glslang` compiles HLSL to SPIR-V, assigning `Location` decorations to struct members in **declaration order** (ignoring the semantic name/index)
-2. `SPIRV-Cross` cross-compiles SPIR-V to HLSL for D3D targets, generating `TEXCOORDn` semantics from `Location` values
-3. If `VS_OUT` and `PS_IN` declare members in different orders, the cross-compiled semantics will mismatch
-
-**Example — incorrect**:
+For cross-backend shaders, avoid sampling one texture with multiple sampler
+states:
 
 ```hlsl
-// VS_OUT (from positionTextureColor_vs.hlsl):
-struct VS_OUT {
-    float4 v_color : COLOR0;       // location 0 → TEXCOORD0
-    float2 v_texCoord : TEXCOORD0; // location 1 → TEXCOORD1
-    float4 position : SV_Position;
-};
-
-// PS_IN (custom):
-struct PS_IN {
-    float2 v_texCoord : TEXCOORD0; // location 0 → TEXCOORD0 (receives v_color!)
-    float4 v_color : COLOR0;       // location 1 → TEXCOORD1 (receives v_texCoord!)
-};
-// → D3D12: PS expects float4 at TEXCOORD1 but VS writes float2 → PSO rejected
+// Avoid for portable Axmol shaders:
+float4 a = u_tex0.Sample(LinearClamp, uv);
+float4 b = u_tex0.Sample(PointClamp, uv);
 ```
 
-**Fix**: Ensure PS_IN member declaration order matches VS_OUT:
+Use separate texture bindings or choose one sampler state for that texture.
 
-```hlsl
-struct PS_IN {
-    float4 v_color : COLOR0;       // location 0 → TEXCOORD0 ✓
-    float2 v_texCoord : TEXCOORD0; // location 1 → TEXCOORD1 ✓
-};
-```
+## Texture sampling operations
 
-**Affected files**: 9 custom PS shaders in `tests/cpp-tests/Source/shaders/` paired with
-`positionTextureColor_vs` had reversed `v_texCoord`/`v_color` order:
+Common GLSL-to-HLSL mappings:
 
-| File | Status |
-|------|--------|
-| `example_Blur_ps.hlsl` | Fixed |
-| `example_Outline_ps.hlsl` | Fixed |
-| `example_Noisy_ps.hlsl` | Fixed |
-| `example_GreyScale_ps.hlsl` | Fixed |
-| `example_Sepia_ps.hlsl` | Fixed |
-| `example_EdgeDetection_ps.hlsl` | Fixed |
-| `example_Bloom_ps.hlsl` | Fixed |
-| `example_CelShading_ps.hlsl` | Fixed |
-| `example_Blur_winrt_ps.hlsl` | Fixed |
-| `example_Normal_ps.hlsl` | Fixed |
-| `example_HorizontalColor_ps.hlsl` | Fixed |
-| `Normal_ps.hlsl` | Already correct |
+| GLSL | HLSL |
+| --- | --- |
+| `texture(tex, uv)` | `tex.Sample(LinearClamp, uv)` |
+| `textureLod(tex, uv, lod)` | `tex.SampleLevel(LinearClamp, uv, lod)` |
+| `textureGrad(tex, uv, dx, dy)` | `tex.SampleGrad(LinearClamp, uv, dx, dy)` |
+| `textureProj(tex, coord)` | write the projection explicitly, then sample |
 
-This issue only affects PS shaders paired with a VS from a different file.
-When the VS and PS are written together (same prefix), the declaration order
-is naturally consistent.
+When migrating from GLSL, verify the exact sampler, coordinate, LOD, gradient,
+and channel usage. AI-assisted translations are useful starting points, but they
+can easily change material behavior.
 
-### VS_IN Member Declaration Order
+## UVs, Y flip, and `AX_Y_UP`
 
-**Symptom**: D3D11 debug layer reports at `Draw` time:
+Do not add Y flips just because the shader is HLSL. Decide from the meaning of
+the data.
 
-```
-D3D11 ERROR: ID3D11DeviceContext::Draw: Input Assembler - Vertex Shader linkage
-error: Signatures between stages are incompatible.
-Semantic 'COLOR' is defined for mismatched hardware registers between the output
-stage and input stage.
-Semantic 'TEXCOORD' is defined for mismatched hardware registers between the output
-stage and input stage.
-```
+| Coordinate meaning | Recommended handling |
+| --- | --- |
+| Mesh or asset UV is already in the texture's expected convention | pass it through unchanged |
+| Asset data or the original shader intentionally used the opposite UV convention | explicitly convert the data, for example `uv.y = 1.0 - uv.y` |
+| Screen-space or render-target coordinate needs a target-origin conversion | use `AX_Y_UP(coord)` |
 
-**Root Cause**: The vertex shader's `VS_IN` struct declares members in a different
-order from the `VertexLayoutKind` layout definition in `VertexLayoutManager.cpp`.
-The axslcc pipeline assigns D3D input registers based on VS_IN declaration order.
-While D3D11 matches IA elements to VS inputs by semantic name+index, some D3D11
-debug layers and GPU drivers additionally validate that the "hardware register"
-indices (derived from declaration order) are consistent between IA output slots and
-VS input registers.
+The short rule:
 
-**Example** — `VertexLayoutKind::DrawNode` layout order:
-```
-POSITION → TEXCOORD → COLOR
-```
+- `1.0 - uv.y` means “this input data should be inverted.”
+- `AX_Y_UP(coord)` means “convert this backend-dependent coordinate to Axmol's
+  expected Y-up convention.”
 
-If `positionColorTextureAsPointsize_vs.hlsl` had:
-```hlsl
-struct VS_IN {
-    float4 a_position : POSITION;
-    float4 a_color : COLOR0;        // register v1
-    float2 a_texCoord : TEXCOORD0;  // register v2
-};
-```
+Some shaders need a manual data-space flip. Some do not. Fullscreen effects,
+render-target reads, and screen-coordinate math are the cases most likely to
+need `AX_Y_UP`.
 
-The IA provides `TEXCOORD` at slot 1 and `COLOR` at slot 2, but the VS expects
-`COLOR` at v1 and `TEXCOORD` at v2 — register indices swapped.
+## Color space and channel checks
 
-**Fix**: Ensure `VS_IN` declaration order matches the vertex layout:
+When converting GLSL to HLSL, pay special attention to:
 
-```hlsl
-struct VS_IN {
-    float4 a_position : POSITION;
-    float2 a_texCoord : TEXCOORD0;  // register v1 → matches IA slot 1
-    float4 a_color : COLOR0;        // register v2 → matches IA slot 2
-};
-```
+- mask textures using `.r`, `.g`, `.b`, or `.a`;
+- normal maps and tangent-space reconstruction;
+- specular, metallic, roughness, and occlusion channels;
+- sRGB versus linear sampling assumptions;
+- alpha premultiplication;
+- branches controlled by material defines or uniform flags.
 
-**Affected builtin engine shader**:
+If a migrated material renders too dark or has unexpected black regions, first
+compare the original GLSL, the HLSL source, and the generated GLSL/ESSL before
+changing RHI binding code.
 
-| File | Fix |
-|------|-----|
-| `positionColorTextureAsPointsize_vs.hlsl` | Reordered `COLOR0`/`TEXCOORD0` to match `VertexLayoutKind::DrawNode` |
+## Target macros
 
-### Y-Flip Handling with `AXSLC_TARGET_*` Macros
+`axslcc` compiles backend variants with target macros:
 
-After migration, the `AXSLC_TARGET_*` macros were removed from shader sources,
-but they are still needed because the Y-axis origin differs between platforms
-(GLSL/ESSL: bottom-left; HLSL/SPIRV/MSL: top-left).
+| Backend output | Defines |
+| --- | --- |
+| D3D/HLSL | `AXSLC_TARGET_HLSL=1` |
+| Vulkan/SPIR-V | `AXSLC_TARGET_SPIRV=1` |
+| Metal/MSL | `AXSLC_TARGET_MSL=1` |
+| OpenGL/GLSL | `AXSLC_TARGET_GLSL=1` |
+| OpenGL ES/ESSL | `AXSLC_TARGET_ESSL=1`, `AXSLC_TARGET_GLSL=1` |
 
-**axslcc** now performs per-target front-end compilation, passing the appropriate
-`AXSLC_TARGET_<LANG>=1` as a preprocessor define via glslang. This allows
-`#include "base.hlsli"` to resolve `#ifdef` conditionals correctly at source level.
+Use backend conditionals sparingly. Prefer one source path unless the coordinate
+origin, platform feature, or backend language really requires a difference.
 
-**`base.hlsli`** provides two macros:
+## Build and shader recompilation
 
-| Macro | Purpose |
-|-------|---------|
-| `AXSLC_UV_TOP` | Flag: 0 = bottom-left (GLSL/ESSL), 1 = top-left (HLSL/SPIRV/MSL) |
-| `AX_Y_UP(v)` | Convert Y to bottom-left convention: `(AXSLC_UV_TOP ? (1.0 - (v).y) : ((v).y))` |
+Axmol's CMake rules compile `.hlsl` sources into `.sc` shader packages through
+`axslcc`.
 
-**`vr_vs.hlsl`** uses `AX_Y_UP` for Y-up texcoord calculation:
+During Axmol 3 alpha, reflection layout and shader ABI may still change. After
+updating `axslcc` or changing reflection-related code, rebuild shader packages
+with the matching compiler before testing runtime rendering.
 
-```hlsl
-output.v_texCoord = float2(input.a_texCoord.x, AX_Y_UP(input.a_texCoord));
-```
+Do not mix old `.sc` files with a newer runtime reflection reader.
 
-**11 fullscreen PS shaders** use `#if AXSLC_UV_TOP` for `gl_FragCoord` Y-flip:
+## Migration checklist
 
-```hlsl
-#if AXSLC_UV_TOP
-    float2 fragCoord = float2(input.gl_FragCoord.x, u_screenSize.y - input.gl_FragCoord.y);
-#else
-    float2 fragCoord = input.gl_FragCoord.xy;
-#endif
-```
-
-| File | Flip source |
-|------|-------------|
-| `example_Heart_ps.hlsl` | `u_screenSize.y` |
-| `example_Julia_ps.hlsl` | `u_screenSize.y` |
-| `example_Flower_ps.hlsl` | `u_screenSize.y` |
-| `example_Mandelbrot_ps.hlsl` | `u_screenSize.y` |
-| `example_Monjori_ps.hlsl` | `u_screenSize.y` |
-| `example_Twist_ps.hlsl` | `u_screenSize.y` |
-| `example_LensFlare_ps.hlsl` | `resolution.y` |
-| `example_Plasma_ps.hlsl` | `u_screenSize.y` |
-| `shadertoy_FireBall_ps.hlsl` | `u_screenSize.y` |
-| `shadertoy_Glow_ps.hlsl` | `u_screenSize.y` |
-| `shadertoy_LensFlare_ps.hlsl` | `u_screenSize.y` |
-
-## Migration Checklist
-
-- [x] Builtin engine shaders (57 files)
-- [x] cpp-tests shaders (44 GLSL → 50 HLSL)
-- [x] spine shaders (2 files)
-- [x] Live2D shaders (19 files)
-- [x] AXSLCC.cmake: only `.hlsl`
-- [x] axslcc: only `_vs`/`_ps`/`_cs` stage detection
-- [x] D3D11/D3D12 basic rendering
-- [x] Vulkan basic rendering
-- [x] GLES (ANGLE) basic rendering
-- [ ] Metal testing
-- [ ] `--dxc-reflect` DXC reflection extraction
-- [ ] `solid_circle`/`solid_capsule` SDF shaders (orphan, no test references)
+- Use HLSL files with `_vs.hlsl`, `_ps.hlsl`, `_fs.hlsl`, or `_cs.hlsl`
+  suffixes.
+- Include `base.hlsli` when using Axmol sampler presets or helper macros.
+- Bind vertex data by semantic name and index, not by variable name.
+- Use explicit registers: `bN, space0` for uniform buffers, `tN, space1` for
+  textures, `s0` - `s21` for ShaderPreset samplers from `base.hlsli`, and
+  `s22+` for TextureOwned samplers.
+- Prefer built-in sampler presets such as `LinearClamp`.
+- Do not assume `tN == sN`; texture and sampler bindings are independent.
+- Avoid one texture sampled with multiple sampler states if GL/GLES is a target.
+- Treat UV flips as data/coordinate semantics, not as a mechanical HLSL rule.
+- Validate texture channels and color-space assumptions when migrating
+  materials.
+- Recompile shaders after changing `axslcc` or reflection layout.
