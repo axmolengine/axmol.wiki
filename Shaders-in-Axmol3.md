@@ -132,7 +132,7 @@ struct VS_OUT
 };
 ```
 
-The [[vk::builtin("PointSize")]] attribute is recognized by axslcc and enables Vulkan point size output.
+The `[[vk::builtin("PointSize")]]` attribute is recognized by axslcc and enables Vulkan point size output.
 OpenGL/OpenGL ES backends translate this output to gl_PointSize.
 D3D11, D3D12, and Metal backends currently render points with a fixed size
 of 1 pixel.
