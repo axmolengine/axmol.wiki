@@ -28,7 +28,7 @@
 ### ADVANCED TUTORIALS  
 * [Memory Management Tutorial](https://github.com/axmolengine/axmol/wiki/Memory-Management)
 * [Adding External Libraries and Frameworks](https://github.com/axmolengine/axmol/wiki/Adding-External-Libraries-and-Frameworks)     
-* [Shaders in Axmol 2.x](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol)     
+* [Shaders in Axmol 2.x](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol-2.x)     
 * [Android: Handling EGL context loss](https://github.com/axmolengine/axmol/wiki/Options-for-handling-EGL-Context-loss-on-Android)
 * [SDF Text Rendering Guide](https://github.com/axmolengine/axmol/wiki/SDF-text-rendering)
 * [Protecting Image Assets](https://github.com/axmolengine/axmol/wiki/Protecting-image-assets)
