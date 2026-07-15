@@ -118,7 +118,11 @@ struct PS_IN
 - pixel shaders may read screen-space position through `SV_Position`;
 - it is not a normal user varying like `TEXCOORD0`.
 
-For point-size output on Vulkan, use:
+## Dynamic Point Size Output
+
+Dynamic point size output is backend dependent.
+Axmol HLSL supports dynamic point size output on OpenGL/OpenGL ES and Vulkan.
+To declare a dynamic point size output, use:
 
 ```hlsl
 struct VS_OUT
@@ -127,6 +131,11 @@ struct VS_OUT
     [[vk::builtin("PointSize")]] float pointSize : PSIZE;
 };
 ```
+
+The [[vk::builtin("PointSize")]] attribute is recognized by axslcc and enables Vulkan point size output.
+OpenGL/OpenGL ES backends translate this output to gl_PointSize.
+D3D11, D3D12, and Metal backends currently render points with a fixed size
+of 1 pixel.
 
 ## Uniform buffers
 
