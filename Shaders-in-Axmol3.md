@@ -10,12 +10,14 @@ and RHI implementation details, see the source tree documentation under
 
 ## What changed in Axmol 3
 
-- New shaders should be written in HLSL 5.1 style.
+- New shaders should use HLSL 2021 syntax within Axmol's Shader Model
+  5.1-compatible portable subset.
 - Shader stages are identified by filename suffixes such as `_vs.hlsl`,
   `_ps.hlsl`, `_fs.hlsl`, and `_cs.hlsl`.
 - Vertex inputs are matched by HLSL semantic name and semantic index, not by
   variable name.
-- Textures, samplers, and uniform buffers should use explicit HLSL registers.
+- Textures, samplers, and uniform buffers should be declared without manual
+  HLSL `register(...)` annotations; `axslcc` assigns deterministic bindings.
 - The runtime reflection stores final backend resources: vertex inputs,
   textures, samplers, uniform buffers, and storage resources where applicable.
 - Texture/sampler sampling pairs are compiler-internal lowering data and are not
@@ -139,67 +141,70 @@ of 1 pixel.
 
 ## Uniform buffers
 
-Use explicit constant buffer registers.
+Declare constant buffers without explicit registers.
 
 ```hlsl
-cbuffer vs_ub : register(b0, space0)
+cbuffer vs_ub
 {
     float4x4 u_MVPMatrix;
 };
 
-cbuffer fs_ub : register(b1, space0)
+cbuffer fs_ub
 {
     float4 u_color;
 };
 ```
 
-Current engine convention:
+Current internal engine convention:
 
-| Register | Use |
+| Assignment | Use |
 | --- | --- |
 | `b0, space0` | vertex-stage uniforms |
 | `b1, space0` | pixel-stage uniforms |
+
+These assignments are reflection/runtime details. User shaders should not spell
+them manually.
 
 Keep uniform names stable when engine code looks them up by name.
 
 ## Textures
 
-Declare textures in `space1` with `t#` registers.
+Declare textures without explicit registers.
 
 ```hlsl
-Texture2D u_tex0 : register(t0, space1);
-Texture2D u_tex1 : register(t1, space1);
-TextureCube u_Env : register(t0, space1);
+Texture2D u_tex0;
+Texture2D u_tex1;
+TextureCube u_Env;
 ```
 
+`axslcc` assigns textures to deterministic backend bindings in source order.
 Texture binding and sampler binding are independent in HLSL:
 
 ```hlsl
-Texture2D albedo : register(t3, space1);
-float4 c = albedo.Sample(LinearClamp, uv); // texture t3, sampler s0
+Texture2D albedo;
+float4 c = albedo.Sample(LinearClamp, uv);
 ```
 
 Do not assume the sampler slot equals the texture slot.
 
 ## Samplers
 
-Axmol currently supports two practical sampler sources:
+Axmol supports two practical sampler sources:
 
 | Source | Meaning | Recommended use |
 | --- | --- | --- |
 | Shader preset | sampler state comes from `base.hlsli` presets | preferred for most shaders |
-| TextureOwned | sampler state comes from exactly one associated texture/resource | one non-preset sampler per owner texture |
+| Custom sampler | sampler state is registered by name from C++ | use when presets do not fit |
 
-There is no public runtime API for binding arbitrary custom sampler objects by
-shader sampler name. If you need predictable cross-backend behavior, use the
-built-in presets.
+Preset samplers are fixed engine-wide. Custom samplers are Program-local and
+must be registered through `SamplerRegistry` before creating the `Program`.
 
 ### Shader preset samplers
 
 Use sampler presets from `base.hlsli`:
 
 ```hlsl
-Texture2D u_tex0 : register(t0, space1);
+Texture2D u_tex0;
 
 float4 main(PS_IN input) : SV_Target0
 {
@@ -209,7 +214,7 @@ float4 main(PS_IN input) : SV_Target0
 
 Common presets include:
 
-| Name | Register | Kind |
+| Name | Internal binding | Kind |
 | --- | --- | --- |
 | `LinearClamp` | `s0, space1` | linear filtering, clamp |
 | `LinearWrap` | `s1, space1` | linear filtering, wrap |
@@ -223,29 +228,37 @@ Common presets include:
 
 See `base.hlsli` for the complete preset list.
 
-### TextureOwned samplers
+### Custom samplers
 
-TextureOwned sampling means the sampler state is taken from one associated
-texture resource bound by the engine. The texture may internally use or reuse an
-existing built-in sampler state; the shader register still follows Axmol's
-sampler ABI.
-
-The texture register and sampler register do not need to have the same number,
-but `s0` - `s21` are reserved binding slots for ShaderPreset samplers declared
-in `base.hlsli`. TextureOwned samplers should use `s22` or higher:
+If the built-in presets do not fit, declare your own `SamplerState`:
 
 ```hlsl
-Texture2D u_albedo : register(t3, space1);
-SamplerState u_albedoSampler : register(s22, space1);
+Texture2D u_tex0;
+SamplerState mySampler;
 
-float4 c = u_albedo.Sample(u_albedoSampler, uv);
+float4 main(PS_IN input) : SV_Target0
+{
+    return u_tex0.Sample(mySampler, input.uv);
+}
 ```
 
-This is not an arbitrary custom sampler. It is a request to use the sampler
-state owned by texture binding `t3`, then bind it at sampler binding `s22`.
+Register the sampler before loading the shader `Program`:
 
-A TextureOwned sampler must have exactly one owner texture. If multiple textures
-should share the same sampler state, use a ShaderPreset such as `LinearClamp`.
+```cpp
+rhi::SamplerDesc desc;
+desc.minFilter    = rhi::SamplerFilter::MIN_LINEAR;
+desc.magFilter    = rhi::SamplerFilter::MAG_LINEAR;
+desc.sAddressMode = rhi::SamplerAddressMode::REPEAT;
+desc.tAddressMode = rhi::SamplerAddressMode::REPEAT;
+SamplerRegistry::getInstance()->registerSampler("mySampler", desc);
+```
+
+Rules:
+
+- Custom sampler names must be unique within the shader.
+- Custom sampler arrays are not supported.
+- Multiple custom samplers are supported in one shader.
+- Registration order does not affect shader logical bindings.
 
 ## OpenGL and OpenGL ES sampler behavior
 
@@ -268,6 +281,19 @@ float4 b = u_tex0.Sample(PointClamp, uv);
 
 Use separate texture bindings or choose one sampler state for that texture.
 
+Multiple custom samplers are portable when each texture binding uses only one
+sampler state:
+
+```hlsl
+Texture2D u_clampedTex;
+Texture2D u_wrappedTex;
+SamplerState clampSampler;
+SamplerState wrapSampler;
+
+float4 a = u_clampedTex.Sample(clampSampler, uv);
+float4 b = u_wrappedTex.Sample(wrapSampler, uv);
+```
+
 ## Texture sampling operations
 
 Common GLSL-to-HLSL mappings:
@@ -282,6 +308,16 @@ Common GLSL-to-HLSL mappings:
 When migrating from GLSL, verify the exact sampler, coordinate, LOD, gradient,
 and channel usage. AI-assisted translations are useful starting points, but they
 can easily change material behavior.
+
+## Unsupported HLSL resource forms
+
+Some legal HLSL resource forms are intentionally rejected until Axmol has a
+defined portable RHI binding model for them. Examples include:
+
+- `ConstantBuffer<T>`; use ordinary `cbuffer` declarations.
+- `Texture2DMS` and `Texture2DMSArray`.
+- `AppendStructuredBuffer<T>` and `ConsumeStructuredBuffer<T>`.
+- rasterizer ordered resources such as `RasterizerOrderedTexture2D<T>`.
 
 ## UVs, Y flip, and `AX_Y_UP`
 
@@ -351,10 +387,11 @@ Do not mix old `.sc` files with a newer runtime reflection reader.
   suffixes.
 - Include `base.hlsli` when using Axmol sampler presets or helper macros.
 - Bind vertex data by semantic name and index, not by variable name.
-- Use explicit registers: `bN, space0` for uniform buffers, `tN, space1` for
-  textures, `s0` - `s21` for ShaderPreset samplers from `base.hlsli`, and
-  `s22+` for TextureOwned samplers.
+- Declare resources without manual `register(...)` annotations; `axslcc`
+  assigns backend bindings.
 - Prefer built-in sampler presets such as `LinearClamp`.
+- Use `SamplerRegistry` for custom sampler states, and register custom sampler
+  names before creating the `Program`.
 - Do not assume `tN == sN`; texture and sampler bindings are independent.
 - Avoid one texture sampled with multiple sampler states if GL/GLES is a target.
 - Treat UV flips as data/coordinate semantics, not as a mechanical HLSL rule.
