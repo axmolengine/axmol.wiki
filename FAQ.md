@@ -65,13 +65,15 @@ A. You can choose between C++ and Lua when creating a [new project](https://gith
 
 ## Installation and first steps
 
-#### Q. In Windows, when executing axmol Powershell scripts (e.g. `setup.ps1`), I’m getting the error "`setup.ps1 cannot be loaded because running scripts is disabled on this system.`"
+#### Q. In Windows, when executing Axmol PowerShell scripts (e.g. `setup.ps1`), I’m getting the error "`setup.ps1 cannot be loaded because running scripts is disabled on this system.`"
 
-A. If you downloaded and installed Axmol from a ZIP file archive, then Windows systems will place restrictions on the content of that archive. In this case, Powershell scripts that exist in the archive are not trusted by Windows, unless you set the Powershell ExecutionPolicy to allow for this, which you can read about in the [DevSetup](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md) guide.  To avoid this issue, it may be more convenient to use git and clone the axmol repository instead, since Windows will not have the same restriction on files created locally, as is the case with the git clone command. You will still need to set the Powershell ExecutionPolicy to `RemoteSigned`, which will allow Windows to run the Powershell scripts, but this policy is more secure than the one required to run scripts from the ZIP archive.
+A. If you downloaded and installed Axmol from a ZIP file archive, then Windows systems will place restrictions on the content of that archive. In this case, Powershell scripts that exist in the archive are not trusted by Windows, unless you set the PowerShell ExecutionPolicy to allow for this, which you can read about in the [DevSetup](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md) guide.  
+
+To avoid this issue, it may be more convenient to use git and clone the Axmol repository instead, since Windows will not have the same restriction on files created locally, as is the case with the git clone command. You will still need to set the PowerShell ExecutionPolicy to `RemoteSigned`, which will allow Windows to run the Powershell scripts, but this policy is more secure than the one required to run scripts from the ZIP archive.
 
 ***
 
-#### Q. In MacOS, when executing the `axmol new` command inside Powershell, a plain text file called `axmol` opens, and nothing else happens.
+#### Q. In MacOS, when executing the `axmol new` command inside PowerShell, a plain text file called `axmol` opens, and nothing else happens.
 
 A. In some cases, if you downloaded and installed Axmol from a ZIP file archive, the executable permissions of the `axmol` file are removed. In order to avoid this, please extract the file using PowerShell's `Expand-Archive`. Doing that will preserve the executable permissions as indicated in [DevSetup.md](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md):
 
