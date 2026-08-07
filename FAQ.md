@@ -83,7 +83,7 @@ Expand-Archive -Path <path-to-downloaded.zip> -DestinationPath ./axmol -Force
 
 Another option is to go to `axmol/tools/cmdline` in the terminal and manually restore the privileges with `chmod +x axmol`.
 
-If you don't need an older version, cloning the Axmol repository from GitHub is another solution to consider, since it doesn't have this issue.
+Cloning the Axmol repository from GitHub is another solution to consider, since it doesn't have this issue.
 
 ***
 
