@@ -71,6 +71,20 @@ A. If you downloaded and installed Axmol from a ZIP file archive, then Windows s
 
 ***
 
+#### Q. In MacOS, when executing the `axmol new` command inside Powershell, a plain text file called `axmol` opens, and nothing else happens.
+
+A. In some cases, if you downloaded and installed Axmol from a ZIP file archive, the executable permissions of the `axmol` file are removed. In order to avoid this, please extract the file using PowerShell's `Expand-Archive`. Doing that will preserve the executable permissions as indicated in [DevSetup.md](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md):
+
+```
+Expand-Archive -Path <path-to-downloaded.zip> -DestinationPath ./axmol -Force
+```
+
+Another option is to go to `axmol/tools/cmdline` in the terminal and manually restore the privileges with `chmod +x axmol`.
+
+If you don't need an older version, cloning the Axmol repository from GitHub is another solution to consider, since it doesn't have this issue.
+
+***
+
 #### Q. In MacOS, when opening the project in Xcode and clicking over any file, I get a message indicating I have no permission to access it. Why is this happening?
 
 A. You probably have your project inside the Documents folder. Go to `Settings` -> `Privacy & Security` -> `Files & Folders`, and under `Xcode`, activate the toggle `Documents folder`. The process is the same for any other OS protected folder (e.g. Desktop). Another option is to move the project out of the Documents folder, and set it in a specific folder (e.g. `dev`) somewhere else in your hard drive.
