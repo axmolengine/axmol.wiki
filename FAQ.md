@@ -75,7 +75,7 @@ To avoid this issue, it may be more convenient to use git and clone the Axmol re
 
 #### Q. In MacOS, when executing the `axmol new` command inside PowerShell, a plain text file called `axmol` opens, and nothing else happens.
 
-A. In some cases, if you downloaded and installed Axmol from a ZIP file archive, the executable permissions of the `axmol` file are removed. In order to avoid this, please extract the file using PowerShell's `Expand-Archive`. Doing that will preserve the executable permissions as indicated in [DevSetup.md](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md):
+A. In some cases, if you downloaded and installed Axmol from a ZIP file archive, the executable permissions of the `axmol` file are removed. In order to avoid this, please extract the file using PowerShell's `Expand-Archive`. Doing that will preserve the executable permissions as indicated in [DevSetup](https://github.com/axmolengine/axmol/blob/dev/docs/DevSetup.md#2-get-the-source-code):
 
 ```
 Expand-Archive -Path <path-to-downloaded.zip> -DestinationPath ./axmol -Force
