@@ -1,5 +1,3 @@
-# Update guide for Android
-
 ## Update AGP to version 9.0+
 
 When updating AGP from 8 to 9, several errors will appear due to deprecations: `android.applicationVariants` inside `build.gradle` doesn't work anymore, so it has to be updated. 
