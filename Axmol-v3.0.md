@@ -19,8 +19,8 @@ PRLinux: https://github.com/axmolengine/axmol/pull/3071
 
 ### New Shader system
 
-https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol3
-
+https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol3    
+PR: https://github.com/axmolengine/axmol/pull/3233
 ***
 
 ### Updated physics engines: Box2d 3.x and JoltPhysics 5.x integration
@@ -59,3 +59,11 @@ PR: https://github.com/axmolengine/axmol/pull/3197
 ### Spine 4.3 support
 
 PR: https://github.com/axmolengine/axmol/pull/3196
+
+## Sponsors
+
+### Financial and transparency updates
+
+https://github.com/axmolengine/axmol/discussions/3238
+
+
