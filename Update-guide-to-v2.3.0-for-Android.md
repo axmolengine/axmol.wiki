@@ -1,3 +1,120 @@
+# Update guide for Android
+
+## Update AGP to version 9.0+
+
+When updating AGP from 8 to 9, several errors will appear due to deprecations: `android.applicationVariants` inside `build.gradle` doesn't work anymore, so it has to be updated. 
+
+The following code:
+
+```
+android.applicationVariants.configureEach { variant ->
+    def variantName = variant.name.capitalize()
+    tasks.register("copy${variantName}ContentToAssets") {
+        doFirst {
+            delete "${projectDir}/build/assets"
+        }
+        doLast {
+            copy {
+                from "${projectDir}/../../Content"
+                into "${projectDir}/build/assets"*/
+                //exclude "**/*.gz"
+            /*}
+            copy {
+                from "${projectDir}/build/runtime/axslc"
+                into "${projectDir}/build/assets/axslc"
+            }
+        }
+    }
+}
+
+project.afterEvaluate {
+    android.applicationVariants.configureEach { variant ->
+        def variantName = variant.name.capitalize()
+        def copyTask = tasks.named("copy${variantName}ContentToAssets")
+
+        // !!!IMPORTANT: This copy task must depend on the native build task.
+        // Without this dependency, the copy step may run before native libraries
+        // are built, resulting in incomplete or outdated assets being packaged
+        // into the APK. Do not remove or modify this dependency, as it ensures
+        // the correct build order: native build -> copy assets -> merge assets -> AAB/APK.
+        copyTask.configure {
+            dependsOn(tasks.named("externalNativeBuild${variantName}"))
+        }
+
+        tasks.named("merge${variantName}Assets").configure {
+            dependsOn(copyTask)
+        }
+    }
+}
+```
+becomes:
+```
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        // Put your variant customization logic here
+        def variantName = variant.name.capitalize()
+        tasks.register("copy${variantName}ContentToAssets") {
+            doFirst {
+                delete "${projectDir}/build/assets"
+            }
+            doLast {
+                copy {
+                    from "${projectDir}/../../Content"
+                    into "${projectDir}/build/assets"
+                    exclude "**/*.gz"
+                }
+                copy {
+                    from "${projectDir}/build/runtime/axslc"
+                    into "${projectDir}/build/assets/axslc"
+                }
+            }
+        }
+    }
+}
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        def variantName = variant.name.capitalize()
+        def copyTask = tasks.named("copy${variantName}ContentToAssets")
+
+        // !!!IMPORTANT: This copy task must depend on the native build task.
+        copyTask.configure {
+            dependsOn(tasks.named("externalNativeBuild${variantName}"))
+        }
+
+        project.afterEvaluate {
+            tasks.named("merge${variantName}Assets").configure {
+                dependsOn(copyTask)
+            }
+        }
+    }
+}
+```
+If you want to support AGP 8.x and AGP 9.x at the same time, you can use the following condition:
+```
+import com.android.build.api.AndroidPluginVersion
+
+def agpVersion = AndroidPluginVersion.getCurrent()
+def isAgp9OrHigher = agpVersion >= 9
+
+if (isAgp9OrHigher) {  
+   // New code here
+} else {
+   // Old code here
+}
+```
+After that, you'll have to change this line:     
+```
+proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+```      
+to this:      
+```
+proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+```
+***
+
+## Update to v2.3.0 from older versions
+
 For v2.3.0+ of Axmol, the project template has changed, so any projects being moved to that version need to be updated. Most of the changes are in the `proj.android` folder, such as `app/build.gradle`. Also, a file named `.axproj` now exists in the root of the project, which is where all the configuration goes (such as the NDK version, min SDK, etc. for Android).
 
 If you see the error, `java.lang.Exception: No installed ndk found, required 23.3.*`, then it means that you need to install NDK r23d (23.3.12186248) or higher. The Android Studio SDK Manager does *not* have this version listed, so you cannot install it from there.  Running the following command from inside the Axmol root folder will install NDK r23d:
