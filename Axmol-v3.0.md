@@ -2,6 +2,10 @@
 
 ## General
 
+### Now Axmol is ISO c++23 standard
+
+***
+
 ### Now Axmol supports D3D11, D3D12 and Vulkan
 
 With speed improvements over 50% compared with Cocos2d-x v4.0
@@ -65,6 +69,14 @@ PR: https://github.com/axmolengine/axmol/pull/3197
 ### Spine 4.3 support
 
 PR: https://github.com/axmolengine/axmol/pull/3196
+
+***
+
+## Full list of improvements
+
+https://github.com/axmolengine/axmol/discussions/2650
+
+***
 
 ## Sponsors
 
