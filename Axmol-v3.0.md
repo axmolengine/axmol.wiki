@@ -12,14 +12,21 @@ https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3
 
 ### Added ARM support for Windows and Linux
 
-PR Windows: https://github.com/axmolengine/axmol/pull/3074
+PR Windows: https://github.com/axmolengine/axmol/pull/3074      
 PRLinux: https://github.com/axmolengine/axmol/pull/3071
 
 ***
 
-### New Shaders system
+### New Shader system
 
 https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol3
+
+***
+
+### Updated physics engines: Box2d 3.x and JoltPhysics 5.x integration
+
+Box2d PR: https://github.com/axmolengine/axmol/pull/3095      
+Jolt PR: https://github.com/axmolengine/axmol/pull/3124#issuecomment-4378366550
 
 ***
 
@@ -31,7 +38,7 @@ https://github.com/axmolengine/axmol/wiki/Migration-Guide-for-PR-3173
 
 ### Support text rendering with Apple HVF
 
-PR: [text](url)https://github.com/axmolengine/axmol/pull/3118
+PR: https://github.com/axmolengine/axmol/pull/3118
 
 ***
 
@@ -40,3 +47,15 @@ PR: [text](url)https://github.com/axmolengine/axmol/pull/3118
 ### Native Effekseer 1.80.x integration with OpenGL, D3D11/12, Vulkan and Metal support
 
 PR:  https://github.com/axmolengine/axmol/pull/3259
+
+***
+
+### Upgraded Live2D Cubism Framework to R5.5 with advanced blending, new updater system, and cross-platform launch API
+
+PR: https://github.com/axmolengine/axmol/pull/3197     
+
+***
+
+### Spine 4.3 support
+
+PR: https://github.com/axmolengine/axmol/pull/3196
