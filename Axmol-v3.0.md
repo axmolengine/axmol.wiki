@@ -2,7 +2,7 @@
 
 ## General
 
-### Now Axmol is ISO c++23 standard
+### Now Axmol is C++23 standard
 
 ***
 
