@@ -48,7 +48,8 @@ PR: https://github.com/axmolengine/axmol/pull/3118
 
 ### Added compile-time selectable profiling backend with Tracy integration
 
-PR: https://github.com/axmolengine/axmol/pull/3239 (Thank you [unfiv](https://github.com/unfiv))
+PR: https://github.com/axmolengine/axmol/pull/3239 (Thank you [unfiv](https://github.com/unfiv))     
+Tracy repo: https://github.com/wolfpld/tracy
 
 ***
 
