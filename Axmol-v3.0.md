@@ -85,4 +85,5 @@ https://github.com/axmolengine/axmol/discussions/2650
 
 https://github.com/axmolengine/axmol/discussions/3238
 
+Star us on GitHub
 
