@@ -25,6 +25,12 @@ PR Linux: https://github.com/axmolengine/axmol/pull/3071
 
 ***
 
+### Added VR support with OpenXR-backed scene composition and XR controller input
+
+PR: https://github.com/axmolengine/axmol/pull/3220
+
+***
+
 ### New Shader system
 
 https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol3    
@@ -41,12 +47,6 @@ Jolt PR: https://github.com/axmolengine/axmol/pull/3124#issuecomment-4378366550
 ### Complete refactor of Input System
 
 https://github.com/axmolengine/axmol/wiki/Migration-Guide-for-PR-3173
-
-***
-
-### Added VR support with OpenXR-backed scene composition and XR controller input
-
-PR: https://github.com/axmolengine/axmol/pull/3220
 
 ***
 
@@ -89,15 +89,13 @@ PR: https://github.com/axmolengine/axmol/pull/3196
 
 ***
 
-## Full list of improvements
+# Full list of improvements
 
 https://github.com/axmolengine/axmol/discussions/2650
 
 ***
 
-## Sponsors
-
-### Financial and transparency updates
+# Financial updates
 
 https://github.com/axmolengine/axmol/discussions/3238
 
