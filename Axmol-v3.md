@@ -107,7 +107,17 @@ Also, we make regular financial transparency updates, [like this one](https://gi
 
 ## What's next
 
+Axmol v3 is ready for production, but all the big updates come with the possibility of new bugs or instabilities, so our current objective is to make this v3 as stable as possible with the next revisions.
 
+And of course, in the long term, we'll keep updating the engine to support new technologies that are to come. Stability and support is the most important quality of a game engine, since the game developers are going to invest long years developing their games and updating them, decades in a lot of cases.
 
-Star us on GitHub
+## Support us!
+
+If you want to support us, please spread the word about this update! Of course we'll love to see articles or videos about the engine, but just telling your friends is enough. 
+
+Even better, a financial contribution will be great, please read here
+
+If you are even deeper into Axmol, PR are welcome
+
+And of course, starring us in GitHub is always welcome. Thank you very much for reading, and we are looking forward to seeing your next projects made with Axmol Engine!
 
