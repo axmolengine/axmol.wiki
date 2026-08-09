@@ -17,7 +17,7 @@ https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3
 ### Added ARM support for Windows and Linux
 
 PR Windows: https://github.com/axmolengine/axmol/pull/3074      
-PRLinux: https://github.com/axmolengine/axmol/pull/3071
+PR Linux: https://github.com/axmolengine/axmol/pull/3071
 
 ***
 
