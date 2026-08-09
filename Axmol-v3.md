@@ -1,8 +1,12 @@
 # Axmol v3: the biggest update so far
 
+
+
 ## General
 
 ### Now Axmol is C++23 standard
+
+We know a lot of users choose Axmol because it's a C++ game engine without a graphic interface. With the transition of Cocos2d-x to Axmol, C++ version was updated from 11 to 20, and now with Axmol v3 we give it a new bump up to C++23. 
 
 ***
 
