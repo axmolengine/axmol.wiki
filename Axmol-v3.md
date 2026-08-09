@@ -1,4 +1,4 @@
-# Axmol 3.0: the biggest update so far
+# Axmol v3: the biggest update so far
 
 ## General
 
