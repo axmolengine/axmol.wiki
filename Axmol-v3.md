@@ -14,9 +14,9 @@ We know a lot of users choose Axmol because it's a C++ game engine, and they are
 
 Together with OpenGL and Metal, Axmol v3 adds three more RHI (Render Hardware Interface) to the list: DirectX 11, DirectX 12 and Vulkan. This brings performance improvements around 55% compared with OpenGL (used by Cocos2d-x v4.0), and a 17% versus ANGLE, available in both Axmol v2 and Axmol v3. More info about the performance tests and how to switch between RHIs in [this wiki page](https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3).
 
-### And also it supports Dynamic RHI
+### Added Dynamic RHI
 
-PR: https://github.com/axmolengine/axmol/pull/3008
+As a true multiplatform game engine, having a Dynamic RHI who chooses the best RHI for each device was a very important goal of this update. More info in this [PR - 3008](https://github.com/axmolengine/axmol/pull/3008).
 
 ***
 
