@@ -6,15 +6,13 @@
 
 ### Now Axmol is C++23 standard
 
-We know a lot of users choose Axmol because it's a C++ game engine without a graphic interface. With the transition of Cocos2d-x to Axmol, C++ version was updated from 11 to 20, and now with Axmol v3 we give it a new bump up to C++23. 
+We know a lot of users choose Axmol because it's a C++ game engine, and they are passionate with the language. With the transition of Cocos2d-x to Axmol, C++ version was updated from 11 to 20, and now with the new Axmol v3 we give it a new bump up, to C++23. 
 
 ***
 
 ### Now Axmol supports D3D11, D3D12 and Vulkan
 
-With speed improvements over 50% compared with Cocos2d-x v4.0
-
-https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3
+Together with OpenGL and Metal, Axmol v3 adds three more RHI (Render Hardware Interface) to the list: DirectX 11, DirectX 12 and Vulkan. This brings performance improvements around 55% compared with OpenGL (used by Cocos2d-x v4.0), and a 17% versus ANGLE, available in both Axmol v2 and Axmol v3. More info about the performance tests and how to switch between RHIs in [this wiki page](https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3).
 
 ### And also it supports Dynamic RHI
 
