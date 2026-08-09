@@ -12,6 +12,10 @@ With speed improvements over 50% compared with Cocos2d-x v4.0
 
 https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3
 
+### And also it supports Dynamic RHI
+
+PR: https://github.com/axmolengine/axmol/pull/3008
+
 ***
 
 ### Added ARM support for Windows and Linux
@@ -37,6 +41,12 @@ Jolt PR: https://github.com/axmolengine/axmol/pull/3124#issuecomment-4378366550
 ### Complete refactor of Input System
 
 https://github.com/axmolengine/axmol/wiki/Migration-Guide-for-PR-3173
+
+***
+
+### Added VR support with OpenXR-backed scene composition and XR controller input
+
+PR: https://github.com/axmolengine/axmol/pull/3220
 
 ***
 
