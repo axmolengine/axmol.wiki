@@ -35,20 +35,22 @@ With the efficiency of ARM chips compared with x86, ARM laptops and other small 
 
 ### Added VR support with OpenXR-backed scene composition and XR controller input
 
-PR: https://github.com/axmolengine/axmol/pull/3220
+Now Axmol supports VR devices through OpenXR, including controllers. Please check [this PR - #3220](https://github.com/axmolengine/axmol/pull/3220) for more info.
 
 ***
 
 ### New Shader system
 
-https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol3    
-PR: https://github.com/axmolengine/axmol/pull/3233
+Again, in order to make Axmol true cross-platform, we moved the shader language to HLSL. Now developers can maintain a single HLSL source file, and the compiler automatically translates it to the correspondent RHI. For those developers migrating their game to Axmol v3, we prepared [a wiki page for their reference](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol3). For more info about the update, please check the [PR - #3233](https://github.com/axmolengine/axmol/pull/3233).
+
 ***
 
 ### Updated physics engines: Box2d 3.x and JoltPhysics 5.x integration
 
-Box2d PR: https://github.com/axmolengine/axmol/pull/3095      
-Jolt PR: https://github.com/axmolengine/axmol/pull/3124#issuecomment-4378366550
+The release of the latest Box2d 3.0 was of great impact due to all the improvements it brought. Now we support it in Axmol v3, together with Jolt for 3D scenes. Please check the PRs for more info:
+
+[Box2d PR - #3074](https://github.com/axmolengine/axmol/pull/3095)      
+[Jolt PR - #3124](https://github.com/axmolengine/axmol/pull/3124)
 
 ***
 
