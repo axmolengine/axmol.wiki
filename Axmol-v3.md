@@ -2,27 +2,27 @@
 
 After several months of hard work from maintainers and contributors, Axmol v3 is here, the biggest change for the engine since the transition from Cocos2d-x to Axmol. Modernizing the engine to 2026 standards and expanding the cross-platform capabilities were the main objectives of this update. 
 
-Some of the biggest improvements are support of C++23, adding support for DirectX 11, DirectX 12 and Vulcan, and ARM support for Windows and Linux; but we also changed the shaders language to HLSL, added VR support, updated the physics engines and more. In this page we'll list all the improvements and link to the correspondent wiki pages or PR entries for those to want to know more.
+Some of the biggest improvements are support of C++23, adding support for Direct3D 11, Direct3D 12 and Vulkan, and ARM support for Windows and Linux; but we also changed the shaders language to HLSL, added VR support, updated the physics engines and more. In this page we'll list all the improvements and link to the correspondent wiki pages or PR entries for those to want to know more.
 
+[**Please check the full list of improvements here.**](https://github.com/axmolengine/axmol/discussions/2650)
 
+***
 
-## General
+## General updates
 
 ### Now Axmol is C++23 standard
 
 We know a lot of users choose Axmol because it's a C++ game engine, and they are passionate with the language. With the transition of Cocos2d-x to Axmol, C++ version was updated from 11 to 20, and now with the new Axmol v3 we give it a new bump, up to C++23. 
 
-***
 
-### Now Axmol supports D3D11, D3D12 and Vulkan
 
-Together with OpenGL and Metal, Axmol v3 adds three more RHI (Render Hardware Interface) to the list: DirectX 11, DirectX 12 and Vulkan. This brings performance improvements around 55% compared with OpenGL (used by Cocos2d-x v4.0), and a 17% versus ANGLE, available in both Axmol v2 and Axmol v3. More info about the performance tests and how to switch between RHIs in [this wiki page](https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3).
+### Added support for D3D11, D3D12 and Vulkan
 
-### Added Dynamic RHI
+Together with OpenGL and Metal, Axmol v3 adds three more RHI (Render Hardware Interface) to the list: Direct3D 11, Direct3D 12 and Vulkan. This brings performance improvements around 55% compared with OpenGL (used by Cocos2d-x v4.0), and a 17% versus ANGLE, available in both Axmol v2 and Axmol v3. More info about the performance tests and how to switch between RHIs in [this wiki page](https://github.com/axmolengine/axmol/wiki/About-RHI-in-axmol-v3).
+
+### And also Dynamic RHI
 
 As a true cross-platform game engine, having a Dynamic RHI who chooses the best RHI for each device was a very important goal of this update. More info in this [PR - #3008](https://github.com/axmolengine/axmol/pull/3008).
-
-***
 
 ### Added ARM support for Windows and Linux
 
@@ -31,19 +31,13 @@ With the efficiency of ARM chips compared with x86, ARM laptops and other small 
 [Windows ARM PR - #3074](https://github.com/axmolengine/axmol/pull/3074)       
 [Linux ARM PR - #3071](https://github.com/axmolengine/axmol/pull/3071)
 
-***
-
 ### Added VR support with OpenXR-backed scene composition and XR controller input
 
 Now Axmol supports VR devices through OpenXR, including controllers. Please check [this PR - #3220](https://github.com/axmolengine/axmol/pull/3220) for more info.
 
-***
-
 ### New Shader system
 
 Again, in order to make Axmol true cross-platform, we moved the shader language to HLSL. Now developers can maintain a single HLSL source file, and the compiler automatically translates it to the correspondent RHI. For those developers migrating their game to Axmol v3, we prepared [a wiki page for their reference](https://github.com/axmolengine/axmol/wiki/Shaders-in-Axmol3). For more info about the update, please check the [PR - #3233](https://github.com/axmolengine/axmol/pull/3233).
-
-***
 
 ### Updated physics engines: Box2d 3.x and JoltPhysics 5.x integration
 
@@ -52,55 +46,43 @@ The release of the latest Box2d 3.0 was of great impact due to all the improveme
 [Box2d PR - #3074](https://github.com/axmolengine/axmol/pull/3095)      
 [Jolt PR - #3124](https://github.com/axmolengine/axmol/pull/3124)
 
-***
-
 ### Complete refactor of Input System
 
-https://github.com/axmolengine/axmol/wiki/Migration-Guide-for-PR-3173
-
-***
+For this new version, we refactored the input system to Pointer Events. We prepared a complete migration guide for your reference in [this wiki page](https://github.com/axmolengine/axmol/wiki/Migration-Guide-for-PR-3173). For reference, this is the [PR - #3173](https://github.com/axmolengine/axmol/pull/3173).
 
 ### Support text rendering with Apple HVF
 
-PR: https://github.com/axmolengine/axmol/pull/3118
-
-***
+Apple HVF (Hierarchical Variable Font) text rendering allows Axmol to ensure system font compatibility, rendering accuracy, and cross-platform UX consistency. Check the [PR - #3173](https://github.com/axmolengine/axmol/pull/3118).
 
 ### Added compile-time selectable profiling backend with Tracy integration
 
-PR: https://github.com/axmolengine/axmol/pull/3239 (Thank you [unfiv](https://github.com/unfiv))     
-Tracy repo: https://github.com/wolfpld/tracy
+Axmol v3 adds [Tracy](https://github.com/wolfpld/tracy) profiling. Check the [PR - #3239](https://github.com/axmolengine/axmol/pull/3239 (Thank you [unfiv](https://github.com/unfiv))   
 
-## Extensions
+***  
+
+## Extension updates
 
 ### ImGUI now works with all the platforms
 
-PR: https://github.com/axmolengine/axmol/pull/3083
+In Axmol v2 the extension ImGUI was not supported on Android. Now it works in all the platforms. Check [PR - #3083](https://github.com/axmolengine/axmol/pull/3083) for more info.
 
-***
+### Effekseer 1.80.x integration with the new RHIs
 
-### Native Effekseer 1.80.x integration with OpenGL, D3D11/12, Vulkan and Metal support
+In Axmol v3, Effekseer 1.80.x has native RHI integration, enabling cross-platform particle rendering with built-in Unlit/Lit/Distortion shaders across OpenGL, D3D11, D3D12, Vulkan, and Metal.
 
-PR:  https://github.com/axmolengine/axmol/pull/3259
+Check this [PR - #3259](https://github.com/axmolengine/axmol/pull/3259) for extra details.
 
-***
+### Upgraded Live2D Cubism Framework
 
-### Upgraded Live2D Cubism Framework to R5.5 with advanced blending, new updater system, and cross-platform launch API
+Now Live2D Cubism Framework is updated to R5.5 with advanced blending, new updater system, and cross-platform launch API.
 
-PR: https://github.com/axmolengine/axmol/pull/3197     
-
-***
+Please check the [PR - #3197](https://github.com/axmolengine/axmol/pull/3197). 
 
 ### Spine 4.3 support
 
-PR: https://github.com/axmolengine/axmol/pull/3196
+In Axmol v3 Spine Runtime is updated to 4.3, and SkeletonAnimation has ben refactored. Check [PR - #3196](https://github.com/axmolengine/axmol/pull/3196) for more details.
 
 ***
-
-## Full list of improvements
-
-https://github.com/axmolengine/axmol/discussions/2650
-
 
 ## Legal and Financial updates
 
@@ -108,12 +90,15 @@ We introduced a new CLA (Contributor Licence Agreement) available in order to pr
 
 Also, we make regular financial transparency updates, [like this one](https://github.com/axmolengine/axmol/discussions/3238).
 
+***
 
 ## What's next
 
 Axmol v3 is ready for production, but all the big updates come with the possibility of new bugs or instabilities, so our current objective is to make this v3 as stable as possible with the next revisions.
 
 And of course, in the long term, we'll keep updating the engine to support new technologies that are to come. Stability and support is the most important quality of a game engine, since the game developers are going to invest long years developing their games and updating them, decades in a lot of cases.
+
+***
 
 ## Support us!
 
