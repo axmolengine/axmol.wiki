@@ -55,6 +55,10 @@ Tracy repo: https://github.com/wolfpld/tracy
 
 ## Extensions
 
+### ImGUI now works with all the platforms
+
+***
+
 ### Native Effekseer 1.80.x integration with OpenGL, D3D11/12, Vulkan and Metal support
 
 PR:  https://github.com/axmolengine/axmol/pull/3259
