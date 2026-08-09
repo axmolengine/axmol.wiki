@@ -20,14 +20,16 @@ Together with OpenGL and Metal, Axmol v3 adds three more RHI (Render Hardware In
 
 ### Added Dynamic RHI
 
-As a true cross-platform game engine, having a Dynamic RHI who chooses the best RHI for each device was a very important goal of this update. More info in this [PR - 3008](https://github.com/axmolengine/axmol/pull/3008).
+As a true cross-platform game engine, having a Dynamic RHI who chooses the best RHI for each device was a very important goal of this update. More info in this [PR - #3008](https://github.com/axmolengine/axmol/pull/3008).
 
 ***
 
 ### Added ARM support for Windows and Linux
 
-PR Windows: https://github.com/axmolengine/axmol/pull/3074      
-PR Linux: https://github.com/axmolengine/axmol/pull/3071
+With the efficiency of ARM chips compared with x86, ARM laptops and other small form factor devices are growing at a very fast pace. Supporting this new devices was one of the main objectives of this v3. We supported before MacOS ARM devices (M series), and now we add Windows and Linux to the list. Please check the following PRs for more details:
+
+[Windows ARM PR - #3074](https://github.com/axmolengine/axmol/pull/3074)       
+[Linux ARM PR - #3071](https://github.com/axmolengine/axmol/pull/3071)
 
 ***
 
