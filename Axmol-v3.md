@@ -1,6 +1,6 @@
 # Axmol v3: the biggest update so far
 
-After several month of hard work form the maintainers and contributors, Axmol v3 is here, being the biggest change for the engine since the transition from Cocos2d-x to Axmol. Modernizing the engine to 2026 standards and expanding the cross-platform capabilities were the main objectives of this update. 
+After several months of hard work from maintainers and contributors, Axmol v3 is here, the biggest change for the engine since the transition from Cocos2d-x to Axmol. Modernizing the engine to 2026 standards and expanding the cross-platform capabilities were the main objectives of this update. 
 
 Some of the biggest improvements are support of C++23, adding support for DirectX 11, DirectX 12 and Vulcan, and ARM support for Windows and Linux; but we also changed the shaders language to HLSL, added VR support, updated the physics engines and more. In this page we'll list all the improvements and link to the correspondent wiki pages or PR entries for those to want to know more.
 
@@ -115,9 +115,9 @@ And of course, in the long term, we'll keep updating the engine to support new t
 
 If you want to support us, please spread the word about this update! Of course we'll love to see articles or videos about the engine, but just telling your friends is enough. 
 
-Even better, a financial contribution will be great, please read here
+Of course, financial contributions will be of great help for the long term maintenance of the project. If you want to help us in that way, [please check the donation page](https://axmol.dev/donate/).
 
-If you are even deeper into Axmol, PR are welcome
+And if you want to collaborate with code, [PRs are always welcome](https://github.com/axmolengine/axmol/blob/dev/CONTRIBUTING.md)!
 
-And of course, starring us in GitHub is always welcome. Thank you very much for reading, and we are looking forward to seeing your next projects made with Axmol Engine!
+Finally, starring us in GitHub is always welcome. Thank you very much for reading, and we are looking forward to seeing your next projects made with Axmol Engine!
 
