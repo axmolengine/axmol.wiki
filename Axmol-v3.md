@@ -1,6 +1,10 @@
 # Axmol v3: the biggest update so far
 
-After several month of hard work form the maintainers and collaborators, Axmol v3 is here, being the biggest change for the engine since the transition from Cocos2d-x to Axmol. 
+After several month of hard work form the maintainers and contributors, Axmol v3 is here, being the biggest change for the engine since the transition from Cocos2d-x to Axmol. Modernizing the engine to 2026 standards and expanding the cross-platform capabilities were the main objectives of this update. 
+
+Some of the biggest improvements are support of C++23, adding support for DirectX 11, DirectX 12 and Vulcan, and ARM support for Windows and Linux; but we also changed the shaders language to HLSL, added VR support, updated the physics engines and more. In this page we'll list all the improvements and link to the correspondent wiki pages or PR entries for those to want to know more.
+
+
 
 ## General
 
@@ -16,7 +20,7 @@ Together with OpenGL and Metal, Axmol v3 adds three more RHI (Render Hardware In
 
 ### Added Dynamic RHI
 
-As a true multiplatform game engine, having a Dynamic RHI who chooses the best RHI for each device was a very important goal of this update. More info in this [PR - 3008](https://github.com/axmolengine/axmol/pull/3008).
+As a true cross-platform game engine, having a Dynamic RHI who chooses the best RHI for each device was a very important goal of this update. More info in this [PR - 3008](https://github.com/axmolengine/axmol/pull/3008).
 
 ***
 
@@ -63,8 +67,6 @@ PR: https://github.com/axmolengine/axmol/pull/3118
 PR: https://github.com/axmolengine/axmol/pull/3239 (Thank you [unfiv](https://github.com/unfiv))     
 Tracy repo: https://github.com/wolfpld/tracy
 
-***
-
 ## Extensions
 
 ### ImGUI now works with all the platforms
@@ -91,15 +93,21 @@ PR: https://github.com/axmolengine/axmol/pull/3196
 
 ***
 
-# Full list of improvements
+## Full list of improvements
 
 https://github.com/axmolengine/axmol/discussions/2650
 
-***
 
-# Financial updates
+## Legal and Financial updates
 
-https://github.com/axmolengine/axmol/discussions/3238
+We introduced a new CLA (Contributor Licence Agreement) available in order to provide clearer and more robust legal protections for the long-term health of the project. [More info here](https://github.com/axmolengine/axmol/discussions/3274).
+
+Also, we make regular financial transparency updates, [like this one](https://github.com/axmolengine/axmol/discussions/3238).
+
+
+## What's next
+
+
 
 Star us on GitHub
 
