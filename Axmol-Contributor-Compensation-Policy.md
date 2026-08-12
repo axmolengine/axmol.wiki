@@ -53,7 +53,11 @@ The continued availability of these channels is independent of Simdsoft's role i
 
 ## Administration
 
-The Axmol contributor compensation program is administered by **Simdsoft Limited**, which supports the long-term development and operation of Axmol Engine.
+## Administration
+
+Axmol is led and primarily maintained by **Simdsoft Limited**, with founder **halx99** continuing to lead the project's technical direction and core development.
+
+The Axmol contributor compensation program is administered by Simdsoft Limited as part of its responsibility for the long-term development and operation of Axmol Engine.
 
 Simdsoft may allocate part of the funding received in connection with Axmol to:
 
