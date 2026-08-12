@@ -31,7 +31,7 @@ Axmol may receive financial support through multiple channels.
 
 These may include:
 
-- Direct commercial support received by **Simdsoft Limited**
+- Direct funding to **Simdsoft Limited** for the core development, maintenance, and long-term operation of Axmol
 - GitHub Sponsors
 - OpenCollective
 - Other approved funding methods
