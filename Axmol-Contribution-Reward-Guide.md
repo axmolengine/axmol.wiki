@@ -22,20 +22,8 @@ To recognize and encourage contributors, we have established a transparent rewar
 
 ---
 
-## 💡 Contribution Categories & Points
-
-| Contribution Type             | Example(s)                                | Points |
-|-------------------------------|-------------------------------------------|--------|
-| Major Feature / Core Refactor | New rendering pipeline, new platform support | 5 pts |
-| Medium Feature / Important Fix| Performance optimization, crash fix        | 3 pts |
-| Documentation / Tutorials     | Guides, API docs, sample code             | 2 pts |
-| Minor Fix / Improvement       | Typo fix, small bug fix, CI config tweak  | 1 pt  |
-
----
-
 ## 💰 Reward Allocation
-- Each quarter, **5–10% of sponsorship funds** will be allocated to a **Community Reward Pool** for miscellaneous PR contributions.  
-- The distribution of rewards is **not automatically calculated**.  
+
 - All contribution values are currently **evaluated directly by @halx99**, based on the impact and quality of the work.  
 
 ---
