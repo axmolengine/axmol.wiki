@@ -102,7 +102,7 @@ And of course, in the long term, we'll keep updating the engine to support new t
 
 If you want to support us, please spread the word about this update! Of course, we'll love to see articles or videos about the engine, but just telling your friends is enough.
 
-Of course, financial contributions will be of great help for the long-term maintenance of the project. If you want to help us in that way, [please check the donation page](https://axmol.dev/donate/).
+Of course, financial contributions will be of great help for the long-term maintenance of the project. If you want to help us in that way, [please check the sponsor page](https://axmol.dev/sponsor/).
 
 And if you want to collaborate with code, [PRs are always welcome](https://github.com/axmolengine/axmol/blob/dev/CONTRIBUTING.md)!
 
