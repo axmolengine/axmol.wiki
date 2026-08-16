@@ -8,6 +8,6 @@
 * Please do not forget to add the topic `axmol` and `axmolengine` to any related repository you create!
 * Adding a star on GitHub will help us as well. Thank you!
 
-## Donations
+## Sponsors
 
-If you find **Axmol Engine** helpful, please consider donating in [https://axmol.dev/donate](https://axmol.dev/donate). Thank you very much!
+If you find **Axmol Engine** helpful, please consider supporting in [https://axmol.dev/donate](https://axmol.dev/donate). Thank you very much!
