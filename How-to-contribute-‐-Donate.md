@@ -10,4 +10,4 @@
 
 ## Sponsors
 
-If you find **Axmol Engine** helpful, please consider supporting in [https://axmol.dev/donate](https://axmol.dev/donate). Thank you very much!
+If you find **Axmol Engine** helpful, please consider supporting in [https://axmol.dev/sponsor](https://axmol.dev/sponsor). Thank you very much!
