@@ -21,7 +21,7 @@ Please remember the emitter node doesn't disappear even if the particle effect i
 
 ### Free tools
 
-- [Particle2dx](http://danialias.com/particle2dx/): web-based particle editor ([GitHub](https://github.com/danialias/particle2dx/))
+- Particle2dx: web-based particle editor ([GitHub](https://github.com/danialias/particle2dx/))
 - [Felgo Particle Editor](https://blog.felgo.com/android-development/felgo-particle-editor-for-cocos2d-and-felgo): multiplatform particle editor.
 
 ### Paid tools
