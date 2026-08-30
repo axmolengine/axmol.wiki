@@ -108,6 +108,8 @@ For the most part, SpriteKit and Axmol Engine are almost identical, so a game co
 
 - MP3, OGG, OPUS and WAVE audio files are supported in Axmol Engine across all target platforms, so you will need to convert unsupported audio formats (such as M4A and CAF) to one of the supported formats. Be aware that sometimes some old conversion software (e.g. old versions of Audacity) may introduce sound artifacts (clicks or stutters) in your `.mp3` files.
 
+- Particle systems are different in SpriteKit and Axmol. SpriteKit use `.sks` files and Axmol particle definitions `.plist`. There's no way to make a direct conversion between both file types, but as an approximation, [ParticleConverter](https://github.com/danialias/ParticleConverter) might be useful for a first draft.
+
 ## Extensions
 
 There are several elements of Apple's frameworks that doesn't exists in Axmol. You can program your own solutions, but some of them are available as extensions in our [Made in Axmol page](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol). For example,
