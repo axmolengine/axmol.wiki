@@ -2,7 +2,7 @@
 
 Axmol Engine is an open-source project developed and maintained by its core team and community contributors.
 
-To support the long-term development of the project, **Simdsoft Limited** may provide financial compensation to selected contributors and members of the Axmol Core Team.
+To support the long-term development of the project, **Simdsoft Limited** may provide financial compensation to selected contributors and active members of the Axmol Core Team.
 
 ## General Principles
 
@@ -33,7 +33,7 @@ Long-term community contributors may be considered for Core Team membership base
 - Current project needs
 - Available project resources
 
-Core Team membership is **by invitation**. It is not automatically granted based on contribution count, pull requests, or length of participation.
+Core Team membership is **by invitation** and is not automatically granted based on contribution count, pull requests, or length of participation.
 
 ## Active Membership
 
@@ -60,21 +60,20 @@ Historical contributions may continue to be recognized even after active Core Te
 
 ## Core Team Compensation
 
-Ongoing compensation is generally reserved for **active Axmol Core Team members**.
+Ongoing contributor compensation is generally reserved for **active Axmol Core Team members**.
 
 Compensation is normally reviewed on a **quarterly basis** and may take into account:
 
 - Contribution level
-- Technical responsibility
-- Maintenance responsibility
+- Technical and maintenance responsibility
 - Project impact
 - Consistency of participation
 - Current project needs
-- Available project funding
+- Available project resources
 
 Core Team membership does not guarantee a fixed compensation amount or permanent compensation.
 
-Simdsoft may adjust, suspend, or discontinue compensation when contribution levels, project needs, available funding, or other circumstances change.
+Simdsoft may adjust, suspend, or discontinue compensation when contribution levels, project needs, available resources, or other circumstances change.
 
 ## Paid Tasks and One-Time Rewards
 
@@ -86,27 +85,30 @@ Unless such an agreement exists, contributors should not assume that an issue or
 
 Simdsoft may also provide one-time rewards for exceptional contributions that materially benefit Axmol.
 
-## Funding and Payment
+## Project Funding and Administration
 
-The contributor compensation program is administered by **Simdsoft Limited**.
+Axmol's development and contributor support may be funded through multiple sources, including:
 
-Funding may come from sources including:
-
-- Direct corporate sponsorship
+- Corporate sponsorship
 - OpenCollective
 - GitHub Sponsors
-- Other project funding sources
+- Other project funding channels
+
+Project funding may support activities including:
+
+- Core development and maintenance
+- Contributor compensation
+- Development and testing infrastructure
+- Documentation and tooling
+- Release engineering
+- Community operations
+- Other activities supporting the long-term sustainability of Axmol
 
 The amount available for contributor compensation may vary and is **not defined as a fixed percentage of project funding**.
 
-Simdsoft determines the appropriate payment method and funding channel for each payment.
+**Simdsoft Limited administers the contributor compensation program and determines the appropriate payment method and funding channel for each payment.**
 
-Payments may be made:
-
-- Directly by Simdsoft
-- Through OpenCollective
-- Through Wise or bank transfer
-- Through other supported payment channels
+Payments may be made directly by Simdsoft or through OpenCollective, Wise, bank transfer, or other supported payment channels.
 
 **OpenCollective is an available funding and payment channel, not a mandatory compensation platform.**
 
