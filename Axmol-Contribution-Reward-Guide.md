@@ -1,5 +1,5 @@
 > **Superseded**  
-> This guide has been replaced by the [[Axmol Contributor Compensation Policy](https://github.com/axmolengine/axmol/wiki/Axmol-Contributor-Compensation-Policy].
+> This guide has been replaced by the [Axmol Contributor Compensation Policy](https://github.com/axmolengine/axmol/wiki/Axmol-Contributor-Compensation-Policy].
 
 # 🌟 Axmol Contribution Reward Guide
 
