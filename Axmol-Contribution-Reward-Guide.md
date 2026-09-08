@@ -1,3 +1,6 @@
+> **Superseded**  
+> This guide has been replaced by the [[Axmol Contributor Compensation Policy](app://-/...)](...).
+
 # 🌟 Axmol Contribution Reward Guide
 
 `Revision: 1.0.5`
