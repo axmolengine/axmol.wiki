@@ -17,4 +17,4 @@ A. Use `Director::getInstance()->getJobSystem()` instead
 - `Director::convertToUI` => `Director::worldToScreen`
 - `Director::convertToGL` => `Director::screenToWorld`
 - `RenderViewImpl::createWithFullScreen` => `RenderViewImpl::createWithFullscreen`
-- `triangles.indices[i]].vertices` => `triangles.indices[i]].position`
+- `triangles.indices[i]].vertices` => `triangles.indices[i].position`
