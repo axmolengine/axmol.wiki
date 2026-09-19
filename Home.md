@@ -38,7 +38,7 @@ Games and external extensions showcase:
  * [Made in Axmol](https://github.com/axmolengine/axmol/wiki/Made-in-Axmol)
 
 
-# Who is Axmol Engine for
+# Who is Axmol for
 
  * For any game creator in need of a multi-platform engine.
  * For those who want to program mainly in C++.
@@ -57,7 +57,7 @@ Games and external extensions showcase:
  * High performance, featuring GLES2.0+ (included 3.0) / OpenGL3.3 and Metal support.
  * Powerful cross-platform build system using axmol cmdline.
 
-# Axmol Engine community
+# Axmol community
 
 Please join us!
  * [GitHub Discussions](https://github.com/axmolengine/axmol/discussions) (preferred way for questions and discussing the engine)
