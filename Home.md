@@ -47,10 +47,10 @@ Games and external extensions showcase:
  * For developers who need to update their Cocos2d-x projects.
  * For developers who want to port their Sprite Kit projects to Android.
 
-# Advantages of Axmol Engine
+# Advantages of Axmol
 
  * It’s free.
- * Open source, independent of any organization.
+ * It's an independent open-source project, led and primarily maintained by Simdsoft, the company founded by Axmol’s creator.
  * It’s a tested and stable solution that has been evolving since 2011.
  * Well maintained, with an active community of contributors.
  * Abundant documentation and tutorials available online, as much of the existing Cocos2d-x documentation is applicable to Axmol Engine with minimal modifications.
