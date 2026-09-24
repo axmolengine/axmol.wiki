@@ -30,7 +30,6 @@ For tutorials, visit our [tutorials page](https://github.com/axmolengine/axmol/w
 * [Simple Snake](https://github.com/aismann/SimpleSnake)
 * [Tanks Kombat](https://github.com/EugenyN/TanksKombat)
 * [The Lords of Midnight and Doomdark's Revenge](https://thelordsofmidnight.com/)
-* [Total Battle](https://totalbattle.com/en/)
 
 Videos:
 
