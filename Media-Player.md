@@ -11,6 +11,6 @@ The new `ui::VideoPlayer`(in Axmol v2 is `ui::MediaPlayer`) render video as Text
 | Apple iOS             | H264, HEVC(hvc1)      | NV12, BGR32          | .mp4             | AVFoundation       |
 | Android               | H264, HEVC            | NV12, I420                 | .mp4,.mkv,.webm  | [androidx.media3(ExoPlayer2)](https://github.com/androidx/media) |
 | Linux                 | H264, HEVC            | NV12                 | .mp4,.mkv,.webm  | libVLC             |
-| WebAssembly (1)                 | NA                    | NA                   | NA               | NA          |
+| WebAssembly (1)       | Browser-supported codecs (H.264 tested)      | I420, NV12, RGB32 (RGBA8) | .mp4, .m4v, .webm, .ogv, .mov               | HTMLVideoElement   | 
 
 (1) The WebAssembly VideoPlayer support since axmol-v3
