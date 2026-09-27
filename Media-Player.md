@@ -1,6 +1,6 @@
-# New MediaPlayer
+# New VideoPlayer
 
-The new `ui::MediaPlayer`(renamed from `ui::VideoPlayer`) render video as Texture2D with designed cross-platform `MediaEngine`, the `MediaEngine` inspired from Microsoft Media Foundation `IMFMediaEngine`, the `MediaPlayer` support all native platforms.
+The new `ui::VideoPlayer`(in Axmol v2 is `ui::MediaPlayer`) render video as Texture2D with designed cross-platform `MediaEngine`, the `MediaEngine` inspired from Microsoft Media Foundation `IMFMediaEngine`, the `MediaPlayer` support all native platforms.
 
 |  Target Platform      | Video Compress Format | Video Pixel Format   | Container Format | Backend            |
 |-----------------------|-----------------------|----------------------|----------------- |--------------------|
@@ -11,4 +11,6 @@ The new `ui::MediaPlayer`(renamed from `ui::VideoPlayer`) render video as Textur
 | Apple iOS             | H264, HEVC(hvc1)      | NV12, BGR32          | .mp4             | AVFoundation       |
 | Android               | H264, HEVC            | NV12, I420                 | .mp4,.mkv,.webm  | [androidx.media3(ExoPlayer2)](https://github.com/androidx/media) |
 | Linux                 | H264, HEVC            | NV12                 | .mp4,.mkv,.webm  | libVLC             |
-| WASM                  | NA                    | NA                   | NA               | NA                 |
+| WebAssembly (1)                 | NA                    | NA                   | NA               | NA          |
+
+(1) The WebAssembly VideoPlayer support since axmol-v3
