@@ -15,5 +15,5 @@ This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol E
 | **Latest version**   | Oct 2019 |   September 2026  |
 
 (1) From v3.0.0 Axmol will introduce new RHIs for Vulkan, D3D11 and D3D12.     
-(2) Cpp-test Dynamic SpritePolygon Performance, tested on a RTX3070, Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz, Windows 10.0.19045
+(2) Cpp-test Dynamic SpritePolygon Performance, tested on a RTX3070, Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz, Windows 10.0.19045. 
 (3) Since Axmol-v3, VideoPlayer supported all platforms include WebAssembly
