@@ -1,4 +1,4 @@
-This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol Engine (2.11.5). 
+This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol (2.11.5). 
 
 |   | Cocos2d-x v4.0  | Axmol Engine v2.11.5  |
 |---|---|---|
