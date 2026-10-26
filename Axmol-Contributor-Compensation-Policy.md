@@ -154,4 +154,4 @@ This policy may be updated as Axmol's development needs, funding structure, comm
 
 **Effective date:** September 8, 2026  
 **Administered by:** Simdsoft Limited  
-**Project:** Axmol Engine
+**Project:** Axmol
