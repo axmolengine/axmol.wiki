@@ -1,6 +1,6 @@
-This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol (2.11.5). 
+This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol (2.11.6). 
 
-|   | Cocos2d-x v4.0  | Axmol v2.11.5  |
+|   | Cocos2d-x v4.0  | Axmol v2.11.6  |
 |---|---|---|
 | **Languages**  |  C++11, Lua | C++20, Lua  |
 | **Platforms**  | iOS, Android, Windows, Mac | iOS, Android, Windows, Linux, Mac, Xbox (UWP), WebAssembly  |
@@ -12,7 +12,7 @@ This is a comparison between the latest versions of Cocos2d-x (v4.0) and Axmol (
 | **VideoPlayer platforms** (3) | Android, iOS | Android, iOS, Linux, Windows, macOS |
 | **SDF Text Rendering** | Basic | Enhancement based on FreeType   |
 | **ASTC/ETC2 compression support** | N/A | Full supported |
-| **Latest version**   | Oct 2019 |   September 2026  |
+| **Latest version**   | Oct 2019 |   December 2026  |
 
 (1) From v3.0.0 Axmol will introduce new RHIs for Vulkan, D3D11 and D3D12.     
 (2) Cpp-test Dynamic SpritePolygon Performance, tested on a RTX3070, Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz, Windows 10.0.19045.  
