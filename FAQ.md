@@ -232,6 +232,12 @@ A. `lua-tests` share resources with `cpp-tests`, so please build `cpp-tests` fir
 
 ***
 
+#### Q. How can I do unit testing?
+
+A. Please add `_AX_TESTS` in `CMakeLists.txt` and set it to `ON` (as seen in [PR #3121](https://github.com/axmolengine/axmol/pull/3121)), or alternatively you can build using `axmol build -xc "-D_AX_TESTS=ON"`. Also, please check the [unit-tests README.md](https://github.com/axmolengine/axmol/blob/release/2.x/tests/unit-tests/README.md).
+
+***
+
 ## Known issues
 
 #### Q. How can I change the font size of a `Label::createWithTTF` after the initialization?      
